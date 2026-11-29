@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "b5e80e794ffa2d2784c10fd399916dc0685a75a8",
+  "commit": "b422fd5316bd05485844bfc07e61deb452c72ab4",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1108,6 +1108,14 @@
     {
       "path": "en/articles/agent-code-mode-read-only-tool-orchestration.md",
       "sha256": "c2ffb4bdaef3c2d6bea741a4151cea2d493bf3f9da37aacd88e64ba81dd08c19"
+    },
+    {
+      "path": "articles/agent-critical-thinking-harness-correction.md",
+      "sha256": "33bb808274403f78c78f3e963a226a6440cfe6bcab6746876132e05651cdeef9"
+    },
+    {
+      "path": "en/articles/agent-critical-thinking-harness-correction.md",
+      "sha256": "7b9bfbe3097fbede6d6a775f4656f3855a976e0494ec4f591f1e3dcd6dd35d19"
     }
   ]
 }
