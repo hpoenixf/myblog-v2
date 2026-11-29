@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "b422fd5316bd05485844bfc07e61deb452c72ab4",
+  "commit": "660f0b65d111be0782487856170f99a9d3fbf916",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -782,11 +782,11 @@
     },
     {
       "path": "articles/open-etf-agent-v01-first-readable-report.md",
-      "sha256": "f7b4922413f388c1740a49d63e2a98ff27d1ef97db53f28e94eaa93933c67199"
+      "sha256": "5479772d3944b0aa9553087664a63db6ccd8a3a85e22eef611715bd7c2dc5303"
     },
     {
       "path": "en/articles/open-etf-agent-v01-first-readable-report.md",
-      "sha256": "26efe5303e6258290663ba5dc1f947b1b03c59c74ee0fe864e555ac900cb8be4"
+      "sha256": "a2148b7a3d5b705cbca1b43b1597779e337801a9f500fc571f20003cf3c6b1f1"
     },
     {
       "path": "articles/honest-agent-evaluation.md",
