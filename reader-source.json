@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "6c08c352c68c35ee88cffeb59d438adac567f2b4",
+  "commit": "82bd76f91fb348432eaf7b16b942646590e405b4",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1116,6 +1116,22 @@
     {
       "path": "en/articles/agent-critical-thinking-harness-correction.md",
       "sha256": "7b9bfbe3097fbede6d6a775f4656f3855a976e0494ec4f591f1e3dcd6dd35d19"
+    },
+    {
+      "path": "articles/open-etf-agent-daily-mail-unknown.md",
+      "sha256": "14653bc950c4b67ffaf2846c1f594f6d3614e96d2978fc88d0df690e75162f5d"
+    },
+    {
+      "path": "articles/open-etf-agent-daily-report-missing-source.md",
+      "sha256": "985eb5a97356d81d98ab186dfd03ff0e1435d1034b0ec3839c6f45919ce709c6"
+    },
+    {
+      "path": "en/articles/open-etf-agent-daily-mail-unknown.md",
+      "sha256": "87cba71f3ef9945ac4295fc57d8c99362e2e1619136af3ba5b73f0e0c49f2cbb"
+    },
+    {
+      "path": "en/articles/open-etf-agent-daily-report-missing-source.md",
+      "sha256": "2abf8aff39277a50f11ff575d2336d70486edc18d4136f81272b66bc6bba2b73"
     }
   ]
 }
