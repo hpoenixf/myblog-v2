@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "c7ce50fe6a4f5cf26ea7e3ec423a6a0963634026",
+  "commit": "d96ce356309dcc49cebbea2bb9db4f3da7667981",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1132,6 +1132,14 @@
     {
       "path": "en/articles/open-etf-agent-daily-report-missing-source.md",
       "sha256": "2abf8aff39277a50f11ff575d2336d70486edc18d4136f81272b66bc6bba2b73"
+    },
+    {
+      "path": "articles/development-harness-vs-agent-harness.md",
+      "sha256": "ba094e74d024a5ad3580a6a24b45644c79d1c1150416dcec379ab860b90bb2d1"
+    },
+    {
+      "path": "en/articles/development-harness-vs-agent-harness.md",
+      "sha256": "d72d8159962f2fbc3a3e3b339afe9bb91a5d0bae3cd6542239618762d81b9a2a"
     }
   ]
 }
