@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "d96ce356309dcc49cebbea2bb9db4f3da7667981",
+  "commit": "72fc4d47a82b37d5fd7164522141ddec1598f62c",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -967,7 +967,7 @@
     },
     {
       "path": "articles/open-etf-agent-report-review-workshop.md",
-      "sha256": "d53a734ed610d5f871872cfb0339bc426bb5dd4a34c6682c5dbc371a80a56d51"
+      "sha256": "67b7f1fbf04bb9a359cc7736df841603baf59662636b6dc80ee77cf57f991131"
     },
     {
       "path": "articles/agent-expert-subagent-review-judge.md",
@@ -979,7 +979,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-report-review-workshop.md",
-      "sha256": "edb2b82d82e440261ff07bb90c8c14e914d0d38cef58b846ba1e6c3b975713ea"
+      "sha256": "eeaf5921ec0bdc95c086e705a2a6f7302aaf09e00901a0061df79b0259830fd9"
     },
     {
       "path": "en/articles/agent-expert-subagent-review-judge.md",
@@ -1140,6 +1140,14 @@
     {
       "path": "en/articles/development-harness-vs-agent-harness.md",
       "sha256": "d72d8159962f2fbc3a3e3b339afe9bb91a5d0bae3cd6542239618762d81b9a2a"
+    },
+    {
+      "path": "articles/agent-delivery-critical-path.md",
+      "sha256": "13d298b1df00583832797f347029d8ab72569be6c16dab76d86169f8d896ff3d"
+    },
+    {
+      "path": "en/articles/agent-delivery-critical-path.md",
+      "sha256": "8229f2b76ffebef449535b17ad8cb02f8bce89cbd3e6e98548fd69e3b885ab23"
     }
   ]
 }
