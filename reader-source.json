@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "0d308b5505cc613975b3030fb983a8abcb65d825",
+  "commit": "403512e162447baf9c05012dcfe02630da830d51",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -104,7 +104,7 @@
     },
     {
       "path": "articles/agent-autonomous-scheduled-research.md",
-      "sha256": "d16af33a0014e9110dc388b88cf57064dd2b34f66b55667f1b2a5d88eb6a1aba"
+      "sha256": "20aecd4388a869569346a27cbd73128ad606cc55c0365360c6ed264a03a1ad92"
     },
     {
       "path": "articles/agent-background-research-collaborative-experience.md",
@@ -682,7 +682,7 @@
     },
     {
       "path": "en/articles/agent-autonomous-scheduled-research.md",
-      "sha256": "eba4759ade5a6bdf04b5c001cd18eb75cdcf0f7d52b3d07817ca7a81ade010df"
+      "sha256": "901762c3082292850ebad686775327def17c2d1827fed364990a3d809d827f75"
     },
     {
       "path": "en/articles/agent-background-research-collaborative-experience.md",
