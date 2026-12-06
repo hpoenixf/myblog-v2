@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "0423f6bbc4442a947fa2c0868c84763b4b39f248",
+  "commit": "390ea71f920770d52a94df9e41d0a666ceaa2f30",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -87,6 +87,18 @@
       "sha256": "34ce9cdfd061f564a8bf33e0489100415097daec486828e6f96bcc6c3b24b602"
     },
     {
+      "path": "articles/agent-app-compose-first-deployment.md",
+      "sha256": "4259f72e24b505f91ef66a73f8673363ae2c58bc703f9b5d04b36bd126a547cf"
+    },
+    {
+      "path": "articles/agent-app-connection-diagnostics.md",
+      "sha256": "d145a511f22ce013212b4fc5c7156ec746d2ec40cc168d3a44dcf7bf3e245eaa"
+    },
+    {
+      "path": "articles/agent-app-database-readiness.md",
+      "sha256": "b101b7bc2ac767e9f2a6282a39cf2c71cff065d6e667bc766b145dcfd9fc0e9f"
+    },
+    {
       "path": "articles/agent-app-deployment-recovery.md",
       "sha256": "e9c3548474f8b24d79d4e1cdc47addc75e0faf1f73d748e7e41f1a25406f53cf"
     },
@@ -95,12 +107,48 @@
       "sha256": "c6479748ee2dedb253769085b54f37cff741dffa4523348008e06aa5254b5f2b"
     },
     {
+      "path": "articles/agent-app-email-delivery.md",
+      "sha256": "6465eac3b4f231f0d9aa3391a2010a0aab596f29368f8ab4f6512c819f8d03b5"
+    },
+    {
+      "path": "articles/agent-app-fixed-preview-release.md",
+      "sha256": "972fea1719a0ee4933076a4038e0c7d325143ddcf084f1e4fd47c4dfb00ba621"
+    },
+    {
+      "path": "articles/agent-app-identity-provider-migration.md",
+      "sha256": "905d3f70053d3d9c3bce91a7b16c82530115ba4ccd5eea74c5a65806ff1a9bf9"
+    },
+    {
       "path": "articles/agent-app-image-generation.md",
       "sha256": "68cb4add50750fa42c5f2f1214845d416b3ad918b714a80eadd6586ce91392a2"
     },
     {
+      "path": "articles/agent-app-image-partial-recovery.md",
+      "sha256": "90bc5b387f7cd43bc574c2d5380ff2069942f03660a7f44103490c2fb426245a"
+    },
+    {
+      "path": "articles/agent-app-lark-identity-subscriptions.md",
+      "sha256": "2b2f38b2313ae210fbd2fd8710b52b8d9187ef7678cdc66713e2bc0313897cdc"
+    },
+    {
       "path": "articles/agent-app-lark-notifications.md",
       "sha256": "6d5949e98b8ed990b36d29e9945ae283f3ab9baac7c93153029a553e80018cbb"
+    },
+    {
+      "path": "articles/agent-app-password-recovery.md",
+      "sha256": "f600598b5debbd0aaf54962cd5c2e7411674b5fda643aec3d9ea38b18edb86c0"
+    },
+    {
+      "path": "articles/agent-app-postgres-cold-restore.md",
+      "sha256": "059029990922618b2d98bac4ba26c375c6760f8a6eac64d97ba8afa04f1100ab"
+    },
+    {
+      "path": "articles/agent-app-transactional-notification-outbox.md",
+      "sha256": "12f023f423af2b77571683cba0921f4099bfd3c29d283a08a41d720443aeed55"
+    },
+    {
+      "path": "articles/agent-app-versioned-ai-writeback.md",
+      "sha256": "76a087c092f2299f9abd2dd2e9fa9bc353fb95327fd9b99dc2cbd549bcf27cd8"
     },
     {
       "path": "articles/agent-app-wecom-notifications.md",
@@ -689,6 +737,18 @@
       "sha256": "1397468eecf1ff9173f6b13bb1b62f88c17f49ff7ae5dae29b1602c35d9d3e6d"
     },
     {
+      "path": "en/articles/agent-app-compose-first-deployment.md",
+      "sha256": "4b7ed684b74743eb98fc5c071c4bc5d1c639946bb0b79bb4c13f15615bfb0d3d"
+    },
+    {
+      "path": "en/articles/agent-app-connection-diagnostics.md",
+      "sha256": "c940061ea52963ab4c5d6bd27c51e44b56515115e016328ed136c9b7858b36bc"
+    },
+    {
+      "path": "en/articles/agent-app-database-readiness.md",
+      "sha256": "38689c98fc89a7e787e872301955c02e97409c60545ec361c628e11d4d1d7de8"
+    },
+    {
       "path": "en/articles/agent-app-deployment-recovery.md",
       "sha256": "3da4a16c32900fd7774f43ee0498f3df1de2a0b957db1e598af9b6e21c5167bb"
     },
@@ -697,12 +757,48 @@
       "sha256": "255ee4ae4fc58b6fd51fb0b5463fd02a84445561e284467b7d1441414e502805"
     },
     {
+      "path": "en/articles/agent-app-email-delivery.md",
+      "sha256": "0f46834c0a834703cc67ca261f08d1de543b77d109cb95038423e6f1aec5c8b4"
+    },
+    {
+      "path": "en/articles/agent-app-fixed-preview-release.md",
+      "sha256": "4e83e421a838d03a44b40e44ec497d6a034510ca6d621c29c207b777c13b63f7"
+    },
+    {
+      "path": "en/articles/agent-app-identity-provider-migration.md",
+      "sha256": "227066655eb22ca0ca5a53cc7b751da7e7b811b4b846ac938b69f7ec1054ca12"
+    },
+    {
       "path": "en/articles/agent-app-image-generation.md",
       "sha256": "95b77aadecee56b2a49c9b0fb4af49e5ffda26ffcccef86caec864c9a8094405"
     },
     {
+      "path": "en/articles/agent-app-image-partial-recovery.md",
+      "sha256": "fa5ee468d9eb54b0567aa378fb81c8d119a08b8d40439f6f78d4dd3b0cbbfb95"
+    },
+    {
+      "path": "en/articles/agent-app-lark-identity-subscriptions.md",
+      "sha256": "970f309893e79e5ebb75a5b68a173f195f8defdf8a5c94bccd0233f49f5390c3"
+    },
+    {
       "path": "en/articles/agent-app-lark-notifications.md",
       "sha256": "2633b8fc03e114bab354f504599a81a3667e600a1de5b4bae5bc0bd1b34bfcbe"
+    },
+    {
+      "path": "en/articles/agent-app-password-recovery.md",
+      "sha256": "a52eb86ea6544e1a566d0ab1878d8b77bbe317e3702a3ac49ac986977b6e27a5"
+    },
+    {
+      "path": "en/articles/agent-app-postgres-cold-restore.md",
+      "sha256": "325ce00de1a6ee2bcba1113a9605f69150ab8208b969f4fd45d80438051e0d2b"
+    },
+    {
+      "path": "en/articles/agent-app-transactional-notification-outbox.md",
+      "sha256": "38a607655268c19d9abbe5c0c2baad82a3b32d2a6995a7013b106f8bcfddedc7"
+    },
+    {
+      "path": "en/articles/agent-app-versioned-ai-writeback.md",
+      "sha256": "a70b7d0eb1a374a994174e083ca4e650d164548024c6d16ed3bdd1008042256b"
     },
     {
       "path": "en/articles/agent-app-wecom-notifications.md",
