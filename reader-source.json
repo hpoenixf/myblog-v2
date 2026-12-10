@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "390ea71f920770d52a94df9e41d0a666ceaa2f30",
+  "commit": "a0ab0457876512ac501cde28690472d8a07731ff",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -339,6 +339,10 @@
       "sha256": "49aaec0230f298c0d2fcf68d42da5f334531ae984e29db86767b7458174842ec"
     },
     {
+      "path": "articles/agent-postgres-locks-and-async-boundaries.md",
+      "sha256": "5265b04de0735cf620d4bd82fe48bdfb2a9d7894cecf22d871c6161aa0975367"
+    },
+    {
       "path": "articles/agent-progressive-answer-coherence.md",
       "sha256": "3c51ef287b4d45315144a5360de164b4d339df46ec5d722f2a72ea3661a5abe8"
     },
@@ -525,6 +529,10 @@
     {
       "path": "articles/financial-agent-trustworthy-evidence-chain.md",
       "sha256": "21541888b22e4576273ed586a1aad59de93e4521f70147c7f45eb20b6370555d"
+    },
+    {
+      "path": "articles/financial-briefing-time-contract.md",
+      "sha256": "dd84111c067b8c02d22ec868c6b4631ae8c42b75fff8a94840d12293a55eb412"
     },
     {
       "path": "articles/financial-business-agent-trusted-handoff.md",
@@ -989,6 +997,10 @@
       "sha256": "dab5badcc816867924f272d967999d8fca436e267cd705c14403d999de3fa558"
     },
     {
+      "path": "en/articles/agent-postgres-locks-and-async-boundaries.md",
+      "sha256": "580a8590167e03463cf76b9e94f6f2b0414de2ae056e8daf8d6e025b9dda63d5"
+    },
+    {
       "path": "en/articles/agent-progressive-answer-coherence.md",
       "sha256": "a5dc811b7d6da28e81cb081ea5d62672b0a8f43b6f77c52597a9644eaf3e812d"
     },
@@ -1175,6 +1187,10 @@
     {
       "path": "en/articles/financial-agent-trustworthy-evidence-chain.md",
       "sha256": "746b888907e1e6123827760c8309feed36fcc54ba8fef4cf966bcfd559330f84"
+    },
+    {
+      "path": "en/articles/financial-briefing-time-contract.md",
+      "sha256": "cbd6f5bab1feeb0843c793440ebcfef24ed867897622e6bc97331bbb0c4e14b8"
     },
     {
       "path": "en/articles/financial-business-agent-trusted-handoff.md",
