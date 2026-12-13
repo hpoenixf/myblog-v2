@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "c3640d43993debf520411c4d07f8bf49cbed0725",
+  "commit": "3028c2c318d768b4c170f398a09f59e008db22f5",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -292,7 +292,7 @@
     },
     {
       "path": "articles/agent-from-four-to-six-layers.md",
-      "sha256": "97e6139a1fede6af1ee6087f3d0fd8270924f0b04811af2f0c16ba1de2a39ee5"
+      "sha256": "f9f465784a6216d68cb55f490cd4328c31cb1ba650bbc2988c8cb8a1461ad039"
     },
     {
       "path": "articles/agent-half-hour-research-engineering-practice.md",
@@ -966,7 +966,7 @@
     },
     {
       "path": "en/articles/agent-from-four-to-six-layers.md",
-      "sha256": "9610167c60b40c2a07e342a9875f83a57958000583c7cb2001eb6315b8b4ca6c"
+      "sha256": "f79ae0dac9b349be27921bf48834db0196e70767583f465c5d9c5e48af88ce44"
     },
     {
       "path": "en/articles/agent-half-hour-research-engineering-practice.md",
