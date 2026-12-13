@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "a0ab0457876512ac501cde28690472d8a07731ff",
+  "commit": "bf286e01ab6da2a318d0fe477b24c359d36807d4",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -297,6 +297,10 @@
     {
       "path": "articles/agent-in-15-minutes.md",
       "sha256": "ad28c2fd1c92cf859e9e7a08f4313b4162d25e47596ca7f3467a41aed409e65b"
+    },
+    {
+      "path": "articles/agent-independent-evolution-panorama.md",
+      "sha256": "a1435ff80e14e6a929ee06a966abc8d2cfcf74053266c5cce00f3beff147f4e9"
     },
     {
       "path": "articles/agent-knowledge-retrieval-end-to-end.md",
@@ -955,6 +959,10 @@
     {
       "path": "en/articles/agent-in-15-minutes.md",
       "sha256": "0250d78ecda6b3201bd3633311170880a8bcb28adce5b69c1a73dd5edb4b14be"
+    },
+    {
+      "path": "en/articles/agent-independent-evolution-panorama.md",
+      "sha256": "db1c31433c7748b9c222225295ff317a9a8e90e543a7fd880e078d568a652162"
     },
     {
       "path": "en/articles/agent-knowledge-retrieval-end-to-end.md",
