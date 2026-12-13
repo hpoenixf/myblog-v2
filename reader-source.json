@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "d0032b372151c82def1548556728511c5898a593",
+  "commit": "c3640d43993debf520411c4d07f8bf49cbed0725",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -646,6 +646,10 @@
     {
       "path": "articles/portfolio-mcp-readonly-investment-data.md",
       "sha256": "ca82675c701d45206485a79a426e0eea641ed3b06bbe58a47f1bc1d87315d29e"
+    },
+    {
+      "path": "articles/private-to-open-agent-rebuild-retrospective.md",
+      "sha256": "0ca26f5f70320d07ca33bb1323bc3a1877ae134be2a8b933ffb66c397a3ea0db"
     },
     {
       "path": "articles/prompt-context-rag-memory.md",
@@ -1316,6 +1320,10 @@
     {
       "path": "en/articles/portfolio-mcp-readonly-investment-data.md",
       "sha256": "ce69c04f275c2f90afce835e24d8b0a967c35b90467e42a515748854c4f4821c"
+    },
+    {
+      "path": "en/articles/private-to-open-agent-rebuild-retrospective.md",
+      "sha256": "146e0fc793cc8baf8d3ba130dd5c8edb0490b9e29100f3f961311e36d25f5e35"
     },
     {
       "path": "en/articles/prompt-context-rag-memory.md",
