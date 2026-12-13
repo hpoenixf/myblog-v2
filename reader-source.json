@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "44fa256bcb32acac17c2a17c15eeb58acd2c47fb",
+  "commit": "103a9af8b55b66de8d99e919c9a219c76e3e6ac4",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -239,6 +239,10 @@
       "sha256": "13d298b1df00583832797f347029d8ab72569be6c16dab76d86169f8d896ff3d"
     },
     {
+      "path": "articles/agent-dependency-evolution.md",
+      "sha256": "6e06cda0541af354d4ff6097cd12332e8829e629556002ed0349941f630e33e0"
+    },
+    {
       "path": "articles/agent-deterministic-fund-allocation.md",
       "sha256": "00a0d6fd1c383259b5ac2d73ec1f7c3dc9b9a455a7cfac3e7679a1bc8a4f1466"
     },
@@ -287,6 +291,10 @@
       "sha256": "9a09649fd8300c8695661ea843fc6e59afaf01c02a25d323c77dc59ec9d6466a"
     },
     {
+      "path": "articles/agent-from-four-to-six-layers.md",
+      "sha256": "c3fe4c17533cdb43ec4f1cce549cbaffb0947a7669986246852a82c4c724a0cc"
+    },
+    {
       "path": "articles/agent-half-hour-research-engineering-practice.md",
       "sha256": "25a76fe26df895acc3c6ffb0574409f2d3418856290f8ae45c1b2e18799c34aa"
     },
@@ -300,7 +308,7 @@
     },
     {
       "path": "articles/agent-independent-evolution-panorama.md",
-      "sha256": "2fb7d3d8ffc35605bb75263efff3fc5b63a14abbb0c35ef6f2acfd12eabc3ea1"
+      "sha256": "349f53b60ba6a2deaba94b13b36f4ebb94caeaf1d4a84c0accdecdc5fc4c5b35"
     },
     {
       "path": "articles/agent-knowledge-retrieval-end-to-end.md",
@@ -901,6 +909,10 @@
       "sha256": "8229f2b76ffebef449535b17ad8cb02f8bce89cbd3e6e98548fd69e3b885ab23"
     },
     {
+      "path": "en/articles/agent-dependency-evolution.md",
+      "sha256": "de208c9f840be020b59e6167ee7c258932bb93284bb74ae881d15917c902f293"
+    },
+    {
       "path": "en/articles/agent-deterministic-fund-allocation.md",
       "sha256": "43648e1325f279fbe8f4d61378165250729e764020cd03530f1e94be4cfd55f7"
     },
@@ -949,6 +961,10 @@
       "sha256": "85d04c91d5a6cac4c896cd8485121364036cdde2933210ead17e241deb03b612"
     },
     {
+      "path": "en/articles/agent-from-four-to-six-layers.md",
+      "sha256": "25e6ce7af450c3003a8792165de965b05e391cf421437399823caab204157952"
+    },
+    {
       "path": "en/articles/agent-half-hour-research-engineering-practice.md",
       "sha256": "c685cf5cd04feebf383cbae89c7590c9af976caa74fe9b7f29d6dab2d0d1ea62"
     },
@@ -962,7 +978,7 @@
     },
     {
       "path": "en/articles/agent-independent-evolution-panorama.md",
-      "sha256": "34ce2fa716671e3ff492b9b58322b94784b77817ff2ad277eaba76da3f1bb052"
+      "sha256": "bb09fdec030e7ebde2fd73240c5c93509303ca6feaac24b863410f631b0b72dc"
     },
     {
       "path": "en/articles/agent-knowledge-retrieval-end-to-end.md",
