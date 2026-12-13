@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "415e1341e7e1ec43b8fd49660f4505c83a5a02f8",
+  "commit": "44fa256bcb32acac17c2a17c15eeb58acd2c47fb",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -300,7 +300,7 @@
     },
     {
       "path": "articles/agent-independent-evolution-panorama.md",
-      "sha256": "c477ad416febb5c224114947c77af9fe0424fb43059ebd657d2b00b033e4eeae"
+      "sha256": "2fb7d3d8ffc35605bb75263efff3fc5b63a14abbb0c35ef6f2acfd12eabc3ea1"
     },
     {
       "path": "articles/agent-knowledge-retrieval-end-to-end.md",
@@ -569,7 +569,7 @@
     },
     {
       "path": "articles/one-report-nine-architecture-judgments.md",
-      "sha256": "03b72e8f7068660f413d2375ace9e77bc8808744bc0f031925d2122b2a8872ee"
+      "sha256": "f34e34115f30eafa44704049990fa4a92b1fca448dba0baa9843a02d2b29aa99"
     },
     {
       "path": "articles/open-etf-agent-daily-mail-unknown.md",
@@ -962,7 +962,7 @@
     },
     {
       "path": "en/articles/agent-independent-evolution-panorama.md",
-      "sha256": "f2bc0e15a651520cd12fecf30ceea46008d27d225cd4e16e454fdebde119b6dc"
+      "sha256": "34ce2fa716671e3ff492b9b58322b94784b77817ff2ad277eaba76da3f1bb052"
     },
     {
       "path": "en/articles/agent-knowledge-retrieval-end-to-end.md",
@@ -1231,7 +1231,7 @@
     },
     {
       "path": "en/articles/one-report-nine-architecture-judgments.md",
-      "sha256": "a856f8b91f3ec05cbab4dde901e0cc08bbe9dbcc001e3421114f13fdbcd420ee"
+      "sha256": "d72f7f1d61173ee7acc710065d492547de3bf9a7acecf40b612a5e06c1f59085"
     },
     {
       "path": "en/articles/open-etf-agent-daily-mail-unknown.md",
