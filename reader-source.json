@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "103a9af8b55b66de8d99e919c9a219c76e3e6ac4",
+  "commit": "f42f00504723c203b315fec16fd222c67f54afdf",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -240,7 +240,7 @@
     },
     {
       "path": "articles/agent-dependency-evolution.md",
-      "sha256": "6e06cda0541af354d4ff6097cd12332e8829e629556002ed0349941f630e33e0"
+      "sha256": "794681d1858fa51ae830098daffcb3fd21635954875a01e1370f706db192f11c"
     },
     {
       "path": "articles/agent-deterministic-fund-allocation.md",
@@ -292,7 +292,7 @@
     },
     {
       "path": "articles/agent-from-four-to-six-layers.md",
-      "sha256": "c3fe4c17533cdb43ec4f1cce549cbaffb0947a7669986246852a82c4c724a0cc"
+      "sha256": "97e6139a1fede6af1ee6087f3d0fd8270924f0b04811af2f0c16ba1de2a39ee5"
     },
     {
       "path": "articles/agent-half-hour-research-engineering-practice.md",
@@ -910,7 +910,7 @@
     },
     {
       "path": "en/articles/agent-dependency-evolution.md",
-      "sha256": "de208c9f840be020b59e6167ee7c258932bb93284bb74ae881d15917c902f293"
+      "sha256": "a77bc93b24857bce2a0d6e9ea47e99f82d32e393eef0cf281c123f546e178c8a"
     },
     {
       "path": "en/articles/agent-deterministic-fund-allocation.md",
@@ -962,7 +962,7 @@
     },
     {
       "path": "en/articles/agent-from-four-to-six-layers.md",
-      "sha256": "25e6ce7af450c3003a8792165de965b05e391cf421437399823caab204157952"
+      "sha256": "9610167c60b40c2a07e342a9875f83a57958000583c7cb2001eb6315b8b4ca6c"
     },
     {
       "path": "en/articles/agent-half-hour-research-engineering-practice.md",
