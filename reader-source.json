@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "7584e3897863844b5e759345874918fa43684c89",
+  "commit": "ccb0191bbb95983381649ca10cafae41cf3d8ae5",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -373,6 +373,10 @@
     {
       "path": "articles/agent-python-compute-workbench-evolution.md",
       "sha256": "ccba4553499a5dffd0593d340d764d380b83566f208c7a1e5f976c0a1955fc9b"
+    },
+    {
+      "path": "articles/agent-refactor-with-stable-contracts.md",
+      "sha256": "4a8356818353b282d8a8f230e00a9427e6a75b7580f4e2ef3588f36166ee8d59"
     },
     {
       "path": "articles/agent-report-cost-attribution.md",
@@ -1047,6 +1051,10 @@
     {
       "path": "en/articles/agent-python-compute-workbench-evolution.md",
       "sha256": "cdf458c68af71b36bc34df6b75effaf7a8a0d9f13d8295f7cb1772ba7c5a9953"
+    },
+    {
+      "path": "en/articles/agent-refactor-with-stable-contracts.md",
+      "sha256": "ce79d9dda9d97c0012df0600cb0bb007f69801a235d116591b7f52c26f6d3845"
     },
     {
       "path": "en/articles/agent-report-cost-attribution.md",
