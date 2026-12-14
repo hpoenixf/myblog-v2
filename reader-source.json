@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "3028c2c318d768b4c170f398a09f59e008db22f5",
+  "commit": "7584e3897863844b5e759345874918fa43684c89",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -188,7 +188,7 @@
     },
     {
       "path": "articles/agent-client-interaction-and-reading.md",
-      "sha256": "0729b32cf6ee7a35fcef7a1ef1cb4feb02223085e3881a48d7fd2580f007e557"
+      "sha256": "fbcf5572ca77723d53d1ab685a8439402923dc3d9c6ad3f2aae3b3b115d3e7c2"
     },
     {
       "path": "articles/agent-client-interaction-panorama.md",
@@ -352,7 +352,7 @@
     },
     {
       "path": "articles/agent-postgres-locks-and-async-boundaries.md",
-      "sha256": "5265b04de0735cf620d4bd82fe48bdfb2a9d7894cecf22d871c6161aa0975367"
+      "sha256": "5626fc383da144506d393243f968a8679003d130fb89891bf3b4d196c99ccad2"
     },
     {
       "path": "articles/agent-progressive-answer-coherence.md",
@@ -862,7 +862,7 @@
     },
     {
       "path": "en/articles/agent-client-interaction-and-reading.md",
-      "sha256": "de93de994d40c5c047e9c2256d6ca6b6a7b40a6ab3811238d97a88446758aed8"
+      "sha256": "0ca1a6f3dd386db2a9020512755a052c298a21df7e07c101d14b82c6962b8414"
     },
     {
       "path": "en/articles/agent-client-interaction-panorama.md",
@@ -1026,7 +1026,7 @@
     },
     {
       "path": "en/articles/agent-postgres-locks-and-async-boundaries.md",
-      "sha256": "580a8590167e03463cf76b9e94f6f2b0414de2ae056e8daf8d6e025b9dda63d5"
+      "sha256": "ea88b4d8a3a161ff551db6f5833bbab6796938b533d6449001a8ce927383dc32"
     },
     {
       "path": "en/articles/agent-progressive-answer-coherence.md",
