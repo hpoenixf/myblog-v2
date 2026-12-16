@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "110ee71f38ca32fcb842826fe5bb1602cfed8d23",
+  "commit": "a3f695a3ddecfe24002867930d478db8d5446110",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -399,7 +399,7 @@
       "sha256": "ed4b8e658ca24096f2bbacf25688649b654a3f88da8584272d54a5f6cc63df6f"
     },
     {
-      "sha256": "f008144412e413f3db58ae78e2c5a3f3ff7d594b9dde35fa150978ab2f813bd6",
+      "sha256": "2b60b67931d376cc2ebd028f4bed304e59db0347f184669709172896f8306324",
       "path": "articles/agent-role-transition-across-six-layers.md"
     },
     {
@@ -1081,7 +1081,7 @@
       "sha256": "284ad2c6727d47842c076240bfd21e2a5b195d944b6ac1a59f51f3b2567b3f7a"
     },
     {
-      "sha256": "a4a641c3245edec9e2db3f90e8d2735c80664683571516b54d9d49489c4bfc9a",
+      "sha256": "be4081dd2203a76bfa53093305dd1a18be51abf45297c87d4523d934903cb56e",
       "path": "en/articles/agent-role-transition-across-six-layers.md"
     },
     {
