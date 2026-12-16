@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "9e68846e1ca18ca2d94729763663391ef869a6ce",
+  "commit": "110ee71f38ca32fcb842826fe5bb1602cfed8d23",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -308,7 +308,7 @@
     },
     {
       "path": "articles/agent-independent-evolution-panorama.md",
-      "sha256": "349f53b60ba6a2deaba94b13b36f4ebb94caeaf1d4a84c0accdecdc5fc4c5b35"
+      "sha256": "96e17f191ecfd744a696d605be023fe7e53ee593dcfcf20a993657fa18b4029c"
     },
     {
       "path": "articles/agent-knowledge-retrieval-end-to-end.md",
@@ -376,7 +376,7 @@
     },
     {
       "path": "articles/agent-refactor-with-stable-contracts.md",
-      "sha256": "dfa88ecdf1392f10183b55a1dfdf318b91567b0cba883448b15c2c9f2e0efbb8"
+      "sha256": "d83340aa4a0f9e8bafd4f9e08f485536473e6c95b0e19f69042ee9e2c79045d7"
     },
     {
       "path": "articles/agent-report-cost-attribution.md",
@@ -990,7 +990,7 @@
     },
     {
       "path": "en/articles/agent-independent-evolution-panorama.md",
-      "sha256": "bb09fdec030e7ebde2fd73240c5c93509303ca6feaac24b863410f631b0b72dc"
+      "sha256": "e568581c19752209ab678596207bf6c8bf195d00c200d55e2fb798c6e91ba8e9"
     },
     {
       "path": "en/articles/agent-knowledge-retrieval-end-to-end.md",
@@ -1058,7 +1058,7 @@
     },
     {
       "path": "en/articles/agent-refactor-with-stable-contracts.md",
-      "sha256": "dc45901c0799a0f76b836a7e9fce0eaf598859e1c9646746e8f9fd5365e1c45a"
+      "sha256": "197ddc0dc724bf0dd9b7a81ac82a26259b90dc81557e0b180535c5125d400b4c"
     },
     {
       "path": "en/articles/agent-report-cost-attribution.md",
