@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "83f0336287d061a696d943cee0e3fe862b79e5e6",
+  "commit": "9e68846e1ca18ca2d94729763663391ef869a6ce",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -376,7 +376,7 @@
     },
     {
       "path": "articles/agent-refactor-with-stable-contracts.md",
-      "sha256": "4a8356818353b282d8a8f230e00a9427e6a75b7580f4e2ef3588f36166ee8d59"
+      "sha256": "dfa88ecdf1392f10183b55a1dfdf318b91567b0cba883448b15c2c9f2e0efbb8"
     },
     {
       "path": "articles/agent-report-cost-attribution.md",
@@ -605,7 +605,7 @@
     },
     {
       "path": "articles/open-etf-agent-material-version-workshop.md",
-      "sha256": "02400af53f1fc9118ad416fff6fcc15862870d36f2a93c840403db9b031c7708"
+      "sha256": "4710f173ad89b7f22ec761b2f0b56036e76f9d8a1d19bdd0f91272fe9beea449"
     },
     {
       "path": "articles/open-etf-agent-missing-answer-replay-workshop.md",
@@ -1058,7 +1058,7 @@
     },
     {
       "path": "en/articles/agent-refactor-with-stable-contracts.md",
-      "sha256": "ce79d9dda9d97c0012df0600cb0bb007f69801a235d116591b7f52c26f6d3845"
+      "sha256": "dc45901c0799a0f76b836a7e9fce0eaf598859e1c9646746e8f9fd5365e1c45a"
     },
     {
       "path": "en/articles/agent-report-cost-attribution.md",
@@ -1287,7 +1287,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-material-version-workshop.md",
-      "sha256": "63906c0245480a0ea69b7b23b4af3fe0bc3aa87e3208d313d2c273ac341446e1"
+      "sha256": "b660e3d163176ab668bdecd0510ed52f2603e16f99eabdb2e20a174615b9dd44"
     },
     {
       "path": "en/articles/open-etf-agent-missing-answer-replay-workshop.md",
@@ -1372,6 +1372,14 @@
     {
       "path": "en/articles/why-enterprises-still-need-agent-engineers.md",
       "sha256": "059905b810b8e062b31fc41122b49dafc9b85419178ab3125986f9e9321d1a21"
+    },
+    {
+      "path": "articles/agent-comparison-eligible-pairs.md",
+      "sha256": "e03b164fbea16a76966a875ae1b8fbe7dfc335d454b884fa20a4851af0a51a69"
+    },
+    {
+      "path": "en/articles/agent-comparison-eligible-pairs.md",
+      "sha256": "1fc219882c4b1f4ca8593035c21b34a686c456f69641cde867f5255afc4c93da"
     }
   ]
 }
