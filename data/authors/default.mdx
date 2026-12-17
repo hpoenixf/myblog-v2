@@ -6,29 +6,29 @@ email: hpoenixf@foxmail.com
 github: https://github.com/hpoenixf
 ---
 
-我是 hpoenixf，拥有 **10 年开发经验、5 年金融业务系统研发经验**。全栈偏前端，专注金融科技与 AI Agent 工程实践。
+我是 hpoenixf，从事软件研发，专注金融科技与 AI Agent 系统。
 
-2016 年起从事软件研发，具有前端工程背景，曾就职于阿里、腾讯及外企。我把前端与交互经验带入 Agent 系统设计，关注从业务需求、工程实现到结果交付的完整链路。这里分享可核对的实现、架构取舍与失败经验，帮助开发者把文章中的思路用于自己的工程判断。
+2016 年起从事软件研发，曾在阿里、腾讯及外企工作。我关心一项需求怎么从想法变成能用的产品，以及交付后能否核对结果、追溯来源。这里记录做过的实现、架构取舍和失败经验。
 
 我关注三个相互关联的问题：**怎样让金融数据与计算结果可信、怎样让 Agent 完成从研究到交付的完整任务、怎样用 AI 辅助研发并持续控制系统复杂度。**
 
 ### 正在做的公开项目
 
-我把 Agent 工程实践拆成两条相互对应的线：一条提供可运行的实现，一条解释设计取舍。
+想试产品，可以从 Fundlix 的合成资料开始；想看底层怎么做，可以读独立的工程文集。
 
-- **[Open ETF Agent](https://github.com/hpoenixf/open-etf-agent)**：面向开发者的研究 Agent 工程练习，从离线合成文档示例开始，逐步理解工具调用、子代理协作、结果交付与过程观测。可以对照文章运行代码、检查证据；它不是实时基金投研或交易服务。[阅读模块导览](https://hpoenixf.com/eff-agent-article/open-etf-agent)。
+- **[Fundlix](https://hpoenixf.com/fundlix/zh-CN/)**（原 Open ETF Agent）：可自部署的投资与财富研究工作台。用自带例子走完一次研究，再沿报告里的引用核对原文。它不是实时行情或交易服务。[查看开源仓库](https://github.com/hpoenixf/fundlix)。
 - **[ETF Agent Engineering Notes](https://hpoenixf.com/eff-agent-article/)**：围绕 Agent 模块机制、架构设计与研发方法的中英文工程笔记。把实现、验证入口和失败边界放在一起，方便读者顺着问题深入，而不只看结论。[文章源码](https://github.com/hpoenixf/eff-agent-article)。
 
 <div className="not-prose my-4 flex flex-col gap-3">
   <div className="flex flex-wrap items-center gap-2">
-    <span className="text-sm">Open ETF Agent</span>
-    <a href="https://github.com/hpoenixf/open-etf-agent/stargazers" aria-label="Open ETF Agent 的 GitHub Stars">
-      <img src="https://img.shields.io/github/stars/hpoenixf/open-etf-agent?style=flat" alt="Open ETF Agent GitHub Stars" height="20" loading="lazy" referrerPolicy="no-referrer" />
+    <span className="text-sm">Fundlix</span>
+    <a href="https://github.com/hpoenixf/fundlix/stargazers" aria-label="Fundlix 的 GitHub Stars">
+      <img src="https://img.shields.io/github/stars/hpoenixf/fundlix?style=flat" alt="Fundlix GitHub Stars" height="20" loading="lazy" referrerPolicy="no-referrer" />
     </a>
-    <a href="https://github.com/hpoenixf/open-etf-agent/commits/main/" aria-label="Open ETF Agent 的 main 提交记录">
-      <img src="https://img.shields.io/github/last-commit/hpoenixf/open-etf-agent/main?display_timestamp=committer&label=main%20updated" alt="Open ETF Agent main 最近提交" height="20" loading="lazy" referrerPolicy="no-referrer" />
+    <a href="https://github.com/hpoenixf/fundlix/commits/main/" aria-label="Fundlix 的 main 提交记录">
+      <img src="https://img.shields.io/github/last-commit/hpoenixf/fundlix/main?display_timestamp=committer&label=main%20updated" alt="Fundlix main 最近提交" height="20" loading="lazy" referrerPolicy="no-referrer" />
     </a>
-    <a className="text-sm underline" href="https://github.com/hpoenixf/open-etf-agent/commits/main/">提交记录</a>
+    <a className="text-sm underline" href="https://github.com/hpoenixf/fundlix/commits/main/">提交记录</a>
   </div>
   <div className="flex flex-wrap items-center gap-2">
     <span className="text-sm">Engineering Notes</span>
@@ -57,7 +57,7 @@ github: https://github.com/hpoenixf
 - **Agent 应用开发：** [从问题到交付的六层系统](https://hpoenixf.com/eff-agent-article/articles/017-prompt-to-answer-six-layer-panorama)、[Subagent 协作](https://hpoenixf.com/eff-agent-article/articles/agent-subagent-context-specialization)、[Python 工作台](https://hpoenixf.com/eff-agent-article/articles/agent-python-compute-workbench-evolution)。
 - **Agent 架构与系统思维：** [Model、Runtime、MCP、Skill 的分工](https://hpoenixf.com/eff-agent-article/articles/agent-model-runtime-mcp-skill-boundaries)、[模型会理解，代码才授权](https://hpoenixf.com/eff-agent-article/articles/011-model-understands-code-authorizes)、[否决权与 Run 终结权](https://hpoenixf.com/eff-agent-article/articles/agent-veto-authority-and-run-termination)。
 - **AI 辅助研发：** [Spec、Evidence 与研发关闭](/blog/026-agent-spec-evidence-workflow)、[按需加载的工程文档与 History](/blog/027-agent-context-document-history)。
-- **前端工程与交互：** [Relay 归一化机制的隐蔽问题](/blog/relay-id-issue)、[组件库与体验一致性](/blog/design-quality-assurance)，以及 [Agent 渐进式回答与修订](https://hpoenixf.com/eff-agent-article/articles/agent-progressive-answer-coherence)。
+- **交互与工程实践：** [Relay 归一化机制的隐蔽问题](/blog/relay-id-issue)、[组件库与体验一致性](/blog/design-quality-assurance)，以及 [Agent 渐进式回答与修订](https://hpoenixf.com/eff-agent-article/articles/agent-progressive-answer-coherence)。
 
 完整文章与架构图整理在 [ETF Agent Engineering Notes](https://hpoenixf.com/eff-agent-article/)，分为模块机制、架构设计与系统思考、AI Agent 研发工程实践三个入口。
 

@@ -3,7 +3,8 @@ const siteMetadata = {
   title: "hpoenixf's Blog",
   author: 'hpoenixf',
   headerTitle: "hpoenixf's Blog",
-  description: '10 年开发经验，5 年金融业务系统研发经验。全栈偏前端，记录 Agent 工程实践、系统架构与 AI 辅助研发',
+  description:
+    'hpoenixf 的个人博客，记录金融科技、AI Agent 工程实践与系统架构，也是开源投研项目 Fundlix 的入口。',
   language: 'en-us',
   theme: 'system', // system, dark or light
   siteUrl: 'https://hpoenixf.com/',
