@@ -43,7 +43,7 @@ jobs:
       - name: Check personal blog selection
         run: node scripts/blog-curation.mjs .
       - name: Test reader release contract
-        run: node --test scripts/reader-release.test.mjs scripts/check-tag-export.test.mjs scripts/blog-curation.test.mjs scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs
+        run: node --test scripts/reader-release.test.mjs scripts/check-tag-export.test.mjs scripts/blog-curation.test.mjs scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs scripts/fundlix-docs-release.test.mjs
       - name: Resolve immutable reader release
         id: reader
         run: echo "commit=$(node scripts/reader-release.mjs pin)" >> "$GITHUB_OUTPUT"
@@ -108,6 +108,20 @@ jobs:
           grep -q 'https://hpoenixf.com/eff-agent-article/articles/022-agent-entry-from-intent-to-direct-research' out/eff-agent-article/articles/022-agent-entry-from-intent-to-direct-research.html
       - name: Stamp canonical reader release
         run: node scripts/reader-release.mjs stamp reader-src out/eff-agent-article
+      - name: Resolve immutable Fundlix docs source
+        id: fundlixdocs
+        run: echo "commit=$(node scripts/fundlix-docs-release.mjs pin)" >> "$GITHUB_OUTPUT"
+      - name: Checkout Fundlix product docs
+        uses: actions/checkout@v4
+        with:
+          repository: hpoenixf/fundlix
+          ref: ${{ steps.fundlixdocs.outputs.commit }}
+          path: fundlix-src
+          persist-credentials: false
+          sparse-checkout: /docs-site/
+          sparse-checkout-cone-mode: false
+      - name: Verify and mount Fundlix product docs
+        run: node scripts/fundlix-docs-release.mjs mount fundlix-src out
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
@@ -136,3 +150,6 @@ jobs:
         timeout-minutes: 18
         run: node scripts/reader-release.mjs verify 900000
 
+      - name: Verify canonical Fundlix product docs
+        timeout-minutes: 8
+        run: node scripts/fundlix-docs-release.mjs verify 420000
