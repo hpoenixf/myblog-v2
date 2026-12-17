@@ -1,0 +1,19 @@
+# hpoenixf's Blog
+
+> Personal writing on financial technology, Agent engineering, and software architecture. Fundlix is the separate open-source product; Engineering Notes is the separate technical reading site.
+
+## Personal site
+
+- [Home](https://hpoenixf.com/): selected writing and public projects.
+- [About](https://hpoenixf.com/about): author and reading orientation.
+- [RSS](https://hpoenixf.com/feed.xml): public blog updates.
+
+## Fundlix
+
+- [产品与试用 · 简体中文](https://hpoenixf.com/fundlix/zh-CN/): 产品能力、本机试用、愿景与路线。
+- [Product and trial · English](https://hpoenixf.com/fundlix/): current capabilities, local trial, and planning.
+
+## Engineering Notes
+
+- [Technical article hub](https://hpoenixf.com/eff-agent-article/): engineering articles and learning materials.
+- [Curated bilingual article index](https://hpoenixf.com/eff-agent-article/llms.txt): selected engineering pages, not a duplicate archive.
