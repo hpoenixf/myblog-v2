@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "ebadecf5fb2dd38092ad214e3f87ba2cea2535bb",
+  "commit": "7110ee5df2500971ae4319e6994649f1724287ee",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1380,6 +1380,14 @@
     {
       "path": "en/articles/agent-comparison-eligible-pairs.md",
       "sha256": "1fc219882c4b1f4ca8593035c21b34a686c456f69641cde867f5255afc4c93da"
+    },
+    {
+      "path": "articles/switch-ai-assistants-memory-handoff.md",
+      "sha256": "87a5bc93c79e98a7519e87982405e25cd1d2b0abd25f8cbf1df22db220da635b"
+    },
+    {
+      "path": "en/articles/switch-ai-assistants-memory-handoff.md",
+      "sha256": "a574f0f97ebf6792e3cd5a1744ac5a9fa063bc5135bfc49038c17f4a9ec219db"
     }
   ]
 }
