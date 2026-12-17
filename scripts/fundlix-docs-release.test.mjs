@@ -15,7 +15,7 @@ import { join, resolve } from 'node:path'
 import { test } from 'node:test'
 import { loadLock, mount } from './fundlix-docs-release.mjs'
 
-function fixture(t) {
+function fixture(t, expand = false) {
   const root = mkdtempSync(resolve('.fundlix-docs-test-'))
   t.after(() => rmSync(root, { recursive: true, force: true }))
   const src = join(root, 'checkout')
@@ -28,7 +28,19 @@ function fixture(t) {
     'index.html': '<main>Fundlix</main>\n',
     'zh-CN/index.html': '<main lang="zh-CN">Fundlix 文档</main>\n',
   }
-  for (const [name, bytes] of Object.entries(originals)) writeFileSync(join(assets, name), bytes)
+  if (expand) {
+    for (const page of ['product', 'try', 'roadmap', 'reading']) {
+      originals[page + '/index.html'] = '<main>' + page + '</main>'
+      originals['zh-CN/' + page + '/index.html'] = '<main lang="zh-CN">' + page + '</main>'
+    }
+    originals['assets/fundlix-logo.svg'] = '<svg xmlns="http://www.w3.org/2000/svg"/>'
+    originals['assets/xiaoling.png'] = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])
+    originals['sitemap.xml'] = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>'
+  }
+  for (const [name, bytes] of Object.entries(originals)) {
+    mkdirSync(join(assets, name, '..'), { recursive: true })
+    writeFileSync(join(assets, name), bytes)
+  }
   writeFileSync(join(assets, 'not-on-site.md'), 'ignore this extra checkout file\n')
   const git = (...args) =>
     execFileSync('git', ['-C', src, ...args], {
@@ -94,7 +106,7 @@ test('rejects a mutable ref or unexpected file in the lock', (t) => {
     x.lockPath,
     JSON.stringify({ ...x.lock, files: { ...x.lock.files, 'not-on-site.md': '1'.repeat(64) } })
   )
-  assert.throws(() => loadLock(x.lockPath), /exactly three public files/)
+  assert.throws(() => loadLock(x.lockPath), /exact public file allowlist/)
 })
 
 test('rejects wrong checkout, changed bytes and symlinked file before writing', (t) => {
@@ -120,4 +132,31 @@ test('refuses to overwrite an existing route', (t) => {
   writeFileSync(join(target, 'index.html'), 'existing page')
   assert.throws(() => mount(x.src, x.out, x.lock), { code: 'EEXIST' })
   assert.equal(readFileSync(join(target, 'index.html'), 'utf8'), 'existing page')
+})
+
+test('mounts exact bilingual routes and binary brand assets, not neighboring checkout files', (t) => {
+  const x = fixture(t, true)
+  const target = join(x.out, 'fundlix')
+  mount(x.src, x.out, x.lock)
+  for (const [name, bytes] of Object.entries(x.originals))
+    assert.deepEqual(readFileSync(join(target, name)), Buffer.from(bytes))
+  assert.ok(!existsSync(join(target, 'not-on-site.md')))
+})
+
+test('refuses a symlink at an intermediate source directory', (t) => {
+  const x = fixture(t, true)
+  const target = join(x.out, 'fundlix')
+  const parent = join(x.assets, 'zh-CN/reading')
+  rmSync(parent, { recursive: true })
+  symlinkSync('../product', parent)
+  assert.throws(() => mount(x.src, x.out, x.lock), /regular directory/)
+  assert.ok(!existsSync(target))
+})
+
+test('refuses a partial bilingual lock or a key that traverses directories', (t) => {
+  const x = fixture(t, true)
+  delete x.lock.files['zh-CN/roadmap/index.html']
+  assert.throws(() => mount(x.src, x.out, x.lock), /exact public file allowlist/)
+  x.lock.files['../index.html'] = x.lock.files['index.html']
+  assert.throws(() => mount(x.src, x.out, x.lock), /exact public file allowlist/)
 })

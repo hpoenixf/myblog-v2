@@ -1,8 +1,19 @@
 {
-  "commit": "d95529d5d95f26dee17f8c5307cf4880aa138caa",
+  "commit": "caa040c35498fbe5cfad36b53643dde400dbead5",
   "files": {
-    "docs.css": "47055c27c332180830f02cfd694c33c89a80a8ce97885d69159aab73e7f3b9f6",
-    "index.html": "5c642d1ef98f338500d2e65bf46516ae8f8b69a6c3569efe6356ab259fe4c033",
-    "zh-CN/index.html": "b7cd1590a1e2da5fbdc1a1f8ea99110172f866b8650f0a7c580af89962c62377"
+    "assets/fundlix-logo.svg": "2ad5705c112bef5d21c155579d53075c656a25d5b5ecb62e9c4fb425d7256a46",
+    "assets/xiaoling.png": "508168dd752b600d2c57895b1b0bd5d62f682d4193d28dcc40d0786b6888a0d8",
+    "docs.css": "1257f18e3a4a32c94c4f63a1b44a2d2e23da7bbd01f75f2bbc1ad1600cea6da0",
+    "index.html": "e48c58f6b661451d76397f8c1440cc5efed4ffd74bc1377a5acfc3a7ec2b93e2",
+    "product/index.html": "3b5bf6e64769aefd37a48a22e967399b10a0961d74c4825fee115d2d698fd66d",
+    "reading/index.html": "1c9c0c2c35ddcb14314695c3da2aa6322d4cb29dd8bfd395d22fdd37d76b762b",
+    "roadmap/index.html": "ae26bff5593c8aea901f0f19f0e19b5ce00e4390c05468b982bd428e0e7edd9c",
+    "sitemap.xml": "2af85c440e6d2a46d311a922ee2a7b0b314b11839cbb0e85922ea943e7d39af5",
+    "try/index.html": "a0d66c2492f3e60697ac816a275d851d4086fa8a1add921a9aff8b3699dfaa75",
+    "zh-CN/index.html": "7298372240eeecce88c47b16079b33d16e7e2f101398b33cf55d476afea387c1",
+    "zh-CN/product/index.html": "a70862209e36fb44d0b3b5e9fe1368ea06b2abc790d0b6247efb3a0078c187f4",
+    "zh-CN/reading/index.html": "1c40cc5e2fa1aaf2f0c3dd9a0869141578f9985cad951f82f9d22bb835323e14",
+    "zh-CN/roadmap/index.html": "ac0db654921b8d96d63100b2e0c6b08b4d2a9bca361876d461b86663dcaac589",
+    "zh-CN/try/index.html": "4eda3bdefad3d46a16eceb1e9a7944e37ccb9d4c223152e42bd26ca22af84362"
   }
 }

@@ -2,11 +2,33 @@ import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { lstatSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { resolve } from 'node:path'
+import { dirname, resolve } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { pathToFileURL } from 'node:url'
 
-const files = ['docs.css', 'index.html', 'zh-CN/index.html']
+const v1Files = ['docs.css', 'index.html', 'zh-CN/index.html']
+const pages = [
+  'index.html',
+  'product/index.html',
+  'reading/index.html',
+  'roadmap/index.html',
+  'try/index.html',
+]
+const v2Files = [
+  ...pages,
+  ...pages.map((name) => 'zh-CN/' + name),
+  'assets/fundlix-logo.svg',
+  'assets/xiaoling.png',
+  'docs.css',
+  'sitemap.xml',
+].sort()
+const mimeByExtension = {
+  css: 'text/css',
+  html: 'text/html',
+  png: 'image/png',
+  svg: 'image/svg+xml',
+}
+
 const mountPath = 'fundlix'
 const canonical = 'https://hpoenixf.com/fundlix/'
 const lockFile = new URL('../fundlix-docs-source.json', import.meta.url)
@@ -14,17 +36,20 @@ const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex')
 const commitPattern = /^[a-f0-9]{40}$/
 const digestPattern = /^[a-f0-9]{64}$/
 
+function lockedFiles(data) {
+  const files = Object.keys(data.files).sort()
+  const expected = files.length === v1Files.length ? v1Files : v2Files
+  assert.deepEqual(files, expected, 'Fundlix docs lock must match an exact public file allowlist')
+  for (const name of files)
+    assert.match(data.files[name], digestPattern, 'Invalid SHA-256 for ' + name)
+  return files
+}
+
 export function loadLock(url = lockFile) {
   const data = JSON.parse(readFileSync(url, 'utf8'))
   assert.deepEqual(Object.keys(data).sort(), ['commit', 'files'])
   assert.match(data.commit, commitPattern, 'Fundlix source must be a complete lowercase Git SHA')
-  assert.deepEqual(
-    Object.keys(data.files).sort(),
-    files,
-    'Fundlix docs must lock exactly three public files'
-  )
-  for (const name of files)
-    assert.match(data.files[name], digestPattern, 'Invalid SHA-256 for ' + name)
+  lockedFiles(data)
   return data
 }
 
@@ -52,7 +77,13 @@ export function mount(sourceDir, outDir, lock) {
   const publicDir = resolve(docsDir, 'public')
   directory(docsDir)
   directory(publicDir)
-  directory(resolve(publicDir, 'zh-CN'))
+  const files = lockedFiles(lock)
+  const parents = [...new Set(files.map(dirname))].filter((name) => name !== '.').sort()
+  for (const name of parents) {
+    const segments = name.split('/')
+    for (let depth = 1; depth <= segments.length; depth++)
+      directory(resolve(publicDir, ...segments.slice(0, depth)))
+  }
   const checked = files.map((name) => {
     const bytes = regularFile(resolve(publicDir, name))
     assert.equal(sha256(bytes), lock.files[name], 'Fundlix source content mismatch: ' + name)
@@ -61,7 +92,7 @@ export function mount(sourceDir, outDir, lock) {
   // Non-recursive mkdir deliberately refuses anything the blog already mounts here.
   const target = resolve(outDir, mountPath)
   mkdirSync(target)
-  mkdirSync(resolve(target, 'zh-CN'))
+  for (const name of parents) mkdirSync(resolve(target, name), { recursive: true })
   for (const [name, bytes] of checked) writeFileSync(resolve(target, name), bytes, { flag: 'wx' })
   writeFileSync(
     resolve(target, 'docs-release.json'),
@@ -78,7 +109,7 @@ async function readLive(url, mime) {
   })
   assert.equal(response.status, 200, 'Unexpected HTTP status: ' + url)
   assert.ok(
-    response.headers.get('content-type')?.startsWith(mime),
+    mime.includes(response.headers.get('content-type')?.split(';')[0].trim()),
     'Unexpected content type: ' + url
   )
   return Buffer.from(await response.arrayBuffer())
@@ -89,22 +120,37 @@ async function verifyLive(lock, timeBudget) {
   let failure
   do {
     try {
-      const manifest = await readLive(canonical + 'docs-release.json', 'application/json')
+      const manifest = await readLive(canonical + 'docs-release.json', ['application/json'])
       assert.deepEqual(
         JSON.parse(manifest.toString('utf8')),
         receipt(lock),
         'Public receipt does not match source lock'
       )
+      const files = lockedFiles(lock)
       for (const name of files) {
         const route = name.replace(/index\.html$/, '')
-        const mime = name.endsWith('.css') ? 'text/css' : 'text/html'
+        const mime = name.endsWith('.xml')
+          ? ['application/xml', 'text/xml']
+          : [mimeByExtension[name.split('.').at(-1)]]
         assert.equal(
           sha256(await readLive(canonical + route, mime)),
           lock.files[name],
           'Published content mismatch: ' + route
         )
       }
-      console.log('Verified Fundlix product docs receipt and three exact public files.')
+      if (files.includes('sitemap.xml')) {
+        const robots = await readLive(new URL('/robots.txt', canonical).href, ['text/plain'])
+        assert.ok(
+          robots
+            .toString('utf8')
+            .split(/\r?\n/)
+            .includes('Sitemap: ' + canonical + 'sitemap.xml'),
+          'Root robots.txt does not advertise the Fundlix sitemap'
+        )
+      }
+      console.log(
+        'Verified Fundlix product docs receipt and ' + files.length + ' exact public files.'
+      )
       return
     } catch (error) {
       failure = error
