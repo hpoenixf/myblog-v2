@@ -10,7 +10,11 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: [`${siteUrl}/sitemap.xml`, `${siteUrl}/eff-agent-article/sitemap.xml`],
+    sitemap: [
+      `${siteUrl}/sitemap.xml`,
+      `${siteUrl}/eff-agent-article/sitemap.xml`,
+      `${siteUrl}/fundlix/sitemap.xml`,
+    ],
     host: siteUrl,
   }
 }
