@@ -22,11 +22,13 @@ const v2Files = [
   'docs.css',
   'sitemap.xml',
 ].sort()
+const v3Files = [...v2Files, 'overview.txt', 'zh-CN/overview.txt'].sort()
 const mimeByExtension = {
   css: 'text/css',
   html: 'text/html',
   png: 'image/png',
   svg: 'image/svg+xml',
+  txt: 'text/plain',
 }
 
 const mountPath = 'fundlix'
@@ -38,7 +40,9 @@ const digestPattern = /^[a-f0-9]{64}$/
 
 function lockedFiles(data) {
   const files = Object.keys(data.files).sort()
-  const expected = files.length === v1Files.length ? v1Files : v2Files
+  const expected = [v1Files, v2Files, v3Files].find(
+    (candidate) => candidate.length === files.length
+  )
   assert.deepEqual(files, expected, 'Fundlix docs lock must match an exact public file allowlist')
   for (const name of files)
     assert.match(data.files[name], digestPattern, 'Invalid SHA-256 for ' + name)
