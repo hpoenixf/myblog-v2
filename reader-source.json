@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "7144ee3804ebc9ee9f336405be08f0ecd927e1bc",
+  "commit": "d148ef34d17dc3ea0f146de41487666e0245256f",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1388,6 +1388,14 @@
     {
       "path": "en/articles/switch-ai-assistants-memory-handoff.md",
       "sha256": "a574f0f97ebf6792e3cd5a1744ac5a9fa063bc5135bfc49038c17f4a9ec219db"
+    },
+    {
+      "path": "articles/agent-before-reasoning.md",
+      "sha256": "3ff2fac43cdddb58e6bf4e6cf4a2ca6fbc76de773b548e86762f81188aa89227"
+    },
+    {
+      "path": "en/articles/agent-before-reasoning.md",
+      "sha256": "c9a82ef7c7f0c9611d6070d7260459b6a9e7cc3d821a3e1a97e28f4cc2b3496d"
     }
   ]
 }
