@@ -15,7 +15,7 @@ import { join, resolve } from 'node:path'
 import { test } from 'node:test'
 import { loadLock, mount } from './fundlix-docs-release.mjs'
 
-function fixture(t, expand = false) {
+function fixture(t, expand = false, overviews = false) {
   const root = mkdtempSync(resolve('.fundlix-docs-test-'))
   t.after(() => rmSync(root, { recursive: true, force: true }))
   const src = join(root, 'checkout')
@@ -36,6 +36,10 @@ function fixture(t, expand = false) {
     originals['assets/fundlix-logo.svg'] = '<svg xmlns="http://www.w3.org/2000/svg"/>'
     originals['assets/xiaoling.png'] = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])
     originals['sitemap.xml'] = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>'
+  }
+  if (overviews) {
+    originals['overview.txt'] = 'Fundlix: Research you can check again.\n'
+    originals['zh-CN/overview.txt'] = 'Fundlix：做一次研究，之后还能核对。\n'
   }
   for (const [name, bytes] of Object.entries(originals)) {
     mkdirSync(join(assets, name, '..'), { recursive: true })
@@ -141,6 +145,18 @@ test('mounts exact bilingual routes and binary brand assets, not neighboring che
   for (const [name, bytes] of Object.entries(x.originals))
     assert.deepEqual(readFileSync(join(target, name)), Buffer.from(bytes))
   assert.ok(!existsSync(join(target, 'not-on-site.md')))
+})
+
+test('mounts both plain-text overviews byte-for-byte and rejects a one-language overview lock', (t) => {
+  const x = fixture(t, true, true)
+  const partial = { ...x.lock, files: { ...x.lock.files } }
+  delete partial.files['zh-CN/overview.txt']
+  assert.throws(() => mount(x.src, x.out, partial), /exact public file allowlist/)
+  assert.ok(!existsSync(join(x.out, 'fundlix')))
+  mount(x.src, x.out, x.lock)
+  for (const name of ['overview.txt', 'zh-CN/overview.txt']) {
+    assert.equal(readFileSync(join(x.out, 'fundlix', name), 'utf8'), x.originals[name])
+  }
 })
 
 test('refuses a symlink at an intermediate source directory', (t) => {
