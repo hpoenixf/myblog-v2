@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "5a011be42ccbdce6cfd4796240ae9e09d85c1e80",
+  "commit": "559157e84cfcefbb2a227919a1d24751d6b6dff3",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1396,6 +1396,14 @@
     {
       "path": "en/articles/agent-before-reasoning.md",
       "sha256": "c9a82ef7c7f0c9611d6070d7260459b6a9e7cc3d821a3e1a97e28f4cc2b3496d"
+    },
+    {
+      "path": "articles/open-source-contribution-loop.md",
+      "sha256": "38d0cf628b0e730aa3d2c1f1750aa90320d78ff62ee032ea9036bdb5b6b6b2ca"
+    },
+    {
+      "path": "en/articles/open-source-contribution-loop.md",
+      "sha256": "2f3de0e3c7480b0cb2a4aea5df749dae74a81a10e580063972e47cdd29ddba51"
     }
   ]
 }
