@@ -40,7 +40,9 @@ const digestPattern = /^[a-f0-9]{64}$/
 
 function lockedFiles(data) {
   const files = Object.keys(data.files).sort()
-  const expected = [v1Files, v2Files, v3Files].find((candidate) => candidate.length === files.length)
+  const expected = [v1Files, v2Files, v3Files].find(
+    (candidate) => candidate.length === files.length
+  )
   assert.deepEqual(files, expected, 'Fundlix docs lock must match an exact public file allowlist')
   for (const name of files)
     assert.match(data.files[name], digestPattern, 'Invalid SHA-256 for ' + name)
