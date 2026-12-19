@@ -15,7 +15,7 @@ import { join, resolve } from 'node:path'
 import { test } from 'node:test'
 import { loadLock, mount } from './fundlix-docs-release.mjs'
 
-function fixture(t, expand = false, overviews = false) {
+function fixture(t, expand = false, overviews = false, matrix = false) {
   const root = mkdtempSync(resolve('.fundlix-docs-test-'))
   t.after(() => rmSync(root, { recursive: true, force: true }))
   const src = join(root, 'checkout')
@@ -29,7 +29,9 @@ function fixture(t, expand = false, overviews = false) {
     'zh-CN/index.html': '<main lang="zh-CN">Fundlix 文档</main>\n',
   }
   if (expand) {
-    for (const page of ['product', 'try', 'roadmap', 'reading']) {
+    const routes = ['product', 'try', 'roadmap', 'reading']
+    if (matrix) routes.push('data', 'eval', 'suite')
+    for (const page of routes) {
       originals[page + '/index.html'] = '<main>' + page + '</main>'
       originals['zh-CN/' + page + '/index.html'] = '<main lang="zh-CN">' + page + '</main>'
     }
@@ -175,4 +177,22 @@ test('refuses a partial bilingual lock or a key that traverses directories', (t)
   assert.throws(() => mount(x.src, x.out, x.lock), /exact public file allowlist/)
   x.lock.files['../index.html'] = x.lock.files['index.html']
   assert.throws(() => mount(x.src, x.out, x.lock), /exact public file allowlist/)
+})
+
+test('requires both locales for every project before mounting the matrix', (t) => {
+  const x = fixture(t, true, true, true)
+  for (const route of ['data', 'eval', 'suite']) {
+    const partial = { ...x.lock, files: { ...x.lock.files } }
+    delete partial.files['zh-CN/' + route + '/index.html']
+    assert.throws(() => mount(x.src, x.out, partial), /exact public file allowlist/)
+  }
+  const swapped = { ...x.lock, files: { ...x.lock.files } }
+  swapped.files['unreviewed.html'] = swapped.files['data/index.html']
+  delete swapped.files['data/index.html']
+  assert.throws(() => mount(x.src, x.out, swapped), /exact public file allowlist/)
+  assert.ok(!existsSync(join(x.out, 'fundlix')))
+  mount(x.src, x.out, x.lock)
+  assert.equal(Object.keys(x.originals).length, 22)
+  for (const [name, bytes] of Object.entries(x.originals))
+    assert.deepEqual(readFileSync(join(x.out, 'fundlix', name)), Buffer.from(bytes))
 })
