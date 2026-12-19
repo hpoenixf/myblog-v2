@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "c5a92722f75399a53b5139bad8e2779910e13c37",
+  "commit": "57b1b095bb5362851a0bcfa8a2779357fc61dcd7",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -565,6 +565,18 @@
     {
       "path": "articles/financial-business-agent-trusted-handoff.md",
       "sha256": "6315709255649dd9c78d3569766b17241e0e92ee48c3e73ec1d48a16378abc0d"
+    },
+    {
+      "path": "articles/fundlix-credential-lifecycle-panorama.md",
+      "sha256": "64c17b259982e115ff6ed50fd054c2c8c759238b08d6885ca0436f75cd0c80ed"
+    },
+    {
+      "path": "articles/fundlix-data-source-to-report-panorama.md",
+      "sha256": "d72da08b2c442eed7b3f677533568842e49e11b6262d4aa2a894c63f41e27422"
+    },
+    {
+      "path": "articles/fundlix-eval-release-evidence-panorama.md",
+      "sha256": "7b36014fb796bf1c9bd8772dbef9d5da4b4e930ad80d77f4c2ecc4eff16a6b23"
     },
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
@@ -1267,6 +1279,18 @@
     {
       "path": "en/articles/financial-business-agent-trusted-handoff.md",
       "sha256": "99c954bd8b7762dbff55a9acf95a45491995d5e105b2cc0767deaabedf007721"
+    },
+    {
+      "path": "en/articles/fundlix-credential-lifecycle-panorama.md",
+      "sha256": "0e0dc822140a2b8218ae35ad1f346133f41d6ab9127b1f323c66209f8b4bdfdb"
+    },
+    {
+      "path": "en/articles/fundlix-data-source-to-report-panorama.md",
+      "sha256": "14638954eade2f850dbb8138965ef151b3b5e7b8540d9fcf92de0b4fc3cda3af"
+    },
+    {
+      "path": "en/articles/fundlix-eval-release-evidence-panorama.md",
+      "sha256": "5cb718e99b8100b25275c8a645ee51a8b4ba57bc80443e6808c8c3746c04ff3d"
     },
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
