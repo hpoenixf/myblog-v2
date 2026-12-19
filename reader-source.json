@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "c6f5086cde3f647d7786701fdd9328ffca566921",
+  "commit": "b7d60edd57e12dc1b7a9bd4f3ee6c0bf8a45a7fd",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -645,7 +645,7 @@
     },
     {
       "path": "articles/open-etf-agent-staged-deployment.md",
-      "sha256": "d6c1a9670e6b5a7a0ac9d871a08f54318a485a3f61736b26a12969eca7953280"
+      "sha256": "6d53b2035ccaa96c8f6bf2fdcc20be2cde1c5bf8035a3dfd2390802b06c8f488"
     },
     {
       "path": "articles/open-etf-agent-v01-first-readable-report.md",
@@ -1347,7 +1347,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-staged-deployment.md",
-      "sha256": "cb1aeb3cf54ead25be121597c9d25f8ff7b927ba7bb3229163a54a599605665b"
+      "sha256": "9a6f6fd68ba1916bab5017a7c9b9b07c9883cca064a2537b0774b5cf83bac029"
     },
     {
       "path": "en/articles/open-etf-agent-v01-first-readable-report.md",
