@@ -23,6 +23,13 @@ const v2Files = [
   'sitemap.xml',
 ].sort()
 const v3Files = [...v2Files, 'overview.txt', 'zh-CN/overview.txt'].sort()
+const v4Files = [
+  ...v3Files,
+  ...['data', 'eval', 'suite'].flatMap((route) => [
+    route + '/index.html',
+    'zh-CN/' + route + '/index.html',
+  ]),
+].sort()
 const mimeByExtension = {
   css: 'text/css',
   html: 'text/html',
@@ -40,7 +47,7 @@ const digestPattern = /^[a-f0-9]{64}$/
 
 function lockedFiles(data) {
   const files = Object.keys(data.files).sort()
-  const expected = [v1Files, v2Files, v3Files].find(
+  const expected = [v1Files, v2Files, v3Files, v4Files].find(
     (candidate) => candidate.length === files.length
   )
   assert.deepEqual(files, expected, 'Fundlix docs lock must match an exact public file allowlist')
