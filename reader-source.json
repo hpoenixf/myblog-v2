@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "39af70a127985d76d9c77e258ccab708f49c1f55",
+  "commit": "d33a4d685324bb60fe1cba67af7325b2a505a259",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -272,7 +272,7 @@
     },
     {
       "path": "articles/agent-engineering-suite.md",
-      "sha256": "5833a5a1df4d075c49b840909e002f056c1cf391f4e748f751114ac543102d9f"
+      "sha256": "55157c049f07384f9122c4a0266169b67d32aa2521a67762702cfcea448460f2"
     },
     {
       "path": "articles/agent-evaluation-effective-identity-reuse.md",
@@ -986,7 +986,7 @@
     },
     {
       "path": "en/articles/agent-engineering-suite.md",
-      "sha256": "1450e774c8b3cee397e35214bb396eb5e27125b7bc90d0afb3e9acaf26087c4c"
+      "sha256": "b57914b7da7de1244cc139ac0db3984584559537dcf8643dc93e0f163e5b09e8"
     },
     {
       "path": "en/articles/agent-evaluation-effective-identity-reuse.md",

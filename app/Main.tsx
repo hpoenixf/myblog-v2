@@ -18,18 +18,25 @@ export default function Home({ posts }) {
             className="space-y-3 rounded-lg border border-emerald-200 bg-emerald-50 p-5 dark:border-emerald-800 dark:bg-emerald-950"
           >
             <p className="text-xs font-semibold tracking-wide text-emerald-800 dark:text-emerald-300">
-              开源产品
+              我的开源项目
             </p>
             <h2
               id="fundlix-entry-title"
               className="text-xl font-semibold text-gray-900 dark:text-gray-100"
             >
-              Fundlix：可核对的投研工作台
+              从一份投资报告，到四个开源项目
             </h2>
             <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
-              沿报告引用回查原文，再打开同一份结果。可以从合成资料试一次，不用提供个人数据或模型密钥。
+              我用 Fundlix 做研究，用 Fundlix Data 核对数据，用 Fundlix Eval 检查回答，再用 Agent
+              Engineering Suite 追踪改动和交付。
             </p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+              <Link
+                href="/projects"
+                className="font-semibold text-emerald-900 underline underline-offset-4 dark:text-emerald-200"
+              >
+                四个项目与我的愿景 →
+              </Link>
               <a
                 href="https://hpoenixf.com/fundlix/zh-CN/"
                 className="text-emerald-800 underline-offset-4 hover:underline dark:text-emerald-300"
@@ -40,7 +47,7 @@ export default function Home({ posts }) {
                 href="https://github.com/hpoenixf/fundlix"
                 className="text-emerald-800 underline-offset-4 hover:underline dark:text-emerald-300"
               >
-                项目源码 ↗
+                Fundlix 源码 ↗
               </a>
             </div>
           </section>
