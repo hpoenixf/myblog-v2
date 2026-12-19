@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "d33a4d685324bb60fe1cba67af7325b2a505a259",
+  "commit": "c30039c77ac38798acd0d578772c6db909791f12",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -568,15 +568,15 @@
     },
     {
       "path": "articles/fundlix-credential-lifecycle-panorama.md",
-      "sha256": "64c17b259982e115ff6ed50fd054c2c8c759238b08d6885ca0436f75cd0c80ed"
+      "sha256": "1deb981e0337d4ea94f66772482640b327fed318ed5d64c1f5ba58273f02f99b"
     },
     {
       "path": "articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "d72da08b2c442eed7b3f677533568842e49e11b6262d4aa2a894c63f41e27422"
+      "sha256": "56fe894125db269c1df98a96e391ea9d91ae478e1a04374e186b1db37e146def"
     },
     {
       "path": "articles/fundlix-eval-release-evidence-panorama.md",
-      "sha256": "7b36014fb796bf1c9bd8772dbef9d5da4b4e930ad80d77f4c2ecc4eff16a6b23"
+      "sha256": "1dec32bfc6ab1dacba2795e5291e4f4b7098708ecc534bf6e0b5fa11feb49b24"
     },
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
@@ -1282,15 +1282,15 @@
     },
     {
       "path": "en/articles/fundlix-credential-lifecycle-panorama.md",
-      "sha256": "0e0dc822140a2b8218ae35ad1f346133f41d6ab9127b1f323c66209f8b4bdfdb"
+      "sha256": "bb540c67f217b92fc3b2425b25e6fc60c26effa0a0a85b3e039e1099a998e8a7"
     },
     {
       "path": "en/articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "14638954eade2f850dbb8138965ef151b3b5e7b8540d9fcf92de0b4fc3cda3af"
+      "sha256": "084f3cf48a5e9bf2ead7acfea3364b7b87f860c0e13f36d2d812cdfe093f8ddd"
     },
     {
       "path": "en/articles/fundlix-eval-release-evidence-panorama.md",
-      "sha256": "5cb718e99b8100b25275c8a645ee51a8b4ba57bc80443e6808c8c3746c04ff3d"
+      "sha256": "c6193cb879c2310d6b86e4ea5011678fae95ffe950f87a62db056e16f971b5ee"
     },
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
