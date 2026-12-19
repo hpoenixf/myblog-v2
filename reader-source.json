@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "559157e84cfcefbb2a227919a1d24751d6b6dff3",
+  "commit": "c83cb762520e03d17868ba8fc5e34c585b057f51",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -1404,6 +1404,14 @@
     {
       "path": "en/articles/open-source-contribution-loop.md",
       "sha256": "2f3de0e3c7480b0cb2a4aea5df749dae74a81a10e580063972e47cdd29ddba51"
+    },
+    {
+      "path": "articles/fundlix-eval-score-is-not-verdict.md",
+      "sha256": "0bc03be37e1852d761f2f9a74c197160448dfe223289431aac3821f8574c098f"
+    },
+    {
+      "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
+      "sha256": "b0a1eeea91cebe9db00183938f2dc7f0f4dad0121f0b39a3423b34305bf72458"
     }
   ]
 }
