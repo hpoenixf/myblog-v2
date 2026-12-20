@@ -1,27 +1,27 @@
 {
-  "commit": "9d323fab124ab938ee4b1e056a525e9a41cb8346",
+  "commit": "4e0551202be9b884b0b723d0eaa7da719014a6a4",
   "files": {
     "assets/fundlix-logo.svg": "2ad5705c112bef5d21c155579d53075c656a25d5b5ecb62e9c4fb425d7256a46",
     "assets/xiaoling.png": "508168dd752b600d2c57895b1b0bd5d62f682d4193d28dcc40d0786b6888a0d8",
     "data/index.html": "5eb062baac6cb7cec34dd70480aaac2ea1f540bde3c1b11555e4ad7e789f39ee",
     "docs.css": "adcdbfd2246e6049a16e5462c64a725c889c7ca6dc8f8ad35622c87514dc3c7b",
     "eval/index.html": "858d29c8fdc2ebe3555ab58b9ab07329c6a263660125052c3e4ffca844933489",
-    "index.html": "dc5414504a1cce6b9dc11b8375a634bd13111c24ccda8c6f500638ff513ea98e",
-    "overview.txt": "62f79ca759cfa35f9e629283a5695e4766c3ace397c43959812077f1eeb3e3ef",
+    "index.html": "f6308b11371d13ff08c7451276a43fe910dc4a4d6595b23d498becaef1d802d4",
+    "overview.txt": "a3ecb3c59ed538383f08026fa2ccd3acb9ee4802e8ede00a4d70487b6316d60e",
     "product/index.html": "8319d13d45142f18eb5d19adda81fe4ba39269720e3dc3caf06efe6d7caf5f95",
     "reading/index.html": "4c4e148dfe23c17b45b61fe891d950bf5f0ca79d6b66eb82b083787bc2240f20",
     "roadmap/index.html": "9ccad4bf3ced2eb7732fd6c9d244ada17146d4edfc7f7a283cea9b01a7fce063",
     "sitemap.xml": "9a9fb1537a4867ee3c89ed46c8d92451ac50430adcbbe1e611d7ff5b5ac685f2",
     "suite/index.html": "cd8e5f92e6123c7901af4654957b0830fa474ce1b0fd4dcdb5c648d71f162c55",
-    "try/index.html": "f48b6a4186f633da70dd9d71d7e540ae6758faad5b59c9ceefda9f000de64a87",
+    "try/index.html": "b451b70a82bfc8e20533a1e7dfd58e15fa7d74ba7cc585e624b25c97aff8968c",
     "zh-CN/data/index.html": "1578464e4fa6d23b7750bbbbddec9a61386c7fbff6069d77e555d9760b49cf34",
     "zh-CN/eval/index.html": "26b51527a88c21dbd9edd870f88ead1dbd7e1dd76cbca4565f0ebb26f7aa0cb1",
-    "zh-CN/index.html": "a09d4e5b7acb8d115eca8862541fc23cdd2c775160c47aabb7cde8c9906bed2f",
-    "zh-CN/overview.txt": "f706e43e0199703d99a17e8a0df453b5b86dd3fb40b72931b8c96303048f8f3c",
+    "zh-CN/index.html": "2c7481bee79f308e299ad8e7ebbec9a9ddfc1d195c0ff0d8f4a631f422d97344",
+    "zh-CN/overview.txt": "fab5f642db297788b2005f63302c9a45a97e0f08be48354acbb656e2ce4e7203",
     "zh-CN/product/index.html": "74104ad295bcd7d57578450e02508eddffe4162a7cc710a6674d71e5e9496d00",
     "zh-CN/reading/index.html": "76a3c4a669f61a28ab273347121fa07ba84488838abbece65f6f04313e4b1df0",
     "zh-CN/roadmap/index.html": "7dd9df0be6253171e6d4bf0f6455e12f115708044cc7c6f2a2c0cb122275a636",
     "zh-CN/suite/index.html": "56cc9f725d8c92c709bc6b78ee6f4dd6e976cdafa20279c21f477cd5fbe63e44",
-    "zh-CN/try/index.html": "d3a777c969634f81a5cf23a23dbaf4d08e8a79708c12ac237916f877c18556d0"
+    "zh-CN/try/index.html": "b10eb8bbf343b992db2694bcb266fa286b58e68f048ebd09958f10c9cfb03f9c"
   }
 }
