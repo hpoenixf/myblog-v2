@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "c30039c77ac38798acd0d578772c6db909791f12",
+  "commit": "5dead2bdb047b34893ade4912cf23d5184ec980a",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -503,6 +503,10 @@
       "sha256": "1cd25f95d246d090bdfead375f4ada22583ce0ff562e63c54c61a1be14619a1c"
     },
     {
+      "path": "articles/cli-json-errors-beyond-stderr.md",
+      "sha256": "3fcbcf4810f4df26b698f2f973cd40fec54b1dfa4bcf62a11945aafa226c075f"
+    },
+    {
       "path": "articles/code-cheaper-systems-harder-to-evolve.md",
       "sha256": "14404075f0e430e349bb02aa751dbffe7e5f7048f4fd75f5528d55decfb75edc"
     },
@@ -702,6 +706,10 @@
     {
       "path": "articles/switch-ai-assistants-memory-handoff.md",
       "sha256": "87a5bc93c79e98a7519e87982405e25cd1d2b0abd25f8cbf1df22db220da635b"
+    },
+    {
+      "path": "articles/test-the-artifact-you-ship.md",
+      "sha256": "34cec7cc5e6d91783105597b670a963462bfd2daf8b87e8adc1120685178fc8d"
     },
     {
       "path": "articles/tool-results-outside-model-context.md",
@@ -1217,6 +1225,10 @@
       "sha256": "dafd869292de2418b2543bec5a84d67bf0670eeb09ae7550023cf80fc088f988"
     },
     {
+      "path": "en/articles/cli-json-errors-beyond-stderr.md",
+      "sha256": "a5c6119f5d2cc6a16fc3c002cb4349f00fdd67545be9e060362d5ebfbb942952"
+    },
+    {
       "path": "en/articles/code-cheaper-systems-harder-to-evolve.md",
       "sha256": "c3e2f8edeee6e10985ef104d6340085aad38dcb52eab161c76c7aa67eef99aeb"
     },
@@ -1416,6 +1428,10 @@
     {
       "path": "en/articles/switch-ai-assistants-memory-handoff.md",
       "sha256": "a574f0f97ebf6792e3cd5a1744ac5a9fa063bc5135bfc49038c17f4a9ec219db"
+    },
+    {
+      "path": "en/articles/test-the-artifact-you-ship.md",
+      "sha256": "1223045693f0cea7a5888fd1c0c676aad411f45eb76e28e9a4861b8565b67d0b"
     },
     {
       "path": "en/articles/tool-results-outside-model-context.md",
