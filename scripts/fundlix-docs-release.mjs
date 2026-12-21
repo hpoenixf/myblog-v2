@@ -109,7 +109,7 @@ export function mount(sourceDir, outDir, lock) {
       const page = canonical + name.replace(/index\.html$/, '')
       const html = bytes.toString()
       const route = name.replace(/^zh-CN\//, '').replace(/index\.html$/, '')
-      const entry = sitemap.split('<url>').find(item => item.includes('<loc>' + page + '</loc>'))
+      const entry = sitemap.split('<url>').find((item) => item.includes('<loc>' + page + '</loc>'))
       assert.ok(entry, 'Missing sitemap page: ' + page)
       assert.ok(html.includes('<link rel="canonical" href="' + page + '">'), page)
       for (const lang of ['en', 'zh-CN', 'x-default']) {
@@ -162,11 +162,12 @@ async function verifyLive(lock, timeBudget) {
       const files = lockedFiles(lock)
       for (const name of files) {
         const route = name.replace(/index\.html$/, '')
-        const mime = name === 'analytics.js'
-          ? ['application/javascript', 'text/javascript']
-          : name.endsWith('.xml')
-          ? ['application/xml', 'text/xml']
-          : [mimeByExtension[name.split('.').at(-1)]]
+        const mime =
+          name === 'analytics.js'
+            ? ['application/javascript', 'text/javascript']
+            : name.endsWith('.xml')
+              ? ['application/xml', 'text/xml']
+              : [mimeByExtension[name.split('.').at(-1)]]
         assert.equal(
           sha256(await readLive(canonical + route, mime)),
           lock.files[name],
