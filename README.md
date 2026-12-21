@@ -28,13 +28,13 @@ pnpm install --frozen-lockfile
 pnpm build
 ```
 
-阅读站点与文章库独立维护：博客按时间线浏览，[Engineering Notes](https://github.com/hpoenixf/eff-agent-article) 按模块机制、系统架构和研发实践组织可连续阅读的专题。
+阅读站点与文章库独立维护：博客按时间线浏览，[Engineering Notes](https://github.com/hpoenixf/fundlix-article) 按模块机制、系统架构和研发实践组织可连续阅读的专题。
 
 文章合并后，旧稿保留短阅读指引，并在 frontmatter 用 `mergedInto` 指向主稿 slug、`canonicalUrl` 指向主稿地址。旧 URL 继续生成并标记 `noindex, follow`，同时退出首页、列表、搜索、标签计数、RSS、sitemap 和前后篇导航；`draft` 仍按原有规则处理未发布文章。
 
 ## ETF Agent 阅读站在自定义域名下的发布
 
-`hpoenixf.com` 的 GitHub Pages 发布源是本博客仓库；独立的 [ETF Agent 阅读站](https://github.com/hpoenixf/eff-agent-article) 仍维护 VitePress 源码和独立 Pages 入口。阅读站在本博客的发布流程中额外构建，并复制进 `out/eff-agent-article/`，因此正文统一从 `https://hpoenixf.com/eff-agent-article/` 阅读。VitePress 的 `base` 保持 `/eff-agent-article/`。
+`hpoenixf.com` 的 GitHub Pages 发布源是本博客仓库；独立的 [ETF Agent 阅读站](https://github.com/hpoenixf/fundlix-article) 仍维护 VitePress 源码和独立 Pages 入口。阅读站在本博客的发布流程中额外构建，并复制进 `out/eff-agent-article/`，因此正文统一从 `https://hpoenixf.com/eff-agent-article/` 阅读。VitePress 的 `base` 保持 `/eff-agent-article/`。
 
 所有公开正文只有一条发布链：`eff-agent-article` 的已审核提交 → 本仓库 `reader-source.json` → 本仓库 Pages → `https://hpoenixf.com/eff-agent-article/`。博客 push 和手动重跑都只消费锁定的完整 commit SHA；不再定时跟随浮动 `main`，也不创建跨仓库 token。文章仓库的 Pages 只保留兼容跳转，不再发布另一份正文。
 

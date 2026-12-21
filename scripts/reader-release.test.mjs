@@ -19,7 +19,7 @@ const baseUrl = 'https://hpoenixf.com/eff-agent-article/'
 const paths = ['articles/example.md', 'en/articles/example.md']
 const release = {
   schemaVersion: 1,
-  repository: 'hpoenixf/eff-agent-article',
+  repository: 'hpoenixf/fundlix-article',
   baseUrl,
   commit: 'a'.repeat(40),
   files: paths.map((path) => ({ path, sha256: digest(path) })),

@@ -6,7 +6,7 @@ import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
-const repository = 'hpoenixf/eff-agent-article'
+const repository = 'hpoenixf/fundlix-article'
 const baseUrl = 'https://hpoenixf.com/eff-agent-article/'
 const sha = /^[a-f0-9]{40}$/
 const hash = /^[a-f0-9]{64}$/
