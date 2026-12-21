@@ -11,7 +11,12 @@ await cp(current, legacy, {
   recursive: true,
   filter: (path) => !path.endsWith('.html') && !path.endsWith('/.nojekyll'),
 })
-for (const path of ['index.html', 'en/index.html', 'catalog.html', 'articles/022-agent-entry-from-intent-to-direct-research.html']) {
+for (const path of [
+  'index.html',
+  'en/index.html',
+  'catalog.html',
+  'articles/022-agent-entry-from-intent-to-direct-research.html',
+]) {
   const page = await readFile(legacy + '/' + path, 'utf8')
   assert.ok(page.includes('https://hpoenixf.com/fundlix-article/'))
   assert.ok(page.includes('location.search+location.hash'))
