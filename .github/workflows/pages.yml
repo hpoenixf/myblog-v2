@@ -83,31 +83,35 @@ jobs:
           mkdir -p .vitepress/dist/visuals
           cp -R visuals/. .vitepress/dist/visuals/
           cd ..
-          mkdir -p out/eff-agent-article
-          cp -R reader-src/.vitepress/dist/. out/eff-agent-article/
-          test -s out/eff-agent-article/index.html
-          test -s out/eff-agent-article/en/index.html
+          mkdir -p out/fundlix-article
+          cp -R reader-src/.vitepress/dist/. out/fundlix-article/
+          test -s out/fundlix-article/index.html
+          test -s out/fundlix-article/en/index.html
           # The reviewed homepage must be SSR-rendered in both languages, not just present as client code.
-          grep -q 'recent-articles' out/eff-agent-article/index.html
-          grep -q 'recent-articles' out/eff-agent-article/en/index.html
-          test -s out/eff-agent-article/about.html
-          grep -q 'wechat-public-account.jpg' out/eff-agent-article/about.html
-          test -s out/eff-agent-article/sitemap.xml
-          test -s out/eff-agent-article/feed.xml
-          test -s out/eff-agent-article/en/feed.xml
-          test -s out/eff-agent-article/generated/mermaid/manifest.json
-          find out/eff-agent-article/generated/mermaid -maxdepth 1 -name '*.svg' | grep -q .
-          grep -q 'assets/four-axes\.' out/eff-agent-article/articles/honest-agent-evaluation.html
-          test -s out/eff-agent-article/visuals/panorama-evaluation/four-axes.svg
-          grep -q 'assets/four-axes\.' out/eff-agent-article/en/articles/honest-agent-evaluation.html
-          test -s out/eff-agent-article/visuals/en/panorama-evaluation/four-axes.svg
-          grep -q 'github.com/hpoenixf/open-etf-agent' out/eff-agent-article/index.html
-          grep -q 'github.com/hpoenixf/open-etf-agent' out/eff-agent-article/en/index.html
-          test -s out/eff-agent-article/articles/022-agent-entry-from-intent-to-direct-research.html
-          test -s out/eff-agent-article/visuals/owner-architecture/index.html
-          grep -q 'https://hpoenixf.com/eff-agent-article/articles/022-agent-entry-from-intent-to-direct-research' out/eff-agent-article/articles/022-agent-entry-from-intent-to-direct-research.html
+          grep -q 'recent-articles' out/fundlix-article/index.html
+          grep -q 'recent-articles' out/fundlix-article/en/index.html
+          test -s out/fundlix-article/about.html
+          grep -q 'wechat-public-account.jpg' out/fundlix-article/about.html
+          test -s out/fundlix-article/sitemap.xml
+          test -s out/fundlix-article/feed.xml
+          test -s out/fundlix-article/en/feed.xml
+          test -s out/fundlix-article/generated/mermaid/manifest.json
+          find out/fundlix-article/generated/mermaid -maxdepth 1 -name '*.svg' | grep -q .
+          grep -q 'assets/four-axes\.' out/fundlix-article/articles/honest-agent-evaluation.html
+          test -s out/fundlix-article/visuals/panorama-evaluation/four-axes.svg
+          grep -q 'assets/four-axes\.' out/fundlix-article/en/articles/honest-agent-evaluation.html
+          test -s out/fundlix-article/visuals/en/panorama-evaluation/four-axes.svg
+          grep -q 'github.com/hpoenixf/open-etf-agent' out/fundlix-article/index.html
+          grep -q 'github.com/hpoenixf/open-etf-agent' out/fundlix-article/en/index.html
+          test -s out/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research.html
+          test -s out/fundlix-article/visuals/owner-architecture/index.html
+          grep -q 'https://hpoenixf.com/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research' out/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research.html
       - name: Stamp canonical reader release
-        run: node scripts/reader-release.mjs stamp reader-src out/eff-agent-article
+        run: node scripts/reader-release.mjs stamp reader-src out/fundlix-article
+      - name: Preserve old reader URLs, feeds and downloads
+        run: |
+          node --test reader-src/scripts/build-legacy-redirects.test.mjs
+          node scripts/mount-reader-alias.mjs
       - name: Resolve immutable Fundlix docs source
         id: fundlixdocs
         run: echo "commit=$(node scripts/fundlix-docs-release.mjs pin)" >> "$GITHUB_OUTPUT"

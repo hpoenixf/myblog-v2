@@ -1,6 +1,6 @@
 # Personal blog selection
 
-The personal `/blog/` collection and the complete `/eff-agent-article/` reader have different editorial scopes.
+The personal `/blog/` collection and the complete `/fundlix-article/` reader have different editorial scopes.
 
 - New Agent posts in the personal blog cover system architecture, design principles, architectural decisions and panoramas. Module-level implementation, protocol and detailed mechanism essays belong in the complete reader.
 - Existing personal, frontend and book-history posts retain their bodies and visibility. Tag normalization is a separate metadata change, not permission to delete or hide them.

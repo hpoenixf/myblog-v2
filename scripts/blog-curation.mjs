@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url'
 
 export function renderMigration(source, entry) {
   assert.match(entry.slug, /^[a-z0-9][a-z0-9-]*$/)
-  assert.equal(entry.readerUrl, `https://hpoenixf.com/eff-agent-article/articles/${entry.slug}`)
+  assert.equal(entry.readerUrl, `https://hpoenixf.com/fundlix-article/articles/${entry.slug}`)
   const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source)
   assert.ok(match, `Missing frontmatter: ${entry.slug}`)
   let header = match[1]

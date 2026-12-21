@@ -12,7 +12,7 @@ export default function robots(): MetadataRoute.Robots {
     },
     sitemap: [
       `${siteUrl}/sitemap.xml`,
-      `${siteUrl}/eff-agent-article/sitemap.xml`,
+      `${siteUrl}/fundlix-article/sitemap.xml`,
       `${siteUrl}/fundlix/sitemap.xml`,
     ],
     host: siteUrl,

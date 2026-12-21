@@ -77,19 +77,19 @@ export default function Home({ posts }) {
             </p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
               <Link
-                href="https://hpoenixf.com/eff-agent-article/modules"
+                href="https://hpoenixf.com/fundlix-article/modules"
                 className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
               >
                 完整模块阅读站 ↗
               </Link>
               <Link
-                href="https://hpoenixf.com/eff-agent-article/thinking"
+                href="https://hpoenixf.com/fundlix-article/thinking"
                 className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
               >
                 架构与系统思维 ↗
               </Link>
               <Link
-                href="https://hpoenixf.com/eff-agent-article/engineering"
+                href="https://hpoenixf.com/fundlix-article/engineering"
                 className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
               >
                 AI 辅助研发 ↗

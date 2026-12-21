@@ -103,7 +103,7 @@ export default function Projects() {
         <p>
           对使用者，我希望研究资料和判断能一直握在自己手里。几年以后，即使换了工具，也能把这些积累带走。对开发者，我希望一次昂贵的错误能留下一个便宜的检查，让下一个项目少踩一次坑。
         </p>
-        <Link href="https://hpoenixf.com/eff-agent-article/" className={linkStyle}>
+        <Link href="https://hpoenixf.com/fundlix-article/" className={linkStyle}>
           继续读我的 Agent 工程笔记 ↗
         </Link>
       </section>

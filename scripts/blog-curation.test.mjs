@@ -9,7 +9,7 @@ test('migration projection preserves original identity and cannot silently resto
     "---\ntitle: 'Original title'\ndate: '2020-01-01'\ntags: ['Design']\nlang: zh-CN\n---\nOriginal detailed module body\n"
   const entry = {
     slug: 'example',
-    readerUrl: 'https://hpoenixf.com/eff-agent-article/articles/example',
+    readerUrl: 'https://hpoenixf.com/fundlix-article/articles/example',
   }
   const page = renderMigration(source, entry)
   assert.ok(page.includes("date: '2020-01-01'"))
