@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "4bd051ba04322e913de080ed2f5ab38710dde5ba",
+  "commit": "5957817ebc868727b816fef9271fb019d4ec2b36",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -272,7 +272,7 @@
     },
     {
       "path": "articles/agent-engineering-suite.md",
-      "sha256": "55157c049f07384f9122c4a0266169b67d32aa2521a67762702cfcea448460f2"
+      "sha256": "3ee42ef293299e8c2dda1db742cea76ff99dfd8ec07f1811af197ba18b1786b7"
     },
     {
       "path": "articles/agent-evaluation-effective-identity-reuse.md",
@@ -588,11 +588,11 @@
     },
     {
       "path": "articles/fundlix-pr-to-production.md",
-      "sha256": "209cafb35cc8b5fefdd064f520b2de7e985164e3ae5b42edd00e2e994ce9e961"
+      "sha256": "e9bb8f779b5e6f9351bb17d483d233d7b92249daf8cc5a2639cfff8ecf1ec741"
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
-      "sha256": "789b0b945e82804273d0b2f48e6af29cfec2e3c1a76ef439af8e35bc9126979f"
+      "sha256": "da52171edc306b161575e7adddf60df9306def979d8b8cf4599fe803200f2c3a"
     },
     {
       "path": "articles/honest-agent-evaluation.md",
@@ -709,7 +709,7 @@
     },
     {
       "path": "articles/recover-web-worker-without-duplicate-jobs.md",
-      "sha256": "651a82dd872015d7bb65555923e4857fc9198bb0fb33d83bff6b17ca1f341379"
+      "sha256": "d0c661f74d17ded09b1697c34ce9a192d69a2e514d5bf13875a9437ff3cd1291"
     },
     {
       "path": "articles/runtime-model-protocol-boundary-agent-article-v2.md",
@@ -1006,7 +1006,7 @@
     },
     {
       "path": "en/articles/agent-engineering-suite.md",
-      "sha256": "b57914b7da7de1244cc139ac0db3984584559537dcf8643dc93e0f163e5b09e8"
+      "sha256": "58b863b56d6b21935c02310c35df87b9bf218ec15356f657a7b378bd48231a2c"
     },
     {
       "path": "en/articles/agent-evaluation-effective-identity-reuse.md",
@@ -1322,11 +1322,11 @@
     },
     {
       "path": "en/articles/fundlix-pr-to-production.md",
-      "sha256": "4106d00ad03b81d2895cbf227a3a7a5a7ba19e7497fb1d864d9c238c29fb4d0a"
+      "sha256": "d54023ec70568b1f7fbab3988b1d58b462162f783d9bf5fadd93bd4cc08933cc"
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
-      "sha256": "5447a735acd87fb3d304fa14d57d5b49457799c330c1ff297048b804638245cc"
+      "sha256": "bc9fd30fb8b7cba416e4dbed75847fa0c7486b10d7ce53527e1eac7fb934e3e4"
     },
     {
       "path": "en/articles/honest-agent-evaluation.md",
@@ -1443,7 +1443,7 @@
     },
     {
       "path": "en/articles/recover-web-worker-without-duplicate-jobs.md",
-      "sha256": "ae6106770cbca736c75ba8e735b29f2223f235ba3a86bba19167af03ecc8509a"
+      "sha256": "3cbe4d2b66edae676928223e1cb9401325de49fa104743727a21b854a6f9c913"
     },
     {
       "path": "en/articles/runtime-model-protocol-boundary-agent-article-v2.md",
