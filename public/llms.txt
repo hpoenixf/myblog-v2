@@ -15,5 +15,5 @@
 
 ## Engineering Notes
 
-- [Technical article hub](https://hpoenixf.com/eff-agent-article/): engineering articles and learning materials.
-- [Curated bilingual article index](https://hpoenixf.com/eff-agent-article/llms.txt): selected engineering pages, not a duplicate archive.
+- [Technical article hub](https://hpoenixf.com/fundlix-article/): engineering articles and learning materials.
+- [Curated bilingual article index](https://hpoenixf.com/fundlix-article/llms.txt): selected engineering pages, not a duplicate archive.

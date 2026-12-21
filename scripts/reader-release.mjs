@@ -7,7 +7,7 @@ import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const repository = 'hpoenixf/fundlix-article'
-const baseUrl = 'https://hpoenixf.com/eff-agent-article/'
+const baseUrl = 'https://hpoenixf.com/fundlix-article/'
 const sha = /^[a-f0-9]{40}$/
 const hash = /^[a-f0-9]{64}$/
 const articlePath = /^(?:en\/)?articles\/[a-z0-9][a-z0-9-]*\.md$/
@@ -60,8 +60,8 @@ export function checkTopicHtml(html, path) {
 export function checkTopicEntry(html, path) {
   const anchors = activeElements(html, 'a')
   for (const target of [
-    '/eff-agent-article/' + (path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent',
-    '/eff-agent-article/about',
+    '/fundlix-article/' + (path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent',
+    '/fundlix-article/about',
   ]) {
     assert.ok(
       anchors.some((anchor) => anchor.href === target),

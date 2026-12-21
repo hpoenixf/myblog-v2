@@ -74,7 +74,7 @@ export default async function TagPage(props: { params: Promise<{ tag: string }> 
       {!filteredPosts.length && (
         <p data-tag-empty>
           此标签下的内容已整理。<Link href="/blog">浏览博客选集</Link>，或前往
-          <a href="https://hpoenixf.com/eff-agent-article/">完整工程阅读站</a>。
+          <a href="https://hpoenixf.com/fundlix-article/">完整工程阅读站</a>。
         </p>
       )}
       <ListLayout

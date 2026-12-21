@@ -80,8 +80,8 @@ function fixture(t, expand = false, overviews = false, matrix = false) {
 test('mounts exactly allowlisted files and a release receipt; preserves existing blog and reader', (t) => {
   const x = fixture(t)
   writeFileSync(join(x.out, 'index.html'), 'blog')
-  mkdirSync(join(x.out, 'eff-agent-article'))
-  writeFileSync(join(x.out, 'eff-agent-article', 'index.html'), 'reader')
+  mkdirSync(join(x.out, 'fundlix-article'))
+  writeFileSync(join(x.out, 'fundlix-article', 'index.html'), 'reader')
   mount(x.src, x.out, x.lock)
   const target = join(x.out, 'fundlix')
   assert.deepEqual(readdirSync(target).sort(), [
@@ -94,7 +94,7 @@ test('mounts exactly allowlisted files and a release receipt; preserves existing
   for (const [name, bytes] of Object.entries(x.originals))
     assert.equal(readFileSync(join(target, name), 'utf8'), bytes)
   assert.equal(readFileSync(join(x.out, 'index.html'), 'utf8'), 'blog')
-  assert.equal(readFileSync(join(x.out, 'eff-agent-article', 'index.html'), 'utf8'), 'reader')
+  assert.equal(readFileSync(join(x.out, 'fundlix-article', 'index.html'), 'utf8'), 'reader')
   assert.deepEqual(JSON.parse(readFileSync(join(target, 'docs-release.json'), 'utf8')), {
     repository: 'hpoenixf/fundlix',
     sourceCommit: x.lock.commit,

@@ -15,7 +15,7 @@ import {
   checkTopicEntry,
 } from './reader-release.mjs'
 
-const baseUrl = 'https://hpoenixf.com/eff-agent-article/'
+const baseUrl = 'https://hpoenixf.com/fundlix-article/'
 const paths = ['articles/example.md', 'en/articles/example.md']
 const release = {
   schemaVersion: 1,
@@ -31,7 +31,7 @@ const homepages = [
   { path: 'en/index.md', htmlPath: 'en/index.html', url: baseUrl + 'en/' },
 ]
 const homepageHtml = (page) =>
-  `<html><head><link rel="canonical" href="${page.url}"></head><body>Home for ${page.path}<a href="/eff-agent-article/${page.path.startsWith('en/') ? 'en/' : ''}open-etf-agent">Topic</a><a href="/eff-agent-article/about">About</a></body></html>`
+  `<html><head><link rel="canonical" href="${page.url}"></head><body>Home for ${page.path}<a href="/fundlix-article/${page.path.startsWith('en/') ? 'en/' : ''}open-etf-agent">Topic</a><a href="/fundlix-article/about">About</a></body></html>`
 const topics = ['open-etf-agent.md', 'en/open-etf-agent.md']
 const topicHtml = (path) =>
   html(path).replace(
@@ -81,7 +81,7 @@ test('release requires immutable source, canonical domain, unique safe article p
   assert.equal(validateRelease(release), release)
   for (const changed of [
     { commit: 'main' },
-    { baseUrl: 'https://hpoenixf.github.io/eff-agent-article/' },
+    { baseUrl: 'https://hpoenixf.github.io/fundlix-article/' },
     { repository: 'other/repo' },
     { files: [] },
     { files: [{ path: '../private.md', sha256: 'a'.repeat(64) }] },
@@ -283,7 +283,7 @@ test('missing topic or stale public topic cannot hide behind current article rec
 })
 test('matching homepage receipt still requires actual topic entrance', async () => {
   const body = (page) =>
-    homepageHtml(page).replace('/eff-agent-article/en/open-etf-agent', '/wrong')
+    homepageHtml(page).replace('/fundlix-article/en/open-etf-agent', '/wrong')
   const r = receipt()
   r.homepages.forEach(
     (p) => (p.htmlSha256 = digest(body(homepages.find((h) => h.path === p.path))))
@@ -336,13 +336,13 @@ test('homepage discovery requires its own language topic and the About tab', () 
     const good = homepageHtml(page)
     checkTopicEntry(good, page.path)
     assert.throws(
-      () => checkTopicEntry(good.replace('/eff-agent-article/about', '/about'), page.path),
+      () => checkTopicEntry(good.replace('/fundlix-article/about', '/about'), page.path),
       /topic entry/
     )
     const own =
-      '/eff-agent-article/' + (page.path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent'
+      '/fundlix-article/' + (page.path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent'
     assert.throws(
-      () => checkTopicEntry(good.replace(own, '/eff-agent-article/wrong'), page.path),
+      () => checkTopicEntry(good.replace(own, '/fundlix-article/wrong'), page.path),
       /topic entry/
     )
   }

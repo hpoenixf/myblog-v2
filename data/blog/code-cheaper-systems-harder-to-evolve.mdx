@@ -40,7 +40,7 @@ summary: '用报表增加可选图表的教学案例，讲清依赖扩散、局�
 
 这也有明确边界。如果正文确实依赖未经授权的私人材料，不能删掉引用或去掉附件，就宣称正文可以公开。真正的权限和内容依赖仍须由原来负责它们的模块处理。
 
-ETF Agent 的发布治理提供过相近的真实教训：发布模块能够保留独立合法正文，外围候选过滤和同批异常却仍可能提前把它丢掉。仅修发布函数不够，还要查实际入口有没有在到达它之前作出第二次拒绝。具体机制留在[发布专文](https://hpoenixf.com/eff-agent-article/articles/019-agent-answer-publication)。
+ETF Agent 的发布治理提供过相近的真实教训：发布模块能够保留独立合法正文，外围候选过滤和同批异常却仍可能提前把它丢掉。仅修发布函数不够，还要查实际入口有没有在到达它之前作出第二次拒绝。具体机制留在[发布专文](https://hpoenixf.com/fundlix-article/articles/019-agent-answer-publication)。
 
 由此得到的行动很具体：遇到异常传播，沿调用链找出哪一处把“图表失败”改写成了“整份报表失败”，让拒绝停在它实际负责的效果范围内，而不是再增加一个总协调器。
 
@@ -108,9 +108,9 @@ ETF Agent 的发布治理提供过相近的真实教训：发布模块能够保�
 
 ## 延伸阅读与交流
 
-- [Publication：为什么回答需要独立发布系统](https://hpoenixf.com/eff-agent-article/articles/019-agent-answer-publication)：独立正文、附件和发布事实的具体机制。
-- [局部改善不等于整体进步](https://hpoenixf.com/eff-agent-article/articles/local-improvement-is-not-system-progress)：怎样核对优化收益及额外代价。
-- [测试也会过期](https://hpoenixf.com/eff-agent-article/articles/test-lifecycle-refactoring-retirement-and-spec)：旧要求怎样从日常回归中退出。
-- [Agent 架构原则速查](https://hpoenixf.com/eff-agent-article/principles)：本文对应[能力引入与退出](https://hpoenixf.com/eff-agent-article/principles#principle-7)、[新功能取舍](https://hpoenixf.com/eff-agent-article/principles#method-1)和[工程知识退役](https://hpoenixf.com/eff-agent-article/principles#method-6)。
+- [Publication：为什么回答需要独立发布系统](https://hpoenixf.com/fundlix-article/articles/019-agent-answer-publication)：独立正文、附件和发布事实的具体机制。
+- [局部改善不等于整体进步](https://hpoenixf.com/fundlix-article/articles/local-improvement-is-not-system-progress)：怎样核对优化收益及额外代价。
+- [测试也会过期](https://hpoenixf.com/fundlix-article/articles/test-lifecycle-refactoring-retirement-and-spec)：旧要求怎样从日常回归中退出。
+- [Agent 架构原则速查](https://hpoenixf.com/fundlix-article/principles)：本文对应[能力引入与退出](https://hpoenixf.com/fundlix-article/principles#principle-7)、[新功能取舍](https://hpoenixf.com/fundlix-article/principles#method-1)和[工程知识退役](https://hpoenixf.com/fundlix-article/principles#method-6)。
 
-更多文章见 [ETF Agent 技术阅读站](https://hpoenixf.com/eff-agent-article/catalog) 和 [GitHub 公开文集](https://github.com/hpoenixf/fundlix-article)。如果内容有所帮助，欢迎 Star 或提供反例交流。
+更多文章见 [ETF Agent 技术阅读站](https://hpoenixf.com/fundlix-article/catalog) 和 [GitHub 公开文集](https://github.com/hpoenixf/fundlix-article)。如果内容有所帮助，欢迎 Star 或提供反例交流。
