@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "0d8371e2ab81e5f935993beee5ca6ad3331633f6",
+  "commit": "46fa42eb7e378f957527785be98b416c1b94dbc2",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -212,11 +212,11 @@
     },
     {
       "path": "articles/agent-context-governance-actions.md",
-      "sha256": "d6f026fb74050218747ac6c064cdddd989edfde90a1e64243f6339d556ec3eae"
+      "sha256": "5ae6810e50e2a055ac6bea2f310ac24beaae88cb86fde5def176a1d2f68a7fc7"
     },
     {
       "path": "articles/agent-context-governance-principles.md",
-      "sha256": "988fb1c97ed806ea0b5e0685e54476a5c09872cd91c5ca25f95aebdb179bf4c5"
+      "sha256": "8239967abbb590a8dd17e0e43ea43dbb23e8da35ecb3b0cd0b337285499c1459"
     },
     {
       "path": "articles/agent-control-events-durable-owner-adoption.md",
@@ -576,7 +576,7 @@
     },
     {
       "path": "articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "56fe894125db269c1df98a96e391ea9d91ae478e1a04374e186b1db37e146def"
+      "sha256": "89bb0103e0b09fea2a126d3f1d57759a6a0d8195fe4810d2e2b8329ad7aff256"
     },
     {
       "path": "articles/fundlix-eval-release-evidence-panorama.md",
@@ -689,7 +689,7 @@
     },
     {
       "path": "articles/open-source-contribution-loop.md",
-      "sha256": "38d0cf628b0e730aa3d2c1f1750aa90320d78ff62ee032ea9036bdb5b6b6b2ca"
+      "sha256": "8f528c5764ebd019b528634cb64193b9b1078d4d8e1b08ca5da25ccf99c0f887"
     },
     {
       "path": "articles/portfolio-mcp-readonly-investment-data.md",
@@ -946,11 +946,11 @@
     },
     {
       "path": "en/articles/agent-context-governance-actions.md",
-      "sha256": "a4eaf4eae872cc6fe2234f150c8f09c6f43d29bc37848e1fd5d1e082417916da"
+      "sha256": "84b598f3d0b89ec70253981feb5359b967ecf3a6b8ddbf996eaf8754dccca04a"
     },
     {
       "path": "en/articles/agent-context-governance-principles.md",
-      "sha256": "22342905004af745d1dfbbff04b53450e45db2bfc441420fe08827bc09d4a8f8"
+      "sha256": "5482db58a7e977169d9e544fb534b78f0c0172b66e05d34bded86c29eeadd730"
     },
     {
       "path": "en/articles/agent-control-events-durable-owner-adoption.md",
@@ -1310,7 +1310,7 @@
     },
     {
       "path": "en/articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "084f3cf48a5e9bf2ead7acfea3364b7b87f860c0e13f36d2d812cdfe093f8ddd"
+      "sha256": "d7535c9fb1ce3bbe6fe04b316ca6a50f583bb797253a96b96d845ef014a595bc"
     },
     {
       "path": "en/articles/fundlix-eval-release-evidence-panorama.md",
@@ -1423,7 +1423,7 @@
     },
     {
       "path": "en/articles/open-source-contribution-loop.md",
-      "sha256": "2f3de0e3c7480b0cb2a4aea5df749dae74a81a10e580063972e47cdd29ddba51"
+      "sha256": "2e64e8b1223245e1591f768c1abcabbdc3c42ba3d320472f434e2546e00cd0f3"
     },
     {
       "path": "en/articles/portfolio-mcp-readonly-investment-data.md",
