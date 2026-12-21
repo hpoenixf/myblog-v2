@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "e4ace4ec04ff78f81fcb00ce76fe12bd3bd574f3",
+  "commit": "1831a7da4be2231bbebcdc14696a42341f92006a",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -585,6 +585,10 @@
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
       "sha256": "0bc03be37e1852d761f2f9a74c197160448dfe223289431aac3821f8574c098f"
+    },
+    {
+      "path": "articles/fundlix-pr-to-production.md",
+      "sha256": "209cafb35cc8b5fefdd064f520b2de7e985164e3ae5b42edd00e2e994ce9e961"
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
@@ -1315,6 +1319,10 @@
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
       "sha256": "b0a1eeea91cebe9db00183938f2dc7f0f4dad0121f0b39a3423b34305bf72458"
+    },
+    {
+      "path": "en/articles/fundlix-pr-to-production.md",
+      "sha256": "4106d00ad03b81d2895cbf227a3a7a5a7ba19e7497fb1d864d9c238c29fb4d0a"
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
