@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/eff-agent-article",
-  "commit": "5dead2bdb047b34893ade4912cf23d5184ec980a",
+  "commit": "e4ace4ec04ff78f81fcb00ce76fe12bd3bd574f3",
   "baseUrl": "https://hpoenixf.com/eff-agent-article/",
   "files": [
     {
@@ -587,6 +587,10 @@
       "sha256": "0bc03be37e1852d761f2f9a74c197160448dfe223289431aac3821f8574c098f"
     },
     {
+      "path": "articles/github-issue-start-service-receipt.md",
+      "sha256": "789b0b945e82804273d0b2f48e6af29cfec2e3c1a76ef439af8e35bc9126979f"
+    },
+    {
       "path": "articles/honest-agent-evaluation.md",
       "sha256": "e3802978907c186e130d2c5f81098d3764679c40ff272b95bcbea297850bcaa0"
     },
@@ -698,6 +702,10 @@
     {
       "path": "articles/rag-retrieval-evaluation-evidence.md",
       "sha256": "d81cea3ef6dbbfa02ca5b8c47ac0052604bbab2a679399627fc207725dfd3d3a"
+    },
+    {
+      "path": "articles/recover-web-worker-without-duplicate-jobs.md",
+      "sha256": "651a82dd872015d7bb65555923e4857fc9198bb0fb33d83bff6b17ca1f341379"
     },
     {
       "path": "articles/runtime-model-protocol-boundary-agent-article-v2.md",
@@ -1309,6 +1317,10 @@
       "sha256": "b0a1eeea91cebe9db00183938f2dc7f0f4dad0121f0b39a3423b34305bf72458"
     },
     {
+      "path": "en/articles/github-issue-start-service-receipt.md",
+      "sha256": "5447a735acd87fb3d304fa14d57d5b49457799c330c1ff297048b804638245cc"
+    },
+    {
       "path": "en/articles/honest-agent-evaluation.md",
       "sha256": "745e7f47c3b53bad71aaa70032cdd6e69b4f78ad33556603af40c0970d3f5fa5"
     },
@@ -1420,6 +1432,10 @@
     {
       "path": "en/articles/rag-retrieval-evaluation-evidence.md",
       "sha256": "6bbdeadc6d3267030037170864c658bfa7e4e0e11ec9efbf34fc1e704f31990d"
+    },
+    {
+      "path": "en/articles/recover-web-worker-without-duplicate-jobs.md",
+      "sha256": "ae6106770cbca736c75ba8e735b29f2223f235ba3a86bba19167af03ecc8509a"
     },
     {
       "path": "en/articles/runtime-model-protocol-boundary-agent-article-v2.md",
