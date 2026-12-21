@@ -282,8 +282,7 @@ test('missing topic or stale public topic cannot hide behind current article rec
   )
 })
 test('matching homepage receipt still requires actual topic entrance', async () => {
-  const body = (page) =>
-    homepageHtml(page).replace('/fundlix-article/en/open-etf-agent', '/wrong')
+  const body = (page) => homepageHtml(page).replace('/fundlix-article/en/open-etf-agent', '/wrong')
   const r = receipt()
   r.homepages.forEach(
     (p) => (p.htmlSha256 = digest(body(homepages.find((h) => h.path === p.path))))
@@ -339,8 +338,7 @@ test('homepage discovery requires its own language topic and the About tab', () 
       () => checkTopicEntry(good.replace('/fundlix-article/about', '/about'), page.path),
       /topic entry/
     )
-    const own =
-      '/fundlix-article/' + (page.path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent'
+    const own = '/fundlix-article/' + (page.path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent'
     assert.throws(
       () => checkTopicEntry(good.replace(own, '/fundlix-article/wrong'), page.path),
       /topic entry/
