@@ -30,6 +30,7 @@ const v4Files = [
     'zh-CN/' + route + '/index.html',
   ]),
 ].sort()
+const v5Files = [...v4Files, 'analytics.js'].sort()
 const mimeByExtension = {
   css: 'text/css',
   html: 'text/html',
@@ -47,7 +48,7 @@ const digestPattern = /^[a-f0-9]{64}$/
 
 function lockedFiles(data) {
   const files = Object.keys(data.files).sort()
-  const expected = [v1Files, v2Files, v3Files, v4Files].find(
+  const expected = [v1Files, v2Files, v3Files, v4Files, v5Files].find(
     (candidate) => candidate.length === files.length
   )
   assert.deepEqual(files, expected, 'Fundlix docs lock must match an exact public file allowlist')
@@ -100,6 +101,27 @@ export function mount(sourceDir, outDir, lock) {
     assert.equal(sha256(bytes), lock.files[name], 'Fundlix source content mismatch: ' + name)
     return [name, bytes]
   })
+  if (files.includes('analytics.js')) {
+    const contents = new Map(checked)
+    const sitemap = contents.get('sitemap.xml').toString()
+    for (const [name, bytes] of checked) {
+      if (!name.endsWith('.html')) continue
+      const page = canonical + name.replace(/index\.html$/, '')
+      const html = bytes.toString()
+      const route = name.replace(/^zh-CN\//, '').replace(/index\.html$/, '')
+      const entry = sitemap.split('<url>').find(item => item.includes('<loc>' + page + '</loc>'))
+      assert.ok(entry, 'Missing sitemap page: ' + page)
+      assert.ok(html.includes('<link rel="canonical" href="' + page + '">'), page)
+      for (const lang of ['en', 'zh-CN', 'x-default']) {
+        const alternate = canonical + (lang === 'zh-CN' ? 'zh-CN/' : '') + route
+        const pair = 'hreflang="' + lang + '" href="' + alternate + '"'
+        assert.ok(html.includes(pair) && entry.split('</url>')[0].includes(pair), page + ' ' + lang)
+      }
+      const scripts = [...html.matchAll(/<script type="module" src="([^"]+)"><\/script>/g)]
+      assert.equal(scripts.length, 1, page)
+      assert.equal(new URL(scripts[0][1], page).href, canonical + 'analytics.js', page)
+    }
+  }
   // Non-recursive mkdir deliberately refuses anything the blog already mounts here.
   const target = resolve(outDir, mountPath)
   mkdirSync(target)
@@ -140,7 +162,9 @@ async function verifyLive(lock, timeBudget) {
       const files = lockedFiles(lock)
       for (const name of files) {
         const route = name.replace(/index\.html$/, '')
-        const mime = name.endsWith('.xml')
+        const mime = name === 'analytics.js'
+          ? ['application/javascript', 'text/javascript']
+          : name.endsWith('.xml')
           ? ['application/xml', 'text/xml']
           : [mimeByExtension[name.split('.').at(-1)]]
         assert.equal(
