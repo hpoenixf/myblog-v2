@@ -24,18 +24,18 @@ export default function Home({ posts }) {
               id="fundlix-entry-title"
               className="text-xl font-semibold text-gray-900 dark:text-gray-100"
             >
-              从一份投资报告，到四个开源项目
+              从投研实践到 Agent 实验室
             </h2>
             <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
               我用 Fundlix 做研究，用 Fundlix Data 核对数据，用 Fundlix Eval 检查回答，再用 Agent
-              Engineering Suite 追踪改动和交付。
+              Engineering Suite 追踪改动和交付。在 Agent Harness Lab，我把核心机制拆成可以复现的实验和书中练习。
             </p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
               <Link
                 href="/projects"
                 className="font-semibold text-emerald-900 underline underline-offset-4 dark:text-emerald-200"
               >
-                四个项目与我的愿景 →
+                五个项目与我的愿景 →
               </Link>
               <a
                 href="https://hpoenixf.com/fundlix/zh-CN/"
