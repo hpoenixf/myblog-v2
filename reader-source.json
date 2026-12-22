@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "f166b6d0fb78c2571ecd244ff3ea511a22c1ede2",
+  "commit": "e524f8e7411db65d07ab51af4f5225853ec53d08",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -495,6 +495,10 @@
       "sha256": "6e0ac30620439fde97aec058212206dd691149367e8acdf0d577a426211751f7"
     },
     {
+      "path": "articles/async-eval-without-idle-runners.md",
+      "sha256": "6aeaf04f9359e3fa3443dd0a37be72ff324e5a6522c04c38afe7693fab02aa02"
+    },
+    {
       "path": "articles/bounded-bull-bear-peer-dialogue.md",
       "sha256": "e37f30b2b768d3a946e0bd4fae71ba3655ad7cc0d498808934cac2d79377efea"
     },
@@ -585,6 +589,10 @@
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
       "sha256": "0bc03be37e1852d761f2f9a74c197160448dfe223289431aac3821f8574c098f"
+    },
+    {
+      "path": "articles/fundlix-operations-panorama.md",
+      "sha256": "42ecb0cf42080351ebcec0fb686825482ac68fbeff23235dbeb048efc14f0a7f"
     },
     {
       "path": "articles/fundlix-pr-to-production.md",
@@ -712,6 +720,10 @@
       "sha256": "9b628f2175be1d51835ca2e56c8178d822187dcabd11ed9c695ca845807f56d8"
     },
     {
+      "path": "articles/release-eval-second-candidate.md",
+      "sha256": "60a0db46de00c251fd4f38d6ad29a3fcf8ba5ebd967672e524cb3c7e054a90d3"
+    },
+    {
       "path": "articles/runtime-model-protocol-boundary-agent-article-v2.md",
       "sha256": "490b55134792a63a84254a9983a946aa84c1ab757e19243fc7b3138c54cb1324"
     },
@@ -738,6 +750,10 @@
     {
       "path": "articles/vertical-financial-agent-principles-panorama.md",
       "sha256": "718dd8a71ef7354168bc51e1a383fddfe4a63e2ae691e14801e8b29c5f5818bf"
+    },
+    {
+      "path": "articles/who-upgrades-the-deployment-receiver.md",
+      "sha256": "2978361cd63f5220c9d99db893f79bae7abad6e23866e54a98eccc093f1fb894"
     },
     {
       "path": "articles/why-enterprises-still-need-agent-engineers.md",
@@ -1229,6 +1245,10 @@
       "sha256": "e8581556fed073a479d4155dfba5714b3be12c73b92016e88493f361863e1a4c"
     },
     {
+      "path": "en/articles/async-eval-without-idle-runners.md",
+      "sha256": "2dcae2019a43449e4c18937b140d343ff2615872e34aea0e233ca693ac7b1821"
+    },
+    {
       "path": "en/articles/bounded-bull-bear-peer-dialogue.md",
       "sha256": "f7d44cf131bfeb1c5614e2e5702744023d45803cb7aa1473c78b4da5744247bb"
     },
@@ -1319,6 +1339,10 @@
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
       "sha256": "b0a1eeea91cebe9db00183938f2dc7f0f4dad0121f0b39a3423b34305bf72458"
+    },
+    {
+      "path": "en/articles/fundlix-operations-panorama.md",
+      "sha256": "571a515acfb8bed72601161e257462b1fac5c4f5f0f66ebdf2f2c2c0b0cfb7e3"
     },
     {
       "path": "en/articles/fundlix-pr-to-production.md",
@@ -1446,6 +1470,10 @@
       "sha256": "69656131fef5f4d9345f38ca83ad445bc66d9d7ebf3193ab0af1ce4c1ae91cbf"
     },
     {
+      "path": "en/articles/release-eval-second-candidate.md",
+      "sha256": "2c21b09634bea1310e1a8c0abcfc383af186bd616378cd3577dfa48e0cb35b97"
+    },
+    {
       "path": "en/articles/runtime-model-protocol-boundary-agent-article-v2.md",
       "sha256": "9a5f1940a8e180ae7091c09a6557e12de9b4044cc16bd3dde1c2a8dde1850f2b"
     },
@@ -1472,6 +1500,10 @@
     {
       "path": "en/articles/vertical-financial-agent-principles-panorama.md",
       "sha256": "37f90fd07199e8a84531269631a71bb7fc1e2fc611dbb59b5d86a20a27fcbc6b"
+    },
+    {
+      "path": "en/articles/who-upgrades-the-deployment-receiver.md",
+      "sha256": "97cbb62ea858c52ef59822571f67734e48d32966e12fe46ed709a3a051723501"
     },
     {
       "path": "en/articles/why-enterprises-still-need-agent-engineers.md",
