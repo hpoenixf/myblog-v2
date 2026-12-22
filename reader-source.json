@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "e524f8e7411db65d07ab51af4f5225853ec53d08",
+  "commit": "3ac3ebfb2b9bf8fadb701d64c8fdd87275484670",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -592,11 +592,15 @@
     },
     {
       "path": "articles/fundlix-operations-panorama.md",
-      "sha256": "42ecb0cf42080351ebcec0fb686825482ac68fbeff23235dbeb048efc14f0a7f"
+      "sha256": "7eafa75efef5a06651aab1d9e74bc5ac356fb740a71e382ea9e08181698eefea"
     },
     {
       "path": "articles/fundlix-pr-to-production.md",
       "sha256": "db36f40bb96edf41e8e4b5fa57ae21dbacc92f4533f4efdadd48b1c57b7e9d0e"
+    },
+    {
+      "path": "articles/github-actions-release-costs.md",
+      "sha256": "5bb423b0ba24c3f45cd842dab4f5286a605141d702ab264a798e74d1eb2d3e87"
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
@@ -1342,11 +1346,15 @@
     },
     {
       "path": "en/articles/fundlix-operations-panorama.md",
-      "sha256": "571a515acfb8bed72601161e257462b1fac5c4f5f0f66ebdf2f2c2c0b0cfb7e3"
+      "sha256": "24fb86e8bf37ae170dd1efc0cdf4b8945c8dd480e443e02cf3ffa1540339450d"
     },
     {
       "path": "en/articles/fundlix-pr-to-production.md",
       "sha256": "93b42426fafff92495b3d7a1c0f74e1d4619d25bbe7644845458027fbb136929"
+    },
+    {
+      "path": "en/articles/github-actions-release-costs.md",
+      "sha256": "97f729d1669cf7efafead83583399444192086cc5663e0f98da2727ea9d8074b"
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
