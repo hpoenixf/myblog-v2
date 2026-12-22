@@ -62,6 +62,21 @@ const projectsData = [
     reading: '从需求到交付的研发实践',
     article: articles + 'agent-engineering-suite',
   },
+  {
+    id: 'harness-lab',
+    name: 'Agent Harness Lab',
+    role: '前沿实验与工程教学',
+    question: '工具已经读到了更正，为什么回答还在引用旧页？',
+    description:
+      '我把这类问题拆成能在本机复现的小实验。拿两版合成手册，沿着工具回执找到原页，再故意改错一处引用，看看哪些检查能发现它。接下来会比较不同的上下文选择和重规划策略。',
+    vision:
+      '这里也维护《从零构建 Agent Harness》系列的配套代码。我按书稿和实验进展低频更新，保留读者手里的版本和运行入口。业务功能留在产品仓库。',
+    demo: '动手做离线回放',
+    href: 'https://github.com/hpoenixf/agent-harness-lab/tree/main/examples/replay-lab',
+    repo: 'agent-harness-lab',
+    reading: '查看上下文实验设计',
+    article: 'https://github.com/hpoenixf/agent-harness-lab/issues/3',
+  },
 ]
 
 export default projectsData
