@@ -28,7 +28,8 @@ export default function Home({ posts }) {
             </h2>
             <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
               我用 Fundlix 做研究，用 Fundlix Data 核对数据，用 Fundlix Eval 检查回答，再用 Agent
-              Engineering Suite 追踪改动和交付。在 Agent Harness Lab，我把核心机制拆成可以复现的实验和书中练习。
+              Engineering Suite 追踪改动和交付。在 Agent Harness
+              Lab，我把核心机制拆成可以复现的实验和书中练习。
             </p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
               <Link
