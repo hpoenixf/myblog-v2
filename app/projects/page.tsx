@@ -5,7 +5,7 @@ import { genPageMetadata } from 'app/seo'
 export const metadata = genPageMetadata({
   title: '我的开源项目与愿景',
   description:
-    '我为什么做 Fundlix、Fundlix Data、Fundlix Eval 和 Agent Engineering Suite。四个独立的开源项目，分别解决研究、数据、评测与研发交付中的问题。',
+    'Fundlix、Data、Eval 和 Agent Engineering Suite 如何支撑金融研究与交付，以及我如何用 Agent Harness Lab 做前沿实验、工程教学和书籍配套示例。',
 })
 
 const linkStyle =
@@ -53,7 +53,7 @@ export default function Projects() {
           <p>如果我问的是单位净值，答成收盘价，引用的数字再准确，整句回答也错了。</p>
           <p className="text-emerald-100">
             我会用 Data 分清这两个指标，用 Fundlix 留下原文和判断，把这次误答交给 Eval
-            做回归题。等代码修好，再用 Suite 核对交付的版本。四个项目也都可以单独使用。
+            做回归题。等代码修好，再用 Suite 核对交付的版本。这四个工具也都可以单独使用。
           </p>
         </div>
       </section>
