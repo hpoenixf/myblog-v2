@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "5e16087f5e49083bf929ab1b90051188e1c613ae",
+  "commit": "b4f95e15d6107e8cbffd6bdd43ba53127d784c0f",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "articles/025-agent-langfuse-from-trace-to-trustworthy-observability.md",
-      "sha256": "a155018819493eb2a958a3f2b4f216d4a6a2dbf2a90f27688309710a3e7003aa"
+      "sha256": "192ac4f8691fd7c73a1fd779e7ce744c19c3a559eabb6cac13af21b76e48997f"
     },
     {
       "path": "articles/026-agent-memory-forget-durable-effects.md",
@@ -88,23 +88,23 @@
     },
     {
       "path": "articles/agent-app-compose-first-deployment.md",
-      "sha256": "11f1428ed82745c52199dc9f0ff3e19425b1f83e0826fc03be133ba306f819a3"
+      "sha256": "46556a47cec570f38ebd3ff808f1c2da8b2c9877454ae90d9c712cf7b32cee81"
     },
     {
       "path": "articles/agent-app-connection-diagnostics.md",
-      "sha256": "327e64e83d2065c8fb1733299f5f35d536fdb5d23bc38b53b52dcea79561a283"
+      "sha256": "b8235ae3cde471b0a21b4bc667fc9649c57aa6f791e46d40f0f3a87e4e40fe9b"
     },
     {
       "path": "articles/agent-app-database-readiness.md",
-      "sha256": "2843f255226559064dde3c155008adba4edde8e6a9139a571aed5f55f0120b9f"
+      "sha256": "09e936347efc01f00382a78192286fa2db8461fee1954796e8d68095667cd709"
     },
     {
       "path": "articles/agent-app-deployment-recovery.md",
-      "sha256": "a042d368965509db7d9fafc7d3effa3d1b801e2279586e9038f0a896b3ec5050"
+      "sha256": "3510ab84a65c882cfec12b4616b81d6c58a36b6c6497113bb5e1689f7ad678de"
     },
     {
       "path": "articles/agent-app-durable-job-queue.md",
-      "sha256": "c6c751c0723a06c2ddca95c357d7bea779f8558de88027f6e2f3f6efc8d30005"
+      "sha256": "72deb327d055f34a1fab8cad24d8351687570fb40f434f73cc6b70b5cc00f5cc"
     },
     {
       "path": "articles/agent-app-email-delivery.md",
@@ -112,7 +112,7 @@
     },
     {
       "path": "articles/agent-app-fixed-preview-release.md",
-      "sha256": "970cad2e26c4ed81fe2c86ab3d085255edcf53345e23b09d49aa8d57f0e78c2e"
+      "sha256": "dbb43d164a947981171828d14a448a803436483fee05b544cecab31fef287de0"
     },
     {
       "path": "articles/agent-app-identity-provider-migration.md",
@@ -140,7 +140,7 @@
     },
     {
       "path": "articles/agent-app-postgres-cold-restore.md",
-      "sha256": "91c1d4d2b8ca9f540a45a046ce60807c05e56e923b483d79fd89ca422397f31b"
+      "sha256": "ff5bc3fc803b69bc4dd38a2f5bbcd6d035d41e4c2047ba526d97d4c43c84ff9a"
     },
     {
       "path": "articles/agent-app-transactional-notification-outbox.md",
@@ -192,7 +192,7 @@
     },
     {
       "path": "articles/agent-client-interaction-and-reading.md",
-      "sha256": "56a0bbd8f01dc2af98e7757185281fcc6117c7a5d516a5dc5797b123edf62e78"
+      "sha256": "01df0291b90a6acc57c30c7ccc4606290c084f93f422dea6e81987f20a802f7a"
     },
     {
       "path": "articles/agent-client-interaction-panorama.md",
@@ -212,7 +212,7 @@
     },
     {
       "path": "articles/agent-context-governance-actions.md",
-      "sha256": "24d25f1d82a7bc26a69b461351af7859d1751109795ad5d181aaef5c26dcffa0"
+      "sha256": "46f57b5aae7a43346a317e1014bb137d39d94b72d634c6b55895851810691130"
     },
     {
       "path": "articles/agent-context-governance-principles.md",
@@ -248,7 +248,7 @@
     },
     {
       "path": "articles/agent-delivery-critical-path.md",
-      "sha256": "18f420792340d8355be536ce7ad51f80ccb6dc0d7d7012437d62f8a00469c829"
+      "sha256": "07760cae3f7b3a9e5c15fdf6c11598eb2e47311a857715a269fb5f1fc2b904e5"
     },
     {
       "path": "articles/agent-dependency-evolution.md",
@@ -588,11 +588,11 @@
     },
     {
       "path": "articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "89bb0103e0b09fea2a126d3f1d57759a6a0d8195fe4810d2e2b8329ad7aff256"
+      "sha256": "af5f0022d12c8cdf1d61dde2f032ed73694919f43a0ec51f0028bea9745ee8eb"
     },
     {
       "path": "articles/fundlix-eval-release-evidence-panorama.md",
-      "sha256": "1dec32bfc6ab1dacba2795e5291e4f4b7098708ecc534bf6e0b5fa11feb49b24"
+      "sha256": "2981adf34659ffac58751759b39b3c8abeda5828d0f8ffbbf6d3f29693543b7c"
     },
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
@@ -600,11 +600,7 @@
     },
     {
       "path": "articles/fundlix-operations-panorama.md",
-      "sha256": "80a1a283b6955892d0aad602bbfe78fd529c92ecbc25758d93936eabac11c622"
-    },
-    {
-      "path": "articles/fundlix-pr-to-production.md",
-      "sha256": "db36f40bb96edf41e8e4b5fa57ae21dbacc92f4533f4efdadd48b1c57b7e9d0e"
+      "sha256": "31c96ba18f7d4f585ea5193270d3acb82e0e2054dca5ad68e9462283b106abca"
     },
     {
       "path": "articles/github-actions-release-costs.md",
@@ -612,11 +608,11 @@
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
-      "sha256": "f76ba5bdc63a441ce96bfa90b10f73bfe5da32f58415af5d24b68e8476ba1316"
+      "sha256": "b9d5b64cff2ff06ce0f79a2331d8036854dbbbc4f75ad76f5fc46fb75654620f"
     },
     {
       "path": "articles/honest-agent-evaluation.md",
-      "sha256": "6f7b9196680713c449d42ac0cd9fb8ae150bc747086219496b85b8833c184c5d"
+      "sha256": "676a721bfee07595e5ebdeee9af8444ef73eab73ff426c5ab27f81e6ce287ff7"
     },
     {
       "path": "articles/investment-perspectives-and-thesis-falsification.md",
@@ -806,7 +802,7 @@
     },
     {
       "path": "en/articles/025-agent-langfuse-from-trace-to-trustworthy-observability.md",
-      "sha256": "ce04fc0b4a682b2409deb30e1f033652c49933d0c2d1d4ade4eeeed84ee833f7"
+      "sha256": "92c5ab53936ee58939c846b736bfb201566bc68f0cad4441e0d0b227bc084bdf"
     },
     {
       "path": "en/articles/026-agent-memory-forget-durable-effects.md",
@@ -850,23 +846,23 @@
     },
     {
       "path": "en/articles/agent-app-compose-first-deployment.md",
-      "sha256": "6c7264b7057338dac2c50ae82dfd0e495fcb7a1c60644dc0113a9691b18c1a3f"
+      "sha256": "906d2fa159f4ba451fc40116414b15bd3784ef28b57174680b70d9f11f8c7fc7"
     },
     {
       "path": "en/articles/agent-app-connection-diagnostics.md",
-      "sha256": "c940061ea52963ab4c5d6bd27c51e44b56515115e016328ed136c9b7858b36bc"
+      "sha256": "50a6a4d21adb8c3c352de52f18a0f92d891e2768ae434c430f80497b85bad01e"
     },
     {
       "path": "en/articles/agent-app-database-readiness.md",
-      "sha256": "e8a516d9a20856cc4d05f4fbdc25b2a4b301777369ffaa19b99c6caceb2fe5bf"
+      "sha256": "610af022a910282f511b7372b912168a4f3518cfccd20f525dc39abbc87911cf"
     },
     {
       "path": "en/articles/agent-app-deployment-recovery.md",
-      "sha256": "034c91da96dc0056e0ea4c0a6eb057a7055b452b0e520e3510e88b739d3c60e7"
+      "sha256": "c30584a4ff6b80555bb4e5eb8fdad7c390dd4eee2ef054ae10f0a7bd18c5e973"
     },
     {
       "path": "en/articles/agent-app-durable-job-queue.md",
-      "sha256": "391d7dcf729c205be438b62152f6caba6957bab30d45b583f4bd390df599f642"
+      "sha256": "d7884baab7956357ba451cc4a12ecd1d7f38df3557bf8e90f475a8b2897baa6c"
     },
     {
       "path": "en/articles/agent-app-email-delivery.md",
@@ -874,7 +870,7 @@
     },
     {
       "path": "en/articles/agent-app-fixed-preview-release.md",
-      "sha256": "e4d6a4031ffc70887baa409b0ec8dd38198646876859fd4c79e0bb82bd20a43d"
+      "sha256": "fbccf867f528ef3b69736ef08e11866ee2ec9b133dc7688f9ce42de40c4c2d3a"
     },
     {
       "path": "en/articles/agent-app-identity-provider-migration.md",
@@ -902,7 +898,7 @@
     },
     {
       "path": "en/articles/agent-app-postgres-cold-restore.md",
-      "sha256": "26cc370d33ba4906627250d49cf4ebace7e803203187460b66e73fdf54e858f3"
+      "sha256": "2e0cfaf8ac38945ca0902ecb680e11af546255efa6fa2a6bf99af776eedfa7b1"
     },
     {
       "path": "en/articles/agent-app-transactional-notification-outbox.md",
@@ -954,7 +950,7 @@
     },
     {
       "path": "en/articles/agent-client-interaction-and-reading.md",
-      "sha256": "131275f9f6ee6ebb54d926ce757221dfaf710fc32bceaea31611960dc188c1b1"
+      "sha256": "7171654478e0fa40276cd46834c1438df653175c9f5a40bab81c26fac536b46e"
     },
     {
       "path": "en/articles/agent-client-interaction-panorama.md",
@@ -974,7 +970,7 @@
     },
     {
       "path": "en/articles/agent-context-governance-actions.md",
-      "sha256": "e140a57e396f5083a2cf0a1789ee4c7d8fae0db125b54ad1c1a4e63db35eecaf"
+      "sha256": "b89305c9a1b379daa21b2e3077105587ba55435f63ee5aebb52f656c7f06cfb7"
     },
     {
       "path": "en/articles/agent-context-governance-principles.md",
@@ -1006,7 +1002,7 @@
     },
     {
       "path": "en/articles/agent-delivery-critical-path.md",
-      "sha256": "6e31af8991a29824a9f1c1b836db85307f4dab3ea9afba321202682729f81251"
+      "sha256": "01c0532268200d38288cb2e584ac7c344a5d5638ad74011098c6681cbde0c245"
     },
     {
       "path": "en/articles/agent-dependency-evolution.md",
@@ -1342,11 +1338,11 @@
     },
     {
       "path": "en/articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "d7535c9fb1ce3bbe6fe04b316ca6a50f583bb797253a96b96d845ef014a595bc"
+      "sha256": "8d9b0ec66a01f29368dbd3f90529c1825febb73f7cb6083657b333f9c1429216"
     },
     {
       "path": "en/articles/fundlix-eval-release-evidence-panorama.md",
-      "sha256": "c6193cb879c2310d6b86e4ea5011678fae95ffe950f87a62db056e16f971b5ee"
+      "sha256": "f39c12e78553e5bcd391c7a05623ce3f603635d1f99d3a198dcbb0282754aafb"
     },
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
@@ -1354,11 +1350,7 @@
     },
     {
       "path": "en/articles/fundlix-operations-panorama.md",
-      "sha256": "8f306d699cb0c2294c000d58fcf8167440ed2321f4f66c27f166b71fb590103e"
-    },
-    {
-      "path": "en/articles/fundlix-pr-to-production.md",
-      "sha256": "93b42426fafff92495b3d7a1c0f74e1d4619d25bbe7644845458027fbb136929"
+      "sha256": "4dbb693ac6790f6d211ca5d22ab0603a82ef857a7a3d7988a54ed28831760bef"
     },
     {
       "path": "en/articles/github-actions-release-costs.md",
@@ -1366,11 +1358,11 @@
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
-      "sha256": "bdd8a77703fe838d0c2ee2b2ff8947e19666dc9a304c65ac9f4e11402f7a9426"
+      "sha256": "a1ae3ad63220e32c2a83a5632371ec12a66980a404d745d83b833371e96889a7"
     },
     {
       "path": "en/articles/honest-agent-evaluation.md",
-      "sha256": "28f903395bc8b3046cbdbe56e79bcfe839e6a17b67f4d22bc71a4c8545ec421a"
+      "sha256": "c64901b160a741559dce9635d7ef483f6fde0ec21e3e35efc03a1106eec3084a"
     },
     {
       "path": "en/articles/investment-perspectives-and-thesis-falsification.md",
