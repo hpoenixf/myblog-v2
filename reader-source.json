@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "b4f95e15d6107e8cbffd6bdd43ba53127d784c0f",
+  "commit": "a3c2ee0221bc4a84ad7d4081984d12cf09fa6678",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -68,7 +68,7 @@
     },
     {
       "path": "articles/031-fintech-data-time-and-reproducible-numbers.md",
-      "sha256": "ca023f3dfccec3e8e0b1daea2079db9c9970194068471ba658ae3d445801416e"
+      "sha256": "9f1aeb3d28d1a39d5b17164d3e7136edaea26b73bd8c4eefecdb945e4a73e018"
     },
     {
       "path": "articles/032-ai-development-from-bug-loop-to-task-convergence.md",
@@ -204,7 +204,7 @@
     },
     {
       "path": "articles/agent-comparison-eligible-pairs.md",
-      "sha256": "21828ba48b7aff0e51e7c366272b32ea7303f9adb6e16505a76838423d042e8d"
+      "sha256": "16c2a7ab2ff5713105722bc70a4e441dfe71144cd671729fdcf6474c30c2aefc"
     },
     {
       "path": "articles/agent-content-trust-prompt-injection.md",
@@ -276,7 +276,7 @@
     },
     {
       "path": "articles/agent-engineering-suite.md",
-      "sha256": "f902ffa6332e70dbb46f2666576400479845c7c75949b49a1a42433d46e89ce6"
+      "sha256": "7df268d304d924515ca70279f36b677bc5f6ebbe6eb9b8ddf2a156291608cc9b"
     },
     {
       "path": "articles/agent-evaluation-effective-identity-reuse.md",
@@ -588,15 +588,15 @@
     },
     {
       "path": "articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "af5f0022d12c8cdf1d61dde2f032ed73694919f43a0ec51f0028bea9745ee8eb"
+      "sha256": "612747eacd989526f29cdc800a1b632d8323e7445fafc3109ba75c2cb7a2d6a9"
     },
     {
       "path": "articles/fundlix-eval-release-evidence-panorama.md",
-      "sha256": "2981adf34659ffac58751759b39b3c8abeda5828d0f8ffbbf6d3f29693543b7c"
+      "sha256": "aa6e906ce056b547c78a7903bf2bba404bc5514d34ab8c670861035dbb497ae9"
     },
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
-      "sha256": "0bc03be37e1852d761f2f9a74c197160448dfe223289431aac3821f8574c098f"
+      "sha256": "662d1cbff69c016dbb6a90b7bae18f2cdec4091bf449c416c17283cd162abf5e"
     },
     {
       "path": "articles/fundlix-operations-panorama.md",
@@ -608,7 +608,7 @@
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
-      "sha256": "b9d5b64cff2ff06ce0f79a2331d8036854dbbbc4f75ad76f5fc46fb75654620f"
+      "sha256": "9d1f58fc23ca54dd49c48f7b704bff281adc9f67d4beb971fdbba2e7bdd6c7ca"
     },
     {
       "path": "articles/honest-agent-evaluation.md",
@@ -665,7 +665,7 @@
     },
     {
       "path": "articles/open-etf-agent-prove-delivery.md",
-      "sha256": "1af1d6d34c90899cb03c25b0a548bf6d0053e11876ba9e1a8bb9bbb1aa4e043a"
+      "sha256": "fc069e85b37cbe7079c48be7f7937b62f23538a18f749541c5395b34662cd7b7"
     },
     {
       "path": "articles/open-etf-agent-recompute-financial-chart-workshop.md",
@@ -697,7 +697,7 @@
     },
     {
       "path": "articles/open-etf-agent-verify-and-reopen-research.md",
-      "sha256": "f38a261f5610a68d95dd3f8504fc98d19c9b16272c419a197527694f696426df"
+      "sha256": "1004480813c311641a72eef1a57c9a8e4cc76aaae11789deae19e1072176450e"
     },
     {
       "path": "articles/open-etf-agent-wind-fund-workshop.md",
@@ -826,7 +826,7 @@
     },
     {
       "path": "en/articles/031-fintech-data-time-and-reproducible-numbers.md",
-      "sha256": "72165e8e0cab713a001c863ecf9a5db1b6e8718768cd273ef6a043ae8eff5e2f"
+      "sha256": "f7b2bb4f95e1db1b0dbeab7d3a0a64f0642688822a457e2bfd5f024e8179369d"
     },
     {
       "path": "en/articles/032-ai-development-from-bug-loop-to-task-convergence.md",
@@ -962,7 +962,7 @@
     },
     {
       "path": "en/articles/agent-comparison-eligible-pairs.md",
-      "sha256": "068629804ac62ec8cedd16597c2cff2f4274df6c7f4e55afe0074e2e00a76804"
+      "sha256": "02f5b95d9e50fce1f235e980d810b66ebdfd0f9cac192225d50212a593507ed0"
     },
     {
       "path": "en/articles/agent-content-trust-prompt-injection.md",
@@ -1030,7 +1030,7 @@
     },
     {
       "path": "en/articles/agent-engineering-suite.md",
-      "sha256": "f92af9c20f9dbc6c7de6bcb12b391840a482fc642ef799e88d2ed3360b2387cc"
+      "sha256": "6e3918e4ff0d207ba58b935b336f508071880fdb923a455118f39edb77e1a2f2"
     },
     {
       "path": "en/articles/agent-evaluation-effective-identity-reuse.md",
@@ -1338,15 +1338,15 @@
     },
     {
       "path": "en/articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "8d9b0ec66a01f29368dbd3f90529c1825febb73f7cb6083657b333f9c1429216"
+      "sha256": "bf52998f6526ac404f438460ee227558717f8be32754237af824558cabf7ae60"
     },
     {
       "path": "en/articles/fundlix-eval-release-evidence-panorama.md",
-      "sha256": "f39c12e78553e5bcd391c7a05623ce3f603635d1f99d3a198dcbb0282754aafb"
+      "sha256": "23ea3f6c3f87cf7a8ef3a26bd73c8e596ada866df6fa9cc6bcb5fff780d1ea42"
     },
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
-      "sha256": "b0a1eeea91cebe9db00183938f2dc7f0f4dad0121f0b39a3423b34305bf72458"
+      "sha256": "e99103b579194fdd382147b6cabd943908d51c1e9144a44135bce941ac29dea4"
     },
     {
       "path": "en/articles/fundlix-operations-panorama.md",
@@ -1358,7 +1358,7 @@
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
-      "sha256": "a1ae3ad63220e32c2a83a5632371ec12a66980a404d745d83b833371e96889a7"
+      "sha256": "95fb00ee81e1e8c8bbdd4fbe4326e9df4036cdb2fd55b3d6845ebd7a8c8f6c43"
     },
     {
       "path": "en/articles/honest-agent-evaluation.md",
@@ -1415,7 +1415,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-prove-delivery.md",
-      "sha256": "97b190b7976f01f616900628a71b7023d86976e0ddd2d6cf53a342b67110a398"
+      "sha256": "f6c10314648dc838e07b35c2ae46ffece5441081626d516da1784e66e7c5c1de"
     },
     {
       "path": "en/articles/open-etf-agent-recompute-financial-chart-workshop.md",
@@ -1447,7 +1447,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-verify-and-reopen-research.md",
-      "sha256": "5ea66528f0d5e8fa914db80d26887d74f69ae04e562113413a15427a81bc8bb9"
+      "sha256": "838e7cf0421ae94be8f243e687afd7844bc0efb95fee5c4d4be01eb57f017df6"
     },
     {
       "path": "en/articles/open-etf-agent-wind-fund-workshop.md",
