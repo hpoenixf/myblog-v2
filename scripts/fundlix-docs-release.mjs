@@ -31,6 +31,7 @@ const v4Files = [
   ]),
 ].sort()
 const v5Files = [...v4Files, 'analytics.js'].sort()
+const v6Files = [...v5Files, 'llms.txt', 'local-address.js'].sort()
 const mimeByExtension = {
   css: 'text/css',
   html: 'text/html',
@@ -48,7 +49,7 @@ const digestPattern = /^[a-f0-9]{64}$/
 
 function lockedFiles(data) {
   const files = Object.keys(data.files).sort()
-  const expected = [v1Files, v2Files, v3Files, v4Files, v5Files].find(
+  const expected = [v1Files, v2Files, v3Files, v4Files, v5Files, v6Files].find(
     (candidate) => candidate.length === files.length
   )
   assert.deepEqual(files, expected, 'Fundlix docs lock must match an exact public file allowlist')
@@ -118,8 +119,14 @@ export function mount(sourceDir, outDir, lock) {
         assert.ok(html.includes(pair) && entry.split('</url>')[0].includes(pair), page + ' ' + lang)
       }
       const scripts = [...html.matchAll(/<script type="module" src="([^"]+)"><\/script>/g)]
-      assert.equal(scripts.length, 1, page)
-      assert.equal(new URL(scripts[0][1], page).href, canonical + 'analytics.js', page)
+      const expectedScripts = [canonical + 'analytics.js']
+      if (route === 'try/' && files.includes('local-address.js'))
+        expectedScripts.push(canonical + 'local-address.js')
+      assert.deepEqual(
+        scripts.map((match) => new URL(match[1], page).href).sort(),
+        expectedScripts.sort(),
+        'Unexpected scripts on ' + page
+      )
     }
   }
   // Non-recursive mkdir deliberately refuses anything the blog already mounts here.
@@ -163,7 +170,7 @@ async function verifyLive(lock, timeBudget) {
       for (const name of files) {
         const route = name.replace(/index\.html$/, '')
         const mime =
-          name === 'analytics.js'
+          name === 'analytics.js' || name === 'local-address.js'
             ? ['application/javascript', 'text/javascript']
             : name.endsWith('.xml')
               ? ['application/xml', 'text/xml']
