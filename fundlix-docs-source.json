@@ -1,5 +1,5 @@
 {
-  "commit": "e376630e140a79da9f66418e5a8dd6861873f939",
+  "commit": "66c22597d838a73b5af62ce973f9006ef9c6d57f",
   "files": {
     "analytics.js": "e2eb598f02429bfcb4db2ea3edf880547d993325f6723c8c4837034c3cd761d6",
     "assets/fundlix-logo.svg": "2ad5705c112bef5d21c155579d53075c656a25d5b5ecb62e9c4fb425d7256a46",
@@ -11,7 +11,7 @@
     "llms.txt": "bf9af6ddd44c27c22975d78aef3f67421aec6b6f78ba88b603fcc4f759446b3d",
     "local-address.js": "b5918a121b29f0b57c5445950b13afe294b517fb611320d5241c8ce74fe5d170",
     "overview.txt": "d53e9b33f56b2a8ccaf9ebdec8d3b589593b3ccab4c1c9dd3b80cc57d229c7a7",
-    "product/index.html": "5104a8ff4c864ea700b11d69e9b2a245cabfc6ee8e4e352837301986b0659322",
+    "product/index.html": "98cb63076165a4204b4a8fc74363edd0f7450ff07ba730b08f10d9a38c1e7927",
     "reading/index.html": "a194a93fb52d3d49574d423cc6e9b081c96d75852d4b39953c72a715abb4cf9d",
     "roadmap/index.html": "c21cf7795c8adc122fb56d85380b98136bc76fbe5050a87c28182fc5ce78941f",
     "sitemap.xml": "9a9fb1537a4867ee3c89ed46c8d92451ac50430adcbbe1e611d7ff5b5ac685f2",
@@ -21,7 +21,7 @@
     "zh-CN/eval/index.html": "d35131ce8b30e458414030018142f361898810b1caf45452325385c9b577d984",
     "zh-CN/index.html": "09502017368cffec69dbe0e377a6c4d453ce755fc31c0563642ea175784074a5",
     "zh-CN/overview.txt": "9d01a5b84143b4bf85dfe2fd1b9469df48bcc32fa85c5bcdef2e1fb29d735b1a",
-    "zh-CN/product/index.html": "4bede58d109387ff21082495f5b20434a6b33d64482ab076643257ff41b6f8e8",
+    "zh-CN/product/index.html": "356dccb6e4b11eda4ab58953b613275fd2b2fa21198b1482611ae87c33c89f8f",
     "zh-CN/reading/index.html": "9ddcfd25bc7d8102e376d6f7b2d59586832dc7c8d251b6238b67c52a1c4a775b",
     "zh-CN/roadmap/index.html": "03250d930c4c3d78e9f4f8ea46851e5cca87f31f977ce4d997a92a6c864ccb03",
     "zh-CN/suite/index.html": "f2682384a8d525dd50f8476a8724f27a12f7dcc2c9a7a8f521ca73dccb7cdd71",
