@@ -53,7 +53,8 @@ export default function Projects() {
           <p>如果我问的是单位净值，答成收盘价，引用的数字再准确，整句回答也错了。</p>
           <p className="text-emerald-100">
             我会用 Data 分清这两个指标，用 Fundlix 留下原文和判断，把这次误答交给 Eval
-            做回归题。等代码修好，再用 Suite 核对交付的版本。部署和回滚可以参考 DevOps 的开源演练。这些工具都可以单独使用。
+            做回归题。等代码修好，再用 Suite 核对交付的版本。部署和回滚可以参考 DevOps
+            的开源演练。这些工具都可以单独使用。
           </p>
         </div>
       </section>
