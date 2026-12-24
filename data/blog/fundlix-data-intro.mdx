@@ -1,0 +1,30 @@
+---
+title: '同一只基金，为什么净值和收盘价不能混用？认识 Fundlix Data'
+date: '2026-12-24'
+tags: ['项目', '金融科技 × Agent']
+draft: false
+summary: '用一个无 Key 的离线基金净值样例，说明金融数据为什么必须带有指标身份、观察日期、来源和可知时间。'
+canonicalUrl: 'https://hpoenixf.com/blog/fundlix-data-intro'
+---
+
+只想查一只基金昨天的净值，却查到了它的交易所收盘价。这两个数字可能很接近，但一个是基金单位净资产，一个是二级市场成交形成的价格。对投资者来说，它们回答的根本不是同一个问题。
+
+把数据接进 Agent 并不难，难的是让它始终知道自己在用什么数据。我把这部分独立为 [Fundlix Data](https://github.com/hpoenixf/fundlix-data)，让金融研究工具能够明确查询口径、时间和来源，而不是让系统从一堆名字相近的数字里随意选一个。
+
+## 从一条离线查询开始
+
+有 Node.js 的电脑上，可以直接运行已正式发行的 [1.6.4](https://www.npmjs.com/package/@fundlix/data/v/1.6.4) 包中的免 Key 演示：
+
+```bash
+npm exec --yes --ignore-scripts --package=@fundlix/data@1.6.4 -- fundlix-data
+```
+
+无需开通数据供应商账户。示例里的基金代码是 510300，单位净值填的是 1.2345，观察日期是 2028 年 2 月 29 日。**这是离线合成示例，日期和金额均不是实际行情。** 重点在于读懂结果：它明确表示这是单位净值，披露日期为 2028 年 3 月 1 日，来源标为 `synthetic:unit-nav`，而不是一条不知来历的价格。
+
+研究历史问题还得多问一句：这个数字当时已经公开了吗？不能拿事后发布或修订的版本去解释事前决策。数据确实缺失时，也不能悄悄用同名指标或别的日期的数据补上。
+
+## 它不是新的金融数据供应商
+
+Fundlix Data 提供研究程序可复用的数据查询和证据接口。公开数据源有各自的访问约束；商业数据仍取决于用户是否具备合法授权。离线演示可以检验返回结构，不代表所有市场都有免费实时行情，也不代表已经取得商业数据再分发权。
+
+如果你想试试其他公开数据路线，可以看[项目文档](https://hpoenixf.com/fundlix/zh-CN/data/)。发现错误的币种、日期、价格口径，欢迎[提交 Issue](https://github.com/hpoenixf/fundlix-data/issues)。觉得这个方向有用，也欢迎 Star。上层怎样判断回答正确，见[Fundlix Eval](/blog/fundlix-eval-intro)；完整系列在[项目总览](/projects)。

@@ -1,0 +1,32 @@
+---
+title: 'AI 说任务做完了，我凭什么相信？认识 Fundlix Suite'
+date: '2026-12-24'
+tags: ['项目', 'AI Agent', 'AI Agent 研发工程']
+draft: false
+summary: '介绍怎样把 AI 编程的任务说明、验收标准和交接证据放在仓库里，而不是让一次聊天承担全部工程记忆。'
+canonicalUrl: 'https://hpoenixf.com/blog/fundlix-suite-intro'
+---
+
+让 AI 修改一个功能，经常会收到一句“已完成，测试通过”。隔天换一个会话，它可能已经不知道当初为何这样设计、哪一项验证没有跑过，以及什么才算真正完成。
+
+这样的事遇到几次后，我越来越觉得，AI 编程不仅在于一次生成多少代码，也在于能不能把任务交给下一个人或 Agent，继续沿着同一条线做。[Fundlix Suite](https://github.com/hpoenixf/fundlix-suite)（以前叫 Agent Engineering Suite）就是尝试解决这类工程交接问题的一组工具。
+
+## 两分钟看懂一个交付记录
+
+有 Node.js 的电脑可以直接试已发布的 [0.5.1](https://www.npmjs.com/package/@fundlix/suite/v/0.5.1) 版本：
+
+```bash
+npx --yes --ignore-scripts @fundlix/suite@0.5.1 demo
+```
+
+这个离线 demo 用一份小型合成任务展示：任务说明、交付证据及其结构能否一致地读回。它不需要 AI Key，也不会把你的项目交给外部模型。
+
+但结构检查通过，不代表代码质量真的达标。演示实际返回 `issues: []`（没有发现结构问题）、`structuralOnly: true`（只检查结构），以及 `semanticQuality: unverified`（语义质量未验证）。下一位接手的人至少知道已经证明了什么，以及还要检查什么，不必把所有工作从头来过。
+
+## 为什么它不是另一套 AI 编程工具
+
+Suite 不负责代替 Codex、Claude Code 或人写代码，也不替项目自动发版。我的出发点是让已有编程工具更容易协作：任务边界和重要证据跟仓库走，使人员和模型可以更换。使用者按自己的需要选择工程工作流，不必采用一整套新流程。
+
+如果你经常在多个 Agent 之间交接，可以先看[工程套件的公开入口](https://hpoenixf.com/fundlix/zh-CN/suite/)，或在[仓库](https://github.com/hpoenixf/fundlix-suite)提出一个现实的交接困难。欢迎关注项目进展，尤其是能减少现有复杂度的建议。
+
+上一篇 [Fundlix Eval](/blog/fundlix-eval-intro) 关注回答质量；下一篇 [Fundlix DevOps](/blog/fundlix-devops-intro) 则会把交付推进到实际运行的目标。

@@ -1,0 +1,28 @@
+---
+title: '想休息半年，家里的钱够不够？认识 Fundlix Agent'
+date: '2026-12-24'
+tags: ['项目', '金融科技 × Agent', 'AI Agent']
+draft: false
+summary: '从职业空窗期的现金底线和退休储蓄说起，介绍 Fundlix 怎样帮助普通家庭把一项长期财务决定算清楚。'
+canonicalUrl: 'https://hpoenixf.com/blog/fundlix-agent-intro'
+---
+
+如果想离职休息半年再找工作，手里有多少钱才算安心？这个问题看似只有一笔减法，却常常漏掉应急储备，以及中断工作的这几个月对养老储蓄的影响。
+
+我做 [Fundlix Agent](https://github.com/hpoenixf/fundlix)，一开始更关注基金研究。后来发现，选择一只基金只是财富管理很小的一部分。工作、家庭现金流、退休储蓄，才是很多投资决定的起点。这个项目因此逐渐转向个人及家庭的长期财务研究。
+
+## 试着给空窗期算两个上限
+
+在[职业空窗期演示](https://hpoenixf.com/fundlix/zh-CN/try/#career-break)中，虚构家庭有 6 万元现金，每月净生活支出 6000 元；暂时停存每月 3000 元的退休储蓄，最多容许新增 1.2 万元的退休储蓄缺口。为了简单比较，暂不考虑投资收益和通胀。
+
+如果现金底线是 3 万元，最长空窗期是 4 个月，第 5 个月会超过退休缺口的限制。若希望始终留足 4.2 万元现金，最长空窗期就缩短为 3 个月。生活支出并没有改变，改变的是对未来风险的容忍度。
+
+演示不需要账号、API Key 或真实持仓。它展示的不是某个模型有多聪明，而是同一组条件如何得出可检查的结果，以及怎样用另一组条件重新计算。
+
+## 这个项目现在是什么
+
+Fundlix Agent 希望把财务问题、授权资料、确定性计算、研究过程与结果放在同一个工作空间，减少每次重新交代背景的负担。真实研究需要自己的合法数据与模型配置；系统没有获得某项信息时，应该说明缺口，而非补造数字。它不是交易机器人，也不承诺收益。
+
+截至本文写作日，Agent 的公开正式版为 [v2.2.0](https://github.com/hpoenixf/fundlix/releases/tag/v2.2.0)，独立 npm CLI 的版本则是 [2.0.2](https://www.npmjs.com/package/@fundlix/cli/v/2.0.2)，两者不能混称。初次了解项目，先看[网页版演示](https://hpoenixf.com/fundlix/zh-CN/try/)就够了。
+
+如果你也遇到过很难向家人解释的财务选择，欢迎到[仓库提一个真实问题](https://github.com/hpoenixf/fundlix/issues)。觉得项目有帮助，可以点个 Star，关注后续进展。下一篇介绍支撑这些问题的数据：[Fundlix Data](/blog/fundlix-data-intro)。也可以从[项目总览](/projects)了解整个系列。

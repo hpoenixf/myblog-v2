@@ -1,0 +1,33 @@
+---
+title: '发版按钮点了，怎样知道服务器真的换了版本？认识 Fundlix DevOps'
+date: '2026-12-24'
+tags: ['项目', 'AI Agent 研发工程']
+draft: false
+summary: '介绍 Fundlix DevOps 的公开本地演练：核对制品、切换版本、独立读回并回滚，而不是把流水线结束当成部署成功。'
+canonicalUrl: 'https://hpoenixf.com/blog/fundlix-devops-intro'
+---
+
+有时 GitHub Actions 显示绿灯，打开网页却发现还是上一版。也有过新版本看起来能运行，回滚时才发现没人能准确说出上一个真正验收过的制品是什么。
+
+这些问题让我开始整理 [Fundlix DevOps](https://github.com/hpoenixf/fundlix-devops)。我希望以后把一个仓库、一个已授权的部署目标和一个验收目标交给 Agent 时，它可以按现有流程完成交付，而不用依赖某位同事记得服务器上的操作步骤。
+
+## 在自己的电脑上演练一次部署和回滚
+
+这个项目目前公开的是源代码与本地演练，尚没有正式发行包。使用 Python 3.12 及以上、Node.js 22.14 及以上的 POSIX 环境，可取下当前已验证的[固定提交](https://github.com/hpoenixf/fundlix-devops/tree/db4f45ad6623f12fd7b95d5495254e040e86726a)运行：
+
+```bash
+git clone https://github.com/hpoenixf/fundlix-devops.git
+cd fundlix-devops
+git checkout db4f45ad6623f12fd7b95d5495254e040e86726a
+python3 -I -B demo/smoke.py --config demo/examples/synthetic.json
+```
+
+演练用两个仅含合成数据的制品模拟版本切换。第一次读回计算结果是 13，第二次是 28，回滚后又是 13；本次运行没有重复派发，临时进程也已退出。它验证的是本地隔离环境中的制品校验、安装、切换、验收与回滚，不涉及真实服务器、账号或 Key。
+
+## 做到哪一步了
+
+我并不打算重写 GitHub Actions，而是希望让部署流程中每一步都留下可核对的证据：到底装了哪个版本，服务实际读回了什么，失败时回退到哪里。真实服务器的授权、运行配置、业务验收仍然需要单独落实，不能用这个本地演练冒充生产部署证明。
+
+近期首先把已有产品发布链路打磨好，再逐步沉淀可以复用的公开能力。这是该系列最早期的项目之一，欢迎到[路线图 Issue](https://github.com/hpoenixf/fundlix-devops/issues/1)讨论真正的部署难题，或给[仓库](https://github.com/hpoenixf/fundlix-devops)点个 Star，关注后续真实进展。
+
+五个项目的分工可以在[项目总览](/projects)查看；工程任务进入部署之前的交付记录，见[Fundlix Suite](/blog/fundlix-suite-intro)。
