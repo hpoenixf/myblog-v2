@@ -49,7 +49,7 @@ const projectsData = [
   },
   {
     id: 'suite',
-    name: 'Agent Engineering Suite',
+    name: 'Fundlix Suite',
     role: '研发与交付',
     question: '代码改好了，用户用到的也是这一版吗？',
     description:
@@ -58,9 +58,24 @@ const projectsData = [
       '我希望换一个人或换一个 Agent，也能接着上次的工作往下做。接手者能找到决定的原因、失败的记录，以及恢复任务前还缺的证据。',
     demo: '试用四个研发场景',
     href: product + 'suite/',
-    repo: 'agent-engineering-suite',
+    repo: 'fundlix-suite',
     reading: '从需求到交付的研发实践',
     article: articles + 'agent-engineering-suite',
+  },
+  {
+    id: 'devops',
+    name: 'Fundlix DevOps',
+    role: '持续交付与运维',
+    question: '发起部署后，怎样知道目标真的执行了？',
+    description:
+      '把 GitHub 部署请求、制品、验收回执和回滚路径串成可复用流程。公开示例只在本地演练制品切换与回滚，不用 Key 或真实服务器。',
+    vision:
+      '让新接手的人或 Agent 能按同一套流程重复执行，通用流程开源，部署目标、凭据和私有回执留在受保护环境中。',
+    demo: '查看本地回滚演练',
+    href: product + '#devops',
+    repo: 'fundlix-devops',
+    reading: '了解服务器接入方式',
+    article: 'https://github.com/hpoenixf/fundlix-devops#connect-an-authorized-host',
   },
   {
     id: 'harness-lab',
