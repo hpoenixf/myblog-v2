@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "c0ff3845b96428f755794a0d81b58262662a9727",
+  "commit": "7ac4023bde4d36699fce3e69a56af62f07d8e3d5",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "path": "articles/017-prompt-to-answer-six-layer-panorama-v3.md",
-      "sha256": "77be2ec65206c9549cc2917a28ebb7bb2d802a41c6e25a7cb749ef21b3ea6a59"
+      "sha256": "a5bccea18237464b08dfb1e1dca561b371b631be24709cd1978c0d23b08441ae"
     },
     {
       "path": "articles/017-prompt-to-answer-six-layer-panorama.md",
@@ -168,7 +168,7 @@
     },
     {
       "path": "articles/agent-checkpoint-ownership-and-recovery.md",
-      "sha256": "057df6eb657898e032c0a529bf9f079bfc29ee41a7dde09ff5b0fdb981e19479"
+      "sha256": "a9692c78d36cd2c5f47e76d808bb3251cbddf4540e4200945457d1a0759afa48"
     },
     {
       "path": "articles/agent-cleanup-result-ownership.md",
@@ -408,7 +408,7 @@
     },
     {
       "path": "articles/agent-skill-from-markdown-to-callable-research.md",
-      "sha256": "137f4c7adc4976789ff2f55bb2329dc0b4f45332df6d3ec85876e2fd68dcca69"
+      "sha256": "5604f2605edf74f4aa254ffceec115d8cb06241f79a0501a8050f56e72db5469"
     },
     {
       "path": "articles/agent-spec-driven-development-panorama.md",
@@ -524,7 +524,7 @@
     },
     {
       "path": "articles/etf-agent-framework-comparison-panorama.md",
-      "sha256": "4cd25ee5837a5196839ea4cbf607e94fb67bf818e7ed709852c44eb55f280114"
+      "sha256": "e62abc6251b67e35c7bc9b81f71c25508903b58ce5913dd904250f6f15b94f44"
     },
     {
       "path": "articles/etf-agent-model-harness-research-loop.md",
@@ -532,7 +532,7 @@
     },
     {
       "path": "articles/etf-agent-vs-langgraph.md",
-      "sha256": "0361bbfc701f9083960ce3b3d2b98ccd65d6837baba241cf62ff4eb75c305f1e"
+      "sha256": "1cf94010027319ba0ce2a8839f8eca6be6528ece95ea19944791f2928bdbdee1"
     },
     {
       "path": "articles/financial-agent-from-talk-to-research.md",
@@ -745,7 +745,7 @@
     },
     {
       "path": "en/articles/017-prompt-to-answer-six-layer-panorama-v3.md",
-      "sha256": "7156e0faa38e924042fce586d819a8ba8f44327e61305b105d805ceab9ed89e1"
+      "sha256": "87b767da5a67092e5313fdb06e744bf10c41e675f299d0b7cf50ddd04dc565ec"
     },
     {
       "path": "en/articles/017-prompt-to-answer-six-layer-panorama.md",
@@ -898,7 +898,7 @@
     },
     {
       "path": "en/articles/agent-checkpoint-ownership-and-recovery.md",
-      "sha256": "8b4c70004c9ddf30a971eae67a69e3747b6d6fd30503f45c63ecb6ac9ed21cc7"
+      "sha256": "5eb700ba5651339d4c27cc0f759c6e23f5c446704425b06cf180b61569ffe10c"
     },
     {
       "path": "en/articles/agent-cleanup-result-ownership.md",
@@ -1134,7 +1134,7 @@
     },
     {
       "path": "en/articles/agent-skill-from-markdown-to-callable-research.md",
-      "sha256": "e3a3fceb023953f450fbc0a4221fd66d82e01fea6ec2ff4e6bba884573a2e1c1"
+      "sha256": "c037646a5023abe79c4b32e1a0cb60bd07b0dffd2ab4a38c56a6071bbd556d15"
     },
     {
       "path": "en/articles/agent-spec-driven-development-panorama.md",
@@ -1250,7 +1250,7 @@
     },
     {
       "path": "en/articles/etf-agent-framework-comparison-panorama.md",
-      "sha256": "13ebe2ab1eb4ce9c35bd37ff07e10e48748b4adae4e9d9f5341824f3e3d551e1"
+      "sha256": "ee9636b602e2494002a9d708fa41844ab5d54561de643ce2d61c0b053373470b"
     },
     {
       "path": "en/articles/etf-agent-model-harness-research-loop.md",
@@ -1258,7 +1258,7 @@
     },
     {
       "path": "en/articles/etf-agent-vs-langgraph.md",
-      "sha256": "49f67d5931eb1cab7d619300da8ab7441671295334a0eac5c2a6cd3a8cc0a36d"
+      "sha256": "397dc6e0af304a22e9186a5e8282f40c71fa69fea17ed92bdd114fc48b0ed032"
     },
     {
       "path": "en/articles/financial-agent-from-talk-to-research.md",
