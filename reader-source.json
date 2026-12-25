@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "c8115bbb77f780309401a2de43edfdb1c2b5059d",
+  "commit": "98ba867cd04393f78a25d0109921d06049155c7f",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -272,7 +272,7 @@
     },
     {
       "path": "articles/agent-durable-human-interaction-response-adoption.md",
-      "sha256": "64bb49f34bc3dd1c74030d903939e612f8509f810bac13fdb4d44b7a841c75a9"
+      "sha256": "180ddeec34f077c9c706469ee893b12121167b2be33aee28368813cdd3289a45"
     },
     {
       "path": "articles/agent-engineering-suite.md",
@@ -439,6 +439,10 @@
       "sha256": "2d75c4cbfbe50df751072ae07b617f5b546a318ab4254ad8c5447b0ab6c6d3f9"
     },
     {
+      "path": "articles/agent-streaming-answer-correction.md",
+      "sha256": "1febd4fc1f24b8c8772b66862b212dc5dd416fed17dbaae785e0dc45ce62221b"
+    },
+    {
       "path": "articles/agent-subagent-context-specialization.md",
       "sha256": "b0b0b47fd89ff3f1b381cd3bdab58dd6690a5940583fb2aa971657375e080419"
     },
@@ -537,6 +541,10 @@
     {
       "path": "articles/docs-code-tests-evolve-together.md",
       "sha256": "34e948b23c3e9e572649ea435b8966ad555e86b2291cc7587079f6f6098bbd84"
+    },
+    {
+      "path": "articles/editing-recurring-task-identity.md",
+      "sha256": "d9f30e27f0d0fa405f2e4a48d6378ac3aaf53e3a98d599b5840dfd31fdf80b16"
     },
     {
       "path": "articles/etf-agent-framework-comparison-panorama.md",
@@ -645,7 +653,7 @@
     },
     {
       "path": "articles/open-etf-agent-daily-mail-unknown.md",
-      "sha256": "31822f0d06fd7f87274e0e118b6628c2a46ecb99718e972c8b33a0aa04d9e227"
+      "sha256": "dc442adc77ffcdf7f372a63dcd62ebb2e032cd44ec1a724f2d9e5fd00a834bd6"
     },
     {
       "path": "articles/open-etf-agent-daily-report-missing-source.md",
@@ -1030,7 +1038,7 @@
     },
     {
       "path": "en/articles/agent-durable-human-interaction-response-adoption.md",
-      "sha256": "ac805f377c76b0045b4ac5d4889d9ebc287aa52cb315e082a16c3d01174229f1"
+      "sha256": "390208cbc916f7b25a70ae8435c9dc7e70205d2f3253692a5f3c9be2a80b3c83"
     },
     {
       "path": "en/articles/agent-engineering-suite.md",
@@ -1197,6 +1205,10 @@
       "sha256": "e00f999a2cc04130f93ecb2b64f50598a17d69a5cd4d5a81cb81244c50acc547"
     },
     {
+      "path": "en/articles/agent-streaming-answer-correction.md",
+      "sha256": "22e46174fcedaa2cf891c19bd669aab6ab53524daa9bd45cdc4ce96f69bed9e7"
+    },
+    {
       "path": "en/articles/agent-subagent-context-specialization.md",
       "sha256": "ae2d3f4cb8b6ff3b7889f043a67ef47ea1b366474e88e5eaeabe3a3bf53fc88d"
     },
@@ -1295,6 +1307,10 @@
     {
       "path": "en/articles/docs-code-tests-evolve-together.md",
       "sha256": "d1d1ce934057362a49815257ca2b397b2fb21d5e65761760731c35f7fd4d2c6e"
+    },
+    {
+      "path": "en/articles/editing-recurring-task-identity.md",
+      "sha256": "b77f26a7a0c0ff9f5f3d2dec4dbf22949c71b650d6dd7f0abb1fe30e0282f9b7"
     },
     {
       "path": "en/articles/etf-agent-framework-comparison-panorama.md",
@@ -1399,7 +1415,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-daily-mail-unknown.md",
-      "sha256": "2dd92c7163e3fa91d5219514a70a405375bdc225504b1b627dc6f1796d06bc3e"
+      "sha256": "9581a1838e40910db57b922f209b0e6b362b563474d742799556ddbb03ca0581"
     },
     {
       "path": "en/articles/open-etf-agent-daily-report-missing-source.md",
