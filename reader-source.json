@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "161fdfc0847fd93f03535c79e1b7a696a8766567",
+  "commit": "f9ad0387aa10316d31d5ff8418579ca591655868",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "path": "articles/017-prompt-to-answer-six-layer-panorama-v3.md",
-      "sha256": "a5bccea18237464b08dfb1e1dca561b371b631be24709cd1978c0d23b08441ae"
+      "sha256": "af655600bd886d500e758a830030cfe571c6b17441266b69aa8115b287bf6cc6"
     },
     {
       "path": "articles/017-prompt-to-answer-six-layer-panorama.md",
@@ -68,7 +68,7 @@
     },
     {
       "path": "articles/031-fintech-data-time-and-reproducible-numbers.md",
-      "sha256": "9f1aeb3d28d1a39d5b17164d3e7136edaea26b73bd8c4eefecdb945e4a73e018"
+      "sha256": "754ae41efa860defa42a7c05aacea02a7271477c962c15b89bef6c866ea5a801"
     },
     {
       "path": "articles/032-ai-development-from-bug-loop-to-task-convergence.md",
@@ -84,7 +84,7 @@
     },
     {
       "path": "articles/agent-action-reminder-coordination.md",
-      "sha256": "db03a989c9f66bd44fad94aede74a49996432c25d9358c8e8c7b2cae566907e6"
+      "sha256": "a959f25b8ce27b6fa1d014475eda51a3bb4f5be091ac490876d0a43be87a443a"
     },
     {
       "path": "articles/agent-app-compose-first-deployment.md",
@@ -100,7 +100,7 @@
     },
     {
       "path": "articles/agent-app-durable-job-queue.md",
-      "sha256": "f7577ad6f8009eb07c3b8c17c8493c30e872258c2fb61e846b9b59a94eb0415d"
+      "sha256": "323bea4ab0de2172f11316938e1cb75141d26c3cfb457d020f28f4bc79bb26b0"
     },
     {
       "path": "articles/agent-app-email-delivery.md",
@@ -112,7 +112,7 @@
     },
     {
       "path": "articles/agent-app-identity-provider-migration.md",
-      "sha256": "ff33680ad06d04ffd9ca042a486fb22c77333f05a2896acec0e2991e9a0d18e9"
+      "sha256": "bc82f681599f72aa6432ac1cfecc81a125c994eda7c3a9e1d8c5bf26e16d4de6"
     },
     {
       "path": "articles/agent-app-image-generation.md",
@@ -121,10 +121,6 @@
     {
       "path": "articles/agent-app-lark-notifications.md",
       "sha256": "521d110403eed5d2f8c242cb408f451c19f49d22800ff6201bfcdfca21217ed0"
-    },
-    {
-      "path": "articles/agent-app-password-recovery.md",
-      "sha256": "421a5b602ee12ee867e79f943233450f65656d5640020de05fdcaab289e0c607"
     },
     {
       "path": "articles/agent-app-postgres-cold-restore.md",
@@ -148,7 +144,7 @@
     },
     {
       "path": "articles/agent-asynchronous-research-time-bound-delivery.md",
-      "sha256": "89aee40350ea49335fe25d4f132e69026faafba1e243c51f9de0c1d273629a4c"
+      "sha256": "3df158f32ac9cba97ead164806e15ca865bd0303fc31c119a9d5b86281b72ff4"
     },
     {
       "path": "articles/agent-atomic-portfolio-report-production.md",
@@ -160,7 +156,7 @@
     },
     {
       "path": "articles/agent-background-research-collaborative-experience.md",
-      "sha256": "317f7af0f1300375a63819a36088a5b5aea4df2eebb4069fe1c74d65ee6c6178"
+      "sha256": "180193c16d33662d641537bb2ab66f269349acfb3fbda1dd79df6e2f04f32983"
     },
     {
       "path": "articles/agent-before-reasoning.md",
@@ -168,7 +164,7 @@
     },
     {
       "path": "articles/agent-checkpoint-ownership-and-recovery.md",
-      "sha256": "34b3fae49a5f13f1b776eba0cc9bce2fdd943e34af75b9672a30ab12899068c0"
+      "sha256": "2d5a8e22ae50c021c70261d6f8b460d6cdf5c5e6b873866711baf3162a091300"
     },
     {
       "path": "articles/agent-cleanup-result-ownership.md",
@@ -192,7 +188,7 @@
     },
     {
       "path": "articles/agent-content-trust-prompt-injection.md",
-      "sha256": "daa7ec14157b0d66ff35a424efe581300771e89e8f8e39ea95a8546f2484224b"
+      "sha256": "77ea04f4744c51ba20e39970f98c4d3d0bd56a0cf976955c2c29efba787ee0fb"
     },
     {
       "path": "articles/agent-context-governance-actions.md",
@@ -212,7 +208,7 @@
     },
     {
       "path": "articles/agent-conversation-history-compaction-source-boundaries.md",
-      "sha256": "5d24491bf23a8d83c43250ca04d3f7411efb788ef4e22af6e76291c68226f31c"
+      "sha256": "01927f0397eedd2bf035ed75150a326d3186ed74efe30e5c45bf543c04ec157e"
     },
     {
       "path": "articles/agent-counterfactual-replay.md",
@@ -224,7 +220,7 @@
     },
     {
       "path": "articles/agent-custom-expert-from-prompt-to-recovery.md",
-      "sha256": "5ea0f8be002b95fd9bc12fcbfdeb1c232d57144f297313a02d7430bba2951845"
+      "sha256": "cd474bc9a718bbab9726661482bc5ec65cca63d2ff07417d91eeb1cbae9d4586"
     },
     {
       "path": "articles/agent-deep-research-resource-and-delivery.md",
@@ -240,19 +236,19 @@
     },
     {
       "path": "articles/agent-differentiated-evolution-contracts.md",
-      "sha256": "b08733060f25e7d35eed18f249232a50f6b80ca2d9645f2803cbb9443948087a"
+      "sha256": "5d7b2e0afef006ce871a05ab17b759ee7a93cdb87132a8884eaf010280b4ec24"
     },
     {
       "path": "articles/agent-disconnect-is-not-crash-recovery-contract.md",
-      "sha256": "9392dafb555d2c8c3cb0568c6a768858f6c50740d14601052254b1fb8192ba56"
+      "sha256": "31d371674604c66e2015a1efc28b55fc0c1d0cfb397b79ae858312be01c6852c"
     },
     {
       "path": "articles/agent-document-navigation-after-empty-search.md",
-      "sha256": "8c07706022fccf1cb7e3dc464a952533b48c66a0510952ddb42c8715ad86368e"
+      "sha256": "75c0477edcd451ba23872314e3cdca27299f5dccb3c688cfc4eef0a6a36ae4ae"
     },
     {
       "path": "articles/agent-durable-human-interaction-response-adoption.md",
-      "sha256": "b4956d1331ab9272b8242712cf0b98313b4f02427283f7fcc9a43d6ddd5acd0a"
+      "sha256": "0b036ecbc4e9856a8ccd96de27bb0406acd513f16ed3cf02dbdc31cb9cb5dd62"
     },
     {
       "path": "articles/agent-engineering-suite.md",
@@ -268,7 +264,7 @@
     },
     {
       "path": "articles/agent-evaluation-set-for-iteration.md",
-      "sha256": "7a473998e419f0b3494fe3b69a672d69c2f31f28e2bb58dfc514014d84c3f85d"
+      "sha256": "5d0d1e61acd171d81efb5483492a8ea7d41ae42137644d8bdb34a6fdb17a7f35"
     },
     {
       "path": "articles/agent-expert-subagent-review-judge.md",
@@ -280,11 +276,11 @@
     },
     {
       "path": "articles/agent-feedback-facts-not-automatic-learning.md",
-      "sha256": "c9e40e08e63478c798dd712a392c7608f774bd7b1101ccf396548a8122aedd1d"
+      "sha256": "1e5c7d11b98f7a83fcddd716dda0a606e0ac707c9ee2a1ff94062bd7ee8a686d"
     },
     {
       "path": "articles/agent-fragility-and-antifragility.md",
-      "sha256": "8a0d267841292f2c05c49b2a2e767f905ca227722b6ae1299a2947b43bf3a18a"
+      "sha256": "8e6e8aade1d34a1ac8a89e41bd7afec5fffc4c8dde749724c091f901a9cabea8"
     },
     {
       "path": "articles/agent-from-four-to-six-layers.md",
@@ -296,7 +292,7 @@
     },
     {
       "path": "articles/agent-html-evolution-challenges.md",
-      "sha256": "d721fe7b895dc1cc2b8749a2f4ecb9ca22bffcee8b1241b31a97ea75304ab25a"
+      "sha256": "f6ad3c2ec19fbb50311aae7abf68843602ce30e2869b7f6af26ca4d20fd10359"
     },
     {
       "path": "articles/agent-in-15-minutes.md",
@@ -312,7 +308,7 @@
     },
     {
       "path": "articles/agent-long-horizon-research-panorama.md",
-      "sha256": "5a029e24b2b08a2f65d290dc75e0d005fd79665295d9f203b5b6fe0b3a84c662"
+      "sha256": "179571d273db4955b0c53f2b19a8b4b6949f31d4a2b047d822accc4df0f28664"
     },
     {
       "path": "articles/agent-main-run-context-compaction.md",
@@ -320,7 +316,7 @@
     },
     {
       "path": "articles/agent-model-capability-presentation-tool-surface.md",
-      "sha256": "c746e07c101862f97862200bb302ae61a1fa78c2b0446a6da6a329a6016169e6"
+      "sha256": "13ff96d164498761c27aee8ef77b51bdf0b4ac7e88baea64854433984dad3504"
     },
     {
       "path": "articles/agent-model-runtime-mcp-skill-boundaries.md",
@@ -328,7 +324,7 @@
     },
     {
       "path": "articles/agent-multi-agent-value-evaluation.md",
-      "sha256": "8a274dcddcf45fed4e562ff9f00a0b8af39c199ac5a167c422f8aec191b58f96"
+      "sha256": "7cc85e13dc91f0f9cb49488704ebd20e20b6881c814a57ee0b942267eb0d85a2"
     },
     {
       "path": "articles/agent-multi-ecosystem-hook-execution.md",
@@ -340,7 +336,7 @@
     },
     {
       "path": "articles/agent-personal-credits-shadow-accounting.md",
-      "sha256": "8c61e7dce86b82a4e0350674c5945a680654d1553a9dc518dd4dd7d746fcb9fc"
+      "sha256": "8f4090ba3996d7fd0bc21fc42ec2bdb6aa537befe38e084485cc09f2e461c983"
     },
     {
       "path": "articles/agent-personalized-daily-research-cache.md",
@@ -356,15 +352,15 @@
     },
     {
       "path": "articles/agent-provider-admission-capacity-lease.md",
-      "sha256": "ab9fca926f731015d84c970cdde3d485c0fea9b845238858fa327d817216630d"
+      "sha256": "c47b10b77ce39e87b2718ac789a05df7a04b028a2047a037164954ea8c8bf860"
     },
     {
       "path": "articles/agent-provider-architecture-and-admission.md",
-      "sha256": "200ad260dba2f2d02138635af05f5bbb396a58c02d1208603cf727eda5757b16"
+      "sha256": "2b83178fd71324cd1d4b3d0e38b69055dcbc4095d5a13368365b51a144e10aa3"
     },
     {
       "path": "articles/agent-provider-failover-without-resetting-the-run.md",
-      "sha256": "661b156d10280c5da738e4ae43a96c698423a4215e1e7fe84f7402da47a9d6e2"
+      "sha256": "350ba070ba1f775e73c7d12394a7b182f90d1a93671eb40c559f937a90b4028a"
     },
     {
       "path": "articles/agent-python-compute-workbench-evolution.md",
@@ -375,12 +371,8 @@
       "sha256": "e7d985d7e342c55e87408545d01b355da94fb8c36a87ecdadd8d824fa740044c"
     },
     {
-      "path": "articles/agent-report-cost-attribution.md",
-      "sha256": "634d22f2cba4eb2f1606788fe9f81055d496738c8f8b61bf55669c1e28844f42"
-    },
-    {
       "path": "articles/agent-research-assets-identity-version-lifecycle.md",
-      "sha256": "8ef8709694a429ff50c14f7b14a1f0e7d0e3b330d2c26f9ffe1b59757e8a95f3"
+      "sha256": "c71d17a53b843444ad049165fbb33e3fa1805d3bff737117a3272c2ef88a8745"
     },
     {
       "path": "articles/agent-research-decisions-evidence-synthesis.md",
@@ -388,11 +380,7 @@
     },
     {
       "path": "articles/agent-research-evidence-store-lifecycle.md",
-      "sha256": "9618ead7455c2f65211471042fbbd6a214c5bc6f77097709286ae3380e93d419"
-    },
-    {
-      "path": "articles/agent-research-workspace-goal-continuity.md",
-      "sha256": "c123b925f250fe185ea0ffa100da4617a7708ebb2bbf8628f1c159ee3e9db3a0"
+      "sha256": "b254715f8c9f0732a3faf14775a68603dcc41aade43e88d5f532f327be0a2bd1"
     },
     {
       "path": "articles/agent-role-transition-across-six-layers.md",
@@ -404,7 +392,7 @@
     },
     {
       "path": "articles/agent-runtime-refactor-one-day-blocked.md",
-      "sha256": "b3b9a3f84e90bffc488621c786915a6d1fe4ffc66ef748a48881c307489db9f0"
+      "sha256": "ddc0bd35917064c8f06bae06aa85321e819a50391d1a1a743005726521429c26"
     },
     {
       "path": "articles/agent-skill-from-markdown-to-callable-research.md",
@@ -416,7 +404,7 @@
     },
     {
       "path": "articles/agent-stream-tool-call-null-continuation.md",
-      "sha256": "2d75c4cbfbe50df751072ae07b617f5b546a318ab4254ad8c5447b0ab6c6d3f9"
+      "sha256": "f35135156297ce8bfe603cec0957014417cdead1103ceed00dedb524b1b68d22"
     },
     {
       "path": "articles/agent-streaming-answer-correction.md",
@@ -428,7 +416,7 @@
     },
     {
       "path": "articles/agent-subagent-contribution-evidence.md",
-      "sha256": "1572686a7792570fc94de503b10de12ad49adfaaecb4fc408a45cf729689e90e"
+      "sha256": "6da60acafa7b6e68f7beafa08bcd57170be5c0ca969f0f67562a8c98bf4d9523"
     },
     {
       "path": "articles/agent-task-session-run-worker-schedule.md",
@@ -436,7 +424,7 @@
     },
     {
       "path": "articles/agent-temporal-semantics-market-calendar.md",
-      "sha256": "c4fc9c78ab4f8e7174b75dfa51b2b79fe9ddcfe9c94193865f9cc942380d39bc"
+      "sha256": "d8c33f8c56b7e3ec5f5314e6da43ca8a4f46f31214c7d82188f39fe1596d0b39"
     },
     {
       "path": "articles/agent-ten-modules.md",
@@ -444,7 +432,7 @@
     },
     {
       "path": "articles/agent-thinking-fast-slow-research-needs.md",
-      "sha256": "aea6df42788d4ab3557689de8864af850d0b4f3a2f1702f85d9ce809591bf6bb"
+      "sha256": "f7bd5e5ad1ffc4c9187d5776c3535cb65f4470eff736357c12af6fe2b24ca985"
     },
     {
       "path": "articles/agent-three-host-lifecycle-architecture.md",
@@ -456,11 +444,11 @@
     },
     {
       "path": "articles/agent-trust-from-claims-to-commitments.md",
-      "sha256": "8e5bfc5d1719b848f37d44087a025d78f047b1e88bc9d1d2be2d5a07fba92b4a"
+      "sha256": "ab681b80824f88396127288e263f4a376b43043898f78c0e50ab5a597f4a0448"
     },
     {
       "path": "articles/agent-veto-authority-and-run-termination.md",
-      "sha256": "28214e11eb9ccf7c1a6eb4af417a5d3e891af84930093b0c2a2819a964a23043"
+      "sha256": "5aa2f758debd485ee95005b81831f4b3bced2a2c11972bb87757c8bd9d15a1ae"
     },
     {
       "path": "articles/agent-vs-backend-development-panorama.md",
@@ -468,19 +456,19 @@
     },
     {
       "path": "articles/agent-weekly-review-staged-delivery.md",
-      "sha256": "3a91657a6cb0951455da99342e6adf39e332fbff3c851fb9014b0a0005e8effb"
+      "sha256": "f76676f86a20887f3e6fa0ed4c6d5c0fd7a5c5830950f2b3700be24d51a94279"
     },
     {
       "path": "articles/agent-weekly-thesis-history-continuous-research.md",
-      "sha256": "bb189e76cafe153e961be08700fa1e0b4692df068a438d7c5489917b01fc0498"
+      "sha256": "1a097aa8be50114ed2b223e7fe3f9608b1cee08da36b1c44e8cea7bd2e0508ff"
     },
     {
       "path": "articles/ai-citations-do-not-prove-reliability.md",
-      "sha256": "cf95ad5958508384d5d714674dc77e6fc04d22fdaac4f7842a33b973f578986b"
+      "sha256": "cc941492dc20630786fdb4cb227a9576b865368868023a9925e780af669dc150"
     },
     {
       "path": "articles/ai-coding-judgment-and-verification.md",
-      "sha256": "4d3c802e6da3a876dd9a3649da8943dc49400d47f34731f956d32e4cda2a8ee9"
+      "sha256": "1a8b17ad3c753304dc303eb604d241be9619156a8caeaea60894d91aa83c8866"
     },
     {
       "path": "articles/ai-coding-quality-panorama.md",
@@ -488,7 +476,7 @@
     },
     {
       "path": "articles/bounded-bull-bear-peer-dialogue.md",
-      "sha256": "e37f30b2b768d3a946e0bd4fae71ba3655ad7cc0d498808934cac2d79377efea"
+      "sha256": "c686e88cf965141173b55f04e868c2c49dcc40099565bdcc792ec43227e7c187"
     },
     {
       "path": "articles/chat-copilot-agent-runtime-evolution.md",
@@ -500,7 +488,7 @@
     },
     {
       "path": "articles/code-cheaper-systems-harder-to-evolve.md",
-      "sha256": "f3e100b529e608de5f568ac90ee8a49b5332b361fa3f8a2af799063ca8137365"
+      "sha256": "513824098ceaba046bc656095838ed67308acdbaca7c49172be85a63c2fa0111"
     },
     {
       "path": "articles/conversation-context-memory-checkpoints.md",
@@ -524,15 +512,15 @@
     },
     {
       "path": "articles/etf-agent-framework-comparison-panorama.md",
-      "sha256": "e62abc6251b67e35c7bc9b81f71c25508903b58ce5913dd904250f6f15b94f44"
+      "sha256": "3c04f4376730cdf39e2f977235557f481dc5f7bcd282d7678947bac9683c6be2"
     },
     {
       "path": "articles/etf-agent-model-harness-research-loop.md",
-      "sha256": "b366f0b063559527ec87d1b9938ad48cd21a6068cfdd51f9ec5c276c11979f74"
+      "sha256": "6c4a3fa05b59c28114afc62f55fa7bc7f9d5836d442ec8ba207fc7985ce532c9"
     },
     {
       "path": "articles/etf-agent-vs-langgraph.md",
-      "sha256": "1cf94010027319ba0ce2a8839f8eca6be6528ece95ea19944791f2928bdbdee1"
+      "sha256": "11c37a35db070334a93724fe4e8680cbc0415ea190eb92e10b3da5e42ddbbb6e"
     },
     {
       "path": "articles/financial-agent-from-talk-to-research.md",
@@ -540,7 +528,7 @@
     },
     {
       "path": "articles/financial-agent-python-result-consumption.md",
-      "sha256": "a79081b885b10a51a6db02f8796776af540d06f2a4f66c774e6ef45d1f7181eb"
+      "sha256": "1b50f16d2c0970b509956e255cba150d54b14f977c870af3554f6c21bae01a24"
     },
     {
       "path": "articles/financial-agent-research-claim-boundaries.md",
@@ -592,7 +580,7 @@
     },
     {
       "path": "articles/fundlix-operations-panorama.md",
-      "sha256": "265934b74fb1a26dfcebb52a898ff5d87596dda65ee5d66f5ac83b73e23653ad"
+      "sha256": "2752bb0efb7dd1c2d8c55bcbbd78b7bc5609f966aa506f048ab23d9a0678df42"
     },
     {
       "path": "articles/github-actions-release-costs.md",
@@ -600,11 +588,11 @@
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
-      "sha256": "9d1f58fc23ca54dd49c48f7b704bff281adc9f67d4beb971fdbba2e7bdd6c7ca"
+      "sha256": "c1ff92b6e8b5ac6f5708ac2c2ed5c8dfe288de5abf39984505de92be2089bc4a"
     },
     {
       "path": "articles/honest-agent-evaluation.md",
-      "sha256": "676a721bfee07595e5ebdeee9af8444ef73eab73ff426c5ab27f81e6ce287ff7"
+      "sha256": "cbb085810aae0501d0e833ae35f6ce62e1d79086c789990022e4afe072cccf0c"
     },
     {
       "path": "articles/investment-perspectives-and-thesis-falsification.md",
@@ -645,7 +633,7 @@
     },
     {
       "path": "articles/open-etf-agent-material-version-workshop.md",
-      "sha256": "2ce3e0f6ee23c3659c4ada0b671a95f9fd0f14cba593d20763d859dc875a5877"
+      "sha256": "651dfe37318e112d098e831e09617a9be5c621a0f9ecd6878f8bbe522ef02a4f"
     },
     {
       "path": "articles/open-etf-agent-prove-delivery.md",
@@ -661,11 +649,11 @@
     },
     {
       "path": "articles/open-etf-agent-research-project-workshop.md",
-      "sha256": "a927f1d0839deb1ceeee72a06d8d6f84b13a6ef70dce3ef3e830e09c9cc302be"
+      "sha256": "676daff131108eea5f01c6d359d08ab3aebacff1b98074b251ec828809740a0a"
     },
     {
       "path": "articles/open-etf-agent-staged-deployment.md",
-      "sha256": "6d53b2035ccaa96c8f6bf2fdcc20be2cde1c5bf8035a3dfd2390802b06c8f488"
+      "sha256": "af62fc0c4c2e5f68d4523e6dad7c8a8aadbede42e9a60d0a0764b2063743d6e5"
     },
     {
       "path": "articles/open-etf-agent-v01-first-readable-report.md",
@@ -704,10 +692,6 @@
       "sha256": "f74cfb7031753c6415e21acb8c799b22633eaab5a34b902623efecd2f0e59923"
     },
     {
-      "path": "articles/recover-web-worker-without-duplicate-jobs.md",
-      "sha256": "9b628f2175be1d51835ca2e56c8178d822187dcabd11ed9c695ca845807f56d8"
-    },
-    {
       "path": "articles/release-eval-second-candidate.md",
       "sha256": "9e2b0831cfb9d197d191043358988a1d13da648bd4dfd6d53effe49946dcd0e3"
     },
@@ -740,10 +724,6 @@
       "sha256": "718dd8a71ef7354168bc51e1a383fddfe4a63e2ae691e14801e8b29c5f5818bf"
     },
     {
-      "path": "articles/who-upgrades-the-deployment-receiver.md",
-      "sha256": "2978361cd63f5220c9d99db893f79bae7abad6e23866e54a98eccc093f1fb894"
-    },
-    {
       "path": "articles/why-enterprises-still-need-agent-engineers.md",
       "sha256": "7f10bd10437478631ab4dd57c1bceae9348600d52ff908c36d0fd7f9fe962ac3"
     },
@@ -753,7 +733,7 @@
     },
     {
       "path": "en/articles/017-prompt-to-answer-six-layer-panorama-v3.md",
-      "sha256": "87b767da5a67092e5313fdb06e744bf10c41e675f299d0b7cf50ddd04dc565ec"
+      "sha256": "62a8cf15757de0e7f2ff7aac0b56a984fde302131661a92427cfb28adc8eea1c"
     },
     {
       "path": "en/articles/017-prompt-to-answer-six-layer-panorama.md",
@@ -806,7 +786,7 @@
     },
     {
       "path": "en/articles/031-fintech-data-time-and-reproducible-numbers.md",
-      "sha256": "f7b2bb4f95e1db1b0dbeab7d3a0a64f0642688822a457e2bfd5f024e8179369d"
+      "sha256": "9378e8ee37c24bc908440ec7ae2aa2b31552a4d0238977418e46ec1b99b48920"
     },
     {
       "path": "en/articles/032-ai-development-from-bug-loop-to-task-convergence.md",
@@ -822,7 +802,7 @@
     },
     {
       "path": "en/articles/agent-action-reminder-coordination.md",
-      "sha256": "9d7dfed0311af1093391b1e0970869e11dcddb798a5f51507c9e9be8e2513966"
+      "sha256": "842f92def719625da6d573791bacde7ee79847c80beccccddc4698def8967250"
     },
     {
       "path": "en/articles/agent-app-compose-first-deployment.md",
@@ -838,7 +818,7 @@
     },
     {
       "path": "en/articles/agent-app-durable-job-queue.md",
-      "sha256": "2ac640e20405b387e9f9c78fae3c1f81c7b077255e75c34cffdd6ffae37a3cf9"
+      "sha256": "f50913e3d4a2bee03436ed9c40489911cd3bdcab30ff81638da0c09e11bbf34b"
     },
     {
       "path": "en/articles/agent-app-email-delivery.md",
@@ -850,7 +830,7 @@
     },
     {
       "path": "en/articles/agent-app-identity-provider-migration.md",
-      "sha256": "bf8741bf0f5e0cf86f726b45f8296d5a1d7ddd692956644f225156f61be9a9ea"
+      "sha256": "b78ea31777910e63a3f29a886b8353a949a4039f786ec2706bc982811362ee20"
     },
     {
       "path": "en/articles/agent-app-image-generation.md",
@@ -859,10 +839,6 @@
     {
       "path": "en/articles/agent-app-lark-notifications.md",
       "sha256": "b246df4ce7b1de4cea50c5a655a9e0e2a541c884246c5307015950e55fc8a62e"
-    },
-    {
-      "path": "en/articles/agent-app-password-recovery.md",
-      "sha256": "6778fd3f4eb68a5bb6b1ea684677193ee6a1496bed65d53b4074f543a30c269c"
     },
     {
       "path": "en/articles/agent-app-postgres-cold-restore.md",
@@ -886,7 +862,7 @@
     },
     {
       "path": "en/articles/agent-asynchronous-research-time-bound-delivery.md",
-      "sha256": "7ad33117b82984c98a43b18c41e515d0b177c13297f24fa8ef0052e26fb79bc5"
+      "sha256": "5ee21a5be70b7b3bead7b4bc05a88c7c34dacc547664f80e598abca98cb5a1b1"
     },
     {
       "path": "en/articles/agent-atomic-portfolio-report-production.md",
@@ -894,11 +870,11 @@
     },
     {
       "path": "en/articles/agent-autonomous-scheduled-research.md",
-      "sha256": "97bde6a7e04b1bd8d8f896aa6f381598689994dd9b187d0018ffe0b5b522360b"
+      "sha256": "1fc0e3aec5a2de95734600df1ad345748d3eed32fee55e137d261ad29f52dbae"
     },
     {
       "path": "en/articles/agent-background-research-collaborative-experience.md",
-      "sha256": "1b58691dca7beae2a171726da9f17e5ebdd33129814d11f715296436c5fd8e27"
+      "sha256": "23424d064f97ced66a1a1a528e705f2e92b68eb6db013d4cb9e7d755ad59c749"
     },
     {
       "path": "en/articles/agent-before-reasoning.md",
@@ -906,7 +882,7 @@
     },
     {
       "path": "en/articles/agent-checkpoint-ownership-and-recovery.md",
-      "sha256": "fb9ccfc7347f265cd295433e532ad5d37faed957e4769bfeebfbfd3dee9e87f6"
+      "sha256": "3a078423ec7348c78f435a3f8d919cd843a9f362a894fc961df7e0ef6f5b1c44"
     },
     {
       "path": "en/articles/agent-cleanup-result-ownership.md",
@@ -930,7 +906,7 @@
     },
     {
       "path": "en/articles/agent-content-trust-prompt-injection.md",
-      "sha256": "f4526ddc9df8e2dd997b97fb3aa787b5913ad299b7ba47c207f450b3f07044dc"
+      "sha256": "2447bf02faa6a802341766fad91a29bd1cc6146a266f1d944a5b158df62899ed"
     },
     {
       "path": "en/articles/agent-context-governance-actions.md",
@@ -942,7 +918,7 @@
     },
     {
       "path": "en/articles/agent-control-events-durable-owner-adoption.md",
-      "sha256": "6715a7b4756620a4f42c530bc4630b87fd1976c6f9c050b89597e6b34797244a"
+      "sha256": "16a3da1729066a3d6f9c2c6818018f784a233794aed7bada3467e002dd0c8c5a"
     },
     {
       "path": "en/articles/agent-conversation-admission-task-continuation.md",
@@ -950,7 +926,7 @@
     },
     {
       "path": "en/articles/agent-conversation-history-compaction-source-boundaries.md",
-      "sha256": "daf3e95850ecd1bb24a417bc111b8e6e0421a0441f014de13a42ed9814fcc92d"
+      "sha256": "d4eb887f7cdf706093189fb22058e55c1539b2cc67adeebffcff1ccce65e1902"
     },
     {
       "path": "en/articles/agent-critical-thinking-harness-correction.md",
@@ -958,7 +934,7 @@
     },
     {
       "path": "en/articles/agent-custom-expert-from-prompt-to-recovery.md",
-      "sha256": "29bec8a1ba6d8d768c103d956ccf1d51be71b117bb765faaf31e178c988ba902"
+      "sha256": "a5b9ff72407af74934f188ce058a8cc56d012c8eeff9234693bdb1eea4dcfc15"
     },
     {
       "path": "en/articles/agent-deep-research-resource-and-delivery.md",
@@ -974,19 +950,19 @@
     },
     {
       "path": "en/articles/agent-differentiated-evolution-contracts.md",
-      "sha256": "ddb287cf2e0cf3db68c46a8b00407afb40774d18620f2bc465fbbfb9a76372d7"
+      "sha256": "625c23a9cb0b831c2b99afdea85fe650de2b5de833ebdc0f621aaa1bc11a38f2"
     },
     {
       "path": "en/articles/agent-disconnect-is-not-crash-recovery-contract.md",
-      "sha256": "e26a7ffcadb7942fa426d57e6719420a395730c575c146a6bf5fbacd46134abe"
+      "sha256": "c9d311b2fb2fa80d519484a6caeda2b0b0e311d0290e913ef9ffcc1ca8a8ffdd"
     },
     {
       "path": "en/articles/agent-document-navigation-after-empty-search.md",
-      "sha256": "03b25d02909a5b6573a1d6ae2da253d004ffef2ca7666123f23f9f6f3674b4e0"
+      "sha256": "607d7f3493f9576432566ddca81ffcf905f514ca7b68d817debfbbd9933c7da9"
     },
     {
       "path": "en/articles/agent-durable-human-interaction-response-adoption.md",
-      "sha256": "30e922822b0a00861e486f34e14d4940c2cbf4e3770475ffd5fc80655a77bd75"
+      "sha256": "36481610f4f02b0e5a42a3f0447727691796235d536bbd25eff50030ebc8357c"
     },
     {
       "path": "en/articles/agent-engineering-suite.md",
@@ -1002,7 +978,7 @@
     },
     {
       "path": "en/articles/agent-evaluation-set-for-iteration.md",
-      "sha256": "ab930723cb1641629dac62ef15f0cc43d6ce0689fdf13d1c29f2fe7caf48c7e4"
+      "sha256": "29598718f13e183dd169e52010aab366221a4c860b6976a6c6d6dce894e240ba"
     },
     {
       "path": "en/articles/agent-expert-subagent-review-judge.md",
@@ -1014,11 +990,11 @@
     },
     {
       "path": "en/articles/agent-feedback-facts-not-automatic-learning.md",
-      "sha256": "7c128d05d72343f3cea9e13c27b0a365e4c0fab1c33bb8f8af814535e8bcad49"
+      "sha256": "ed5310da14370122a3d913a024d6b0d4dd96bb56d55c2b25fa2fd9fba4d18304"
     },
     {
       "path": "en/articles/agent-fragility-and-antifragility.md",
-      "sha256": "5e4290bc2b2beb09ecd31e5766ae6b23954b0c34996c5027e35f54cb20633779"
+      "sha256": "31c86a3ee544cf4b927cbb0654078157142827f4466fc61714c8278e710ca82b"
     },
     {
       "path": "en/articles/agent-from-four-to-six-layers.md",
@@ -1030,7 +1006,7 @@
     },
     {
       "path": "en/articles/agent-html-evolution-challenges.md",
-      "sha256": "a5cda45891be4f47a62ec2d9f14e1674bec4df5b1c7d2c70cc9d45ec37a2f5f6"
+      "sha256": "14860a2a3ba5c656979982548e877748db73679ad1ce6646b9ee862cbe7eb82a"
     },
     {
       "path": "en/articles/agent-in-15-minutes.md",
@@ -1046,15 +1022,15 @@
     },
     {
       "path": "en/articles/agent-long-horizon-research-panorama.md",
-      "sha256": "3214542fae636d602e30e4ca2b3349b015d119e5de89ddd8fffd8cf8cfd5faed"
+      "sha256": "22a5f406b8d781ec4da17d3ecb9479082cd396dab1e9c18b646fa07a10a7dace"
     },
     {
       "path": "en/articles/agent-main-run-context-compaction.md",
-      "sha256": "7211c722bd0afd140ce0056d12993b6b766b02879990a81478857b58e1c3894b"
+      "sha256": "9ca8821228e668b0c6b7430517154d395d081e8f8e3e4c79cec2f630c3aec71b"
     },
     {
       "path": "en/articles/agent-model-capability-presentation-tool-surface.md",
-      "sha256": "e6b744f6e37d99042093416cf18cee2aadf608cf17d25d31b46ecec3763f8196"
+      "sha256": "c981531a4b165fb8ee15acf4b1c4681860341c23da10fb92da4653803583b4c1"
     },
     {
       "path": "en/articles/agent-model-runtime-mcp-skill-boundaries.md",
@@ -1062,7 +1038,7 @@
     },
     {
       "path": "en/articles/agent-multi-agent-value-evaluation.md",
-      "sha256": "ca343c55b044a38f222410478c51c589c30d1a7ef0c4a3bcbc46ca87c5b2a3e0"
+      "sha256": "4293bf3ebd064386d789680be0c6bbdec790af0b81634e5b5e8b4c89a10c7554"
     },
     {
       "path": "en/articles/agent-multi-ecosystem-hook-execution.md",
@@ -1074,7 +1050,7 @@
     },
     {
       "path": "en/articles/agent-personal-credits-shadow-accounting.md",
-      "sha256": "9a575f5af2f4b39e84974d30b311b838c7a493d463eddd31efddbd19e3a19326"
+      "sha256": "05a5439cf17415469efdce716283340e4c2d4212bf9f916774a72658e467ff03"
     },
     {
       "path": "en/articles/agent-personalized-daily-research-cache.md",
@@ -1090,15 +1066,15 @@
     },
     {
       "path": "en/articles/agent-provider-admission-capacity-lease.md",
-      "sha256": "bb4deb83a9d43185eaedf224d6050dab403d2f44749a398932c65d5daf24b977"
+      "sha256": "0c5baf636c9eb8aeb1887212c5d8595acdb92c2b203413bd63631718a8a9453e"
     },
     {
       "path": "en/articles/agent-provider-architecture-and-admission.md",
-      "sha256": "b5430c4c9812cc8a10ed65392196a8e699c57e60e27fd85774d383e600afc261"
+      "sha256": "713423ffe696096069deccac507bf183afe0a3b54746d14debade5f1d67a8dc5"
     },
     {
       "path": "en/articles/agent-provider-failover-without-resetting-the-run.md",
-      "sha256": "170000c3a02fe1645c633197a058bbcbab8ef1e3844216ada81555cdcf76ff78"
+      "sha256": "6bbf9d34b76bc3e6489d05588e90048745232f92c7f41e75080c7a6f0da4600d"
     },
     {
       "path": "en/articles/agent-python-compute-workbench-evolution.md",
@@ -1109,12 +1085,8 @@
       "sha256": "bad7affced81b8b8a785d11ce580c842a1b643a2aa68378bfe177dcfff66b9ae"
     },
     {
-      "path": "en/articles/agent-report-cost-attribution.md",
-      "sha256": "9df2811dff589350c19626ffeb15a08dee0975c65bccdb20f8b4d32d72a6e333"
-    },
-    {
       "path": "en/articles/agent-research-assets-identity-version-lifecycle.md",
-      "sha256": "8d72a7e8f4b4f398c3b6e95191198b5c1da6e176b62082da3ac4940054367d38"
+      "sha256": "dc5110b8c88da6075df6315adaf51dce83fec3a7bcdac279c90c615842aa7dde"
     },
     {
       "path": "en/articles/agent-research-decisions-evidence-synthesis.md",
@@ -1122,11 +1094,7 @@
     },
     {
       "path": "en/articles/agent-research-evidence-store-lifecycle.md",
-      "sha256": "42edebfc4ea394ff9f7ac6656b8b1de9382e85eb53743e87e8ba02ec0818a08e"
-    },
-    {
-      "path": "en/articles/agent-research-workspace-goal-continuity.md",
-      "sha256": "ea448000449ee535f5d0b4533d48e251a763579afc686b80fcbbe2dbc98634ed"
+      "sha256": "02712921fa2d7a79ffcb7578a81ac117f44e5b9568be4e07b2480c776dd5ae4a"
     },
     {
       "path": "en/articles/agent-role-transition-across-six-layers.md",
@@ -1138,7 +1106,7 @@
     },
     {
       "path": "en/articles/agent-runtime-refactor-one-day-blocked.md",
-      "sha256": "b8164db2ef414d133e0e2958369b732bea24b47ff4d842e9e07f515b7792d0be"
+      "sha256": "d7fdc0d9ec0f05760411935be11e1a92b4374f640c151d2b05d345f38e820605"
     },
     {
       "path": "en/articles/agent-skill-from-markdown-to-callable-research.md",
@@ -1150,7 +1118,7 @@
     },
     {
       "path": "en/articles/agent-stream-tool-call-null-continuation.md",
-      "sha256": "e00f999a2cc04130f93ecb2b64f50598a17d69a5cd4d5a81cb81244c50acc547"
+      "sha256": "593f6fe28cb5ef2ee6220f94162515e6136af790bf302c823901706618a8a612"
     },
     {
       "path": "en/articles/agent-streaming-answer-correction.md",
@@ -1162,7 +1130,7 @@
     },
     {
       "path": "en/articles/agent-subagent-contribution-evidence.md",
-      "sha256": "a35dd70e160a7629f06fedcbe31be89d463fd9d838949710bbc00fb29be6a0e5"
+      "sha256": "cd6ba285580dfd2ab9db0b4ad1ce39ea7a1088959b2d22edcce67b6335754a19"
     },
     {
       "path": "en/articles/agent-task-session-run-worker-schedule.md",
@@ -1170,7 +1138,7 @@
     },
     {
       "path": "en/articles/agent-temporal-semantics-market-calendar.md",
-      "sha256": "43b607e2c87b1ec7351caa2132ec42c8ff330c82663981d5fc5015082cd3dbe2"
+      "sha256": "396fc892d3fe9cba8222f66b973d29f7823b5e213c26a60723c26bb52a51deea"
     },
     {
       "path": "en/articles/agent-ten-modules.md",
@@ -1178,7 +1146,7 @@
     },
     {
       "path": "en/articles/agent-thinking-fast-slow-research-needs.md",
-      "sha256": "014d46205a21279dd0b3a380158020d233f3d31f388d498858ca1196cc905a00"
+      "sha256": "b70f9abd2eb6b01b0af6161bddda0cc7e81444803402fa1d4e47ebf2e48a5b8d"
     },
     {
       "path": "en/articles/agent-three-host-lifecycle-architecture.md",
@@ -1190,11 +1158,11 @@
     },
     {
       "path": "en/articles/agent-trust-from-claims-to-commitments.md",
-      "sha256": "48c371441ca55499656a9a795715fb3a9ff85dec508e95057110b7fcbc1e1b27"
+      "sha256": "d1388f9503a4004ed9c1382025e38b9e939a5e2608b022155fb249f5a46fb7db"
     },
     {
       "path": "en/articles/agent-veto-authority-and-run-termination.md",
-      "sha256": "fb8ef6c376f8cb20ec85b1f7e171809f5d91cc9e604dc4499c88cc1dcdfac6a8"
+      "sha256": "455ef3410de70b18f0e55ada49473b0b1a872173e94fd8965e926ebddfbb3155"
     },
     {
       "path": "en/articles/agent-vs-backend-development-panorama.md",
@@ -1202,19 +1170,19 @@
     },
     {
       "path": "en/articles/agent-weekly-review-staged-delivery.md",
-      "sha256": "8a7e00e260a0afe0af05dc7c83c4826c9e5f33d39027221dca56f00baa3e2207"
+      "sha256": "f245ded88eabf2e4fc01cf9e464d3b41b64a78ccb421462a1631fb88881dab7a"
     },
     {
       "path": "en/articles/agent-weekly-thesis-history-continuous-research.md",
-      "sha256": "1d12e8b63d078fe31b9db236eae6466644751bfd25763f15bace604b27545c39"
+      "sha256": "7438efd564a600b092f25dcb7a1d8f5917d9098a56f46f13164d658bfe290a75"
     },
     {
       "path": "en/articles/ai-citations-do-not-prove-reliability.md",
-      "sha256": "9a62295e978f6f93f3cc77accdc1190ea48ad7cc04cee8017fc8d1ebc5928a2a"
+      "sha256": "ea9bad711d41bbe91bbf5bf57a896d56566823fade78b3d43e0e7bf48a0ef4dd"
     },
     {
       "path": "en/articles/ai-coding-judgment-and-verification.md",
-      "sha256": "39f398a2876bb5eb300745ca7b2201f1ce3aa76ff01f4102a049e2cbd8fb78d5"
+      "sha256": "f39c0f93d643f430e816bd8a10b9af858b933ced3362cf9f6f3f6fc5b31c33b3"
     },
     {
       "path": "en/articles/ai-coding-quality-panorama.md",
@@ -1222,7 +1190,7 @@
     },
     {
       "path": "en/articles/bounded-bull-bear-peer-dialogue.md",
-      "sha256": "f7d44cf131bfeb1c5614e2e5702744023d45803cb7aa1473c78b4da5744247bb"
+      "sha256": "c8ce2d105dbd59f3e5e813ea9230365e8978ef438583acd0a95dcd881484e2b0"
     },
     {
       "path": "en/articles/chat-copilot-agent-runtime-evolution.md",
@@ -1258,15 +1226,15 @@
     },
     {
       "path": "en/articles/etf-agent-framework-comparison-panorama.md",
-      "sha256": "ee9636b602e2494002a9d708fa41844ab5d54561de643ce2d61c0b053373470b"
+      "sha256": "c94819e5a403b6eee0471fb3c1dfda9f49580f47a984662d37ab802dd8802bda"
     },
     {
       "path": "en/articles/etf-agent-model-harness-research-loop.md",
-      "sha256": "b57869baba0faa7a65834dd1ad77d482678d9a58f6e9a1d8cefe59596ce1e7ae"
+      "sha256": "43f7b77ff8958de32ceb99f394f47e72b5c1bf86d00cb2e40f23c2567a904c3e"
     },
     {
       "path": "en/articles/etf-agent-vs-langgraph.md",
-      "sha256": "397dc6e0af304a22e9186a5e8282f40c71fa69fea17ed92bdd114fc48b0ed032"
+      "sha256": "6fe9e2c6c180a180baa8eb63d69f6852b5a3a1d8e6314bc0312f1e3121182a5f"
     },
     {
       "path": "en/articles/financial-agent-from-talk-to-research.md",
@@ -1274,7 +1242,7 @@
     },
     {
       "path": "en/articles/financial-agent-python-result-consumption.md",
-      "sha256": "e1119864414c8fc06336c6c2de651a40ea4838cc714c729bbdd5f3da2c0a92d4"
+      "sha256": "a7047f1e5abfef7e800a4dcc30d45e45cf7eaaaf1f1ee804569dbb48023a9e7c"
     },
     {
       "path": "en/articles/financial-agent-research-claim-boundaries.md",
@@ -1322,7 +1290,7 @@
     },
     {
       "path": "en/articles/fundlix-operations-panorama.md",
-      "sha256": "966a46107ec7c45601155aa636fcf2e9c940d71114b077eb5b6a03c8f3a7f0d3"
+      "sha256": "5f612b67d6d2c01bfde1cfa88bd627d5bb558c487d9d1a27924151e90cbaebc4"
     },
     {
       "path": "en/articles/github-actions-release-costs.md",
@@ -1330,11 +1298,11 @@
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
-      "sha256": "95fb00ee81e1e8c8bbdd4fbe4326e9df4036cdb2fd55b3d6845ebd7a8c8f6c43"
+      "sha256": "3052a6e1000ee6a2fb3f5f398216f0ea542c960cbf652566c5f011dde28e7cb8"
     },
     {
       "path": "en/articles/honest-agent-evaluation.md",
-      "sha256": "c64901b160a741559dce9635d7ef483f6fde0ec21e3e35efc03a1106eec3084a"
+      "sha256": "50caaa9ef273712e8541252a6fe1cd422e161b08f3a66264f09b2a746a9229b9"
     },
     {
       "path": "en/articles/investment-perspectives-and-thesis-falsification.md",
@@ -1375,7 +1343,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-material-version-workshop.md",
-      "sha256": "ea96d292389c574c2d82fcba7de6e8df772d86ed3d5591e52eb4292a43d22265"
+      "sha256": "39a0f9ec25832438cff72043be7a7433bca33a0bf5a4f4ec59823b01d7806e1e"
     },
     {
       "path": "en/articles/open-etf-agent-prove-delivery.md",
@@ -1391,11 +1359,11 @@
     },
     {
       "path": "en/articles/open-etf-agent-research-project-workshop.md",
-      "sha256": "c48148cbaf28daaa3f3e3b94710e2450e180c7123e8f9fee06f45c96d9ed9c63"
+      "sha256": "ca47df4d84985a90eed2457000366ab5bc486d654b02cc68db06b0f4f8eefdb0"
     },
     {
       "path": "en/articles/open-etf-agent-staged-deployment.md",
-      "sha256": "9a6f6fd68ba1916bab5017a7c9b9b07c9883cca064a2537b0774b5cf83bac029"
+      "sha256": "5f1baca139fdb575f68a0a9014acd0f4f27261764e5909bb943dd114897deaad"
     },
     {
       "path": "en/articles/open-etf-agent-v01-first-readable-report.md",
@@ -1403,7 +1371,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-v010-system-design.md",
-      "sha256": "fad7be8996aa68faebbc6bec1c689e47862ae6b9d63d0c9310abe06bc25f40cc"
+      "sha256": "142dd71142240f286011b3e01840e9c298675b6a65601d7bc400755ce899716d"
     },
     {
       "path": "en/articles/open-etf-agent-verify-and-reopen-research.md",
@@ -1432,10 +1400,6 @@
     {
       "path": "en/articles/rag-retrieval-evaluation-evidence.md",
       "sha256": "20c28a11268be9f86d867eebf37a2d67dcafca7326462ef9016239c9ca6f0562"
-    },
-    {
-      "path": "en/articles/recover-web-worker-without-duplicate-jobs.md",
-      "sha256": "69656131fef5f4d9345f38ca83ad445bc66d9d7ebf3193ab0af1ce4c1ae91cbf"
     },
     {
       "path": "en/articles/release-eval-second-candidate.md",
@@ -1468,10 +1432,6 @@
     {
       "path": "en/articles/vertical-financial-agent-principles-panorama.md",
       "sha256": "37f90fd07199e8a84531269631a71bb7fc1e2fc611dbb59b5d86a20a27fcbc6b"
-    },
-    {
-      "path": "en/articles/who-upgrades-the-deployment-receiver.md",
-      "sha256": "97cbb62ea858c52ef59822571f67734e48d32966e12fe46ed709a3a051723501"
     },
     {
       "path": "en/articles/why-enterprises-still-need-agent-engineers.md",
