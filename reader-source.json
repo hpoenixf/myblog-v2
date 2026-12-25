@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "98ba867cd04393f78a25d0109921d06049155c7f",
+  "commit": "c0ff3845b96428f755794a0d81b58262662a9727",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "path": "articles/agent-app-compose-first-deployment.md",
-      "sha256": "46556a47cec570f38ebd3ff808f1c2da8b2c9877454ae90d9c712cf7b32cee81"
+      "sha256": "caf0de3a4e085d51d0af7b8b8e64613bf7d2a4cb156a72e2b95b1a6d79be9335"
     },
     {
       "path": "articles/agent-app-connection-diagnostics.md",
@@ -99,20 +99,16 @@
       "sha256": "09e936347efc01f00382a78192286fa2db8461fee1954796e8d68095667cd709"
     },
     {
-      "path": "articles/agent-app-deployment-recovery.md",
-      "sha256": "3510ab84a65c882cfec12b4616b81d6c58a36b6c6497113bb5e1689f7ad678de"
-    },
-    {
       "path": "articles/agent-app-durable-job-queue.md",
       "sha256": "72deb327d055f34a1fab8cad24d8351687570fb40f434f73cc6b70b5cc00f5cc"
     },
     {
       "path": "articles/agent-app-email-delivery.md",
-      "sha256": "4ac97f508f302bf2c1399330802943e8546c5b9a85303c4c50e9388c4ec7c246"
+      "sha256": "092e4c0bbb173c2adea07e001242dac766f347929e71525b887b407ecc77995d"
     },
     {
       "path": "articles/agent-app-fixed-preview-release.md",
-      "sha256": "dbb43d164a947981171828d14a448a803436483fee05b544cecab31fef287de0"
+      "sha256": "31b3e375c49b5c45f8108661a5f8162af9f1205774d4cd92e3c0d3d9d44dfc07"
     },
     {
       "path": "articles/agent-app-identity-provider-migration.md",
@@ -120,19 +116,11 @@
     },
     {
       "path": "articles/agent-app-image-generation.md",
-      "sha256": "e21d499ee17e589676e834870eab75c89e09832b6f39237db75feaf650f650ff"
-    },
-    {
-      "path": "articles/agent-app-image-partial-recovery.md",
-      "sha256": "3dc5ac17e7b4729fbc6554ab538df08cd319497aa6d9c819557a0d912a2ac5cd"
-    },
-    {
-      "path": "articles/agent-app-lark-identity-subscriptions.md",
-      "sha256": "f8fe304fa78696e6f8d8a1e6e9f4806706ab23b834eaf85d1ff55953746886ed"
+      "sha256": "81beeab23582dc27288e8186cba9d188748f53c5bf5b42a1cc50d0709e8a46c3"
     },
     {
       "path": "articles/agent-app-lark-notifications.md",
-      "sha256": "d331232674641d7ef468aa726645871db176e16e082c057b8d0a5caa3ba15c5e"
+      "sha256": "521d110403eed5d2f8c242cb408f451c19f49d22800ff6201bfcdfca21217ed0"
     },
     {
       "path": "articles/agent-app-password-recovery.md",
@@ -149,10 +137,6 @@
     {
       "path": "articles/agent-app-versioned-ai-writeback.md",
       "sha256": "f3dce8118051c858572c5bb395c0982c8ebf130d779a2625772e18ec5d428ee9"
-    },
-    {
-      "path": "articles/agent-app-wecom-notifications.md",
-      "sha256": "99259f6d53d3fb93a87dd3f3470a26fc21facb457552d404bab4bb9876deecda"
     },
     {
       "path": "articles/agent-article-code-evidence-contract.md",
@@ -251,16 +235,12 @@
       "sha256": "07760cae3f7b3a9e5c15fdf6c11598eb2e47311a857715a269fb5f1fc2b904e5"
     },
     {
-      "path": "articles/agent-dependency-evolution.md",
-      "sha256": "d23a70112db24efc00665e486cc8d393ccad18e38ffd741247a2a164da0c140b"
-    },
-    {
       "path": "articles/agent-deterministic-fund-allocation.md",
       "sha256": "9a2fafa040e879897809d92fc1173bca0ab31483c8869ce0b39ee0055f4049e0"
     },
     {
       "path": "articles/agent-differentiated-evolution-contracts.md",
-      "sha256": "80b94be0fcd83eefb0c2e4f1f2d19e038b55ca596779dc73650b40b01b6520d0"
+      "sha256": "b08733060f25e7d35eed18f249232a50f6b80ca2d9645f2803cbb9443948087a"
     },
     {
       "path": "articles/agent-disconnect-is-not-crash-recovery-contract.md",
@@ -308,7 +288,7 @@
     },
     {
       "path": "articles/agent-from-four-to-six-layers.md",
-      "sha256": "3d964f7977eab74ba2587635affeefa89f336b85aedb299734943b0c66db0893"
+      "sha256": "83d962d2ac90191d99f20da00c5faf39455cbd90d42657dfd9fc06bac7a1650b"
     },
     {
       "path": "articles/agent-half-hour-research-engineering-practice.md",
@@ -507,10 +487,6 @@
       "sha256": "6e0ac30620439fde97aec058212206dd691149367e8acdf0d577a426211751f7"
     },
     {
-      "path": "articles/async-eval-without-idle-runners.md",
-      "sha256": "6aeaf04f9359e3fa3443dd0a37be72ff324e5a6522c04c38afe7693fab02aa02"
-    },
-    {
       "path": "articles/bounded-bull-bear-peer-dialogue.md",
       "sha256": "e37f30b2b768d3a946e0bd4fae71ba3655ad7cc0d498808934cac2d79377efea"
     },
@@ -544,7 +520,7 @@
     },
     {
       "path": "articles/editing-recurring-task-identity.md",
-      "sha256": "d9f30e27f0d0fa405f2e4a48d6378ac3aaf53e3a98d599b5840dfd31fdf80b16"
+      "sha256": "d0405bd2be2118397e321b3aa01e4fe3da09e70cd8ec2cfe2b76ad5a5330ece8"
     },
     {
       "path": "articles/etf-agent-framework-comparison-panorama.md",
@@ -557,10 +533,6 @@
     {
       "path": "articles/etf-agent-vs-langgraph.md",
       "sha256": "0361bbfc701f9083960ce3b3d2b98ccd65d6837baba241cf62ff4eb75c305f1e"
-    },
-    {
-      "path": "articles/etf-assistant-engineering-origins.md",
-      "sha256": "2c8b1ac7ba2f262af62944e3df70edb038b4e6081a108ed55b6e86df14686e6b"
     },
     {
       "path": "articles/financial-agent-from-talk-to-research.md",
@@ -612,11 +584,11 @@
     },
     {
       "path": "articles/fundlix-operations-panorama.md",
-      "sha256": "31c96ba18f7d4f585ea5193270d3acb82e0e2054dca5ad68e9462283b106abca"
+      "sha256": "265934b74fb1a26dfcebb52a898ff5d87596dda65ee5d66f5ac83b73e23653ad"
     },
     {
       "path": "articles/github-actions-release-costs.md",
-      "sha256": "5bb423b0ba24c3f45cd842dab4f5286a605141d702ab264a798e74d1eb2d3e87"
+      "sha256": "ec6da9a0534918e6c40964163e52536193a2c2939e001d054047546d5b6c6497"
     },
     {
       "path": "articles/github-issue-start-service-receipt.md",
@@ -652,16 +624,12 @@
       "sha256": "5b03ea3a418f34701ceb6a4671f9275030b0efa67a44757c5f96d28408547e7e"
     },
     {
-      "path": "articles/open-etf-agent-daily-mail-unknown.md",
-      "sha256": "dc442adc77ffcdf7f372a63dcd62ebb2e032cd44ec1a724f2d9e5fd00a834bd6"
-    },
-    {
       "path": "articles/open-etf-agent-daily-report-missing-source.md",
-      "sha256": "c4b3e5f0917affbb58b3fce5d4729b97db062fd79deb5172040dff3c71508528"
+      "sha256": "179a99adcd3363fd9954a0e131646ec951d5ef97097eb1ab4a7486dbfa1783ec"
     },
     {
       "path": "articles/open-etf-agent-evidence-and-history-workshop.md",
-      "sha256": "4e2041cc2d3a75aed7a4f9c4ca9c78db6c7ec81b6a2b2472c1d52a102abda98a"
+      "sha256": "93b6eae62137813cb8fa2391d47160247f2927023e9c932dae5c1436d19b5e9d"
     },
     {
       "path": "articles/open-etf-agent-four-offline-cli-workshops.md",
@@ -672,12 +640,8 @@
       "sha256": "2ce3e0f6ee23c3659c4ada0b671a95f9fd0f14cba593d20763d859dc875a5877"
     },
     {
-      "path": "articles/open-etf-agent-missing-answer-replay-workshop.md",
-      "sha256": "eaaef0eaa4084839842160e5293c03ee1bba75885b66bb843365ee7e73f6e4d5"
-    },
-    {
       "path": "articles/open-etf-agent-prove-delivery.md",
-      "sha256": "fc069e85b37cbe7079c48be7f7937b62f23538a18f749541c5395b34662cd7b7"
+      "sha256": "601a39f50060252fd6f6adf43fa71d1928f4a90056d29b53b4b3323ca84be93f"
     },
     {
       "path": "articles/open-etf-agent-recompute-financial-chart-workshop.md",
@@ -692,16 +656,12 @@
       "sha256": "c58aab89d523e520b929d2ff048442a5386ac7b64ceafd75ce8012f7bf4ba3ea"
     },
     {
-      "path": "articles/open-etf-agent-research-workbench.md",
-      "sha256": "b9d9b444cba411c0c15a60b8a2d6df55e20c4c9f83181071387a79dc278c121b"
-    },
-    {
       "path": "articles/open-etf-agent-staged-deployment.md",
       "sha256": "6d53b2035ccaa96c8f6bf2fdcc20be2cde1c5bf8035a3dfd2390802b06c8f488"
     },
     {
       "path": "articles/open-etf-agent-v01-first-readable-report.md",
-      "sha256": "87bcaa605853b0470e6494119c3e28902d07306869fe7f6f488ab3d4a999d705"
+      "sha256": "13248600c21d28f8f0c5f0a2af3c53148344d6d376addb4d19537e805f2c7fda"
     },
     {
       "path": "articles/open-etf-agent-v010-system-design.md",
@@ -709,7 +669,7 @@
     },
     {
       "path": "articles/open-etf-agent-verify-and-reopen-research.md",
-      "sha256": "1004480813c311641a72eef1a57c9a8e4cc76aaae11789deae19e1072176450e"
+      "sha256": "cf7c47f4ccaea635c368d3621bc9b774bbe1015e3f91d41a308465c4da6d5764"
     },
     {
       "path": "articles/open-etf-agent-wind-fund-workshop.md",
@@ -725,7 +685,7 @@
     },
     {
       "path": "articles/private-to-open-agent-rebuild-retrospective.md",
-      "sha256": "71eaad0ee57be0be910bd10d8f1244c2fa3507d5f4918ce311b0790c5a56c8bf"
+      "sha256": "07a3cddc62c11cf3a266660cadf17831f6a55e43e6d07d5172280a84dd298be6"
     },
     {
       "path": "articles/prompt-context-rag-memory.md",
@@ -741,7 +701,7 @@
     },
     {
       "path": "articles/release-eval-second-candidate.md",
-      "sha256": "60a0db46de00c251fd4f38d6ad29a3fcf8ba5ebd967672e524cb3c7e054a90d3"
+      "sha256": "9e2b0831cfb9d197d191043358988a1d13da648bd4dfd6d53effe49946dcd0e3"
     },
     {
       "path": "articles/runtime-model-protocol-boundary-agent-article-v2.md",
@@ -858,7 +818,7 @@
     },
     {
       "path": "en/articles/agent-app-compose-first-deployment.md",
-      "sha256": "906d2fa159f4ba451fc40116414b15bd3784ef28b57174680b70d9f11f8c7fc7"
+      "sha256": "8c5cf534f62e7acda1b9c229cca9a5a8faff811d8b6ed769fc690d1860e448ea"
     },
     {
       "path": "en/articles/agent-app-connection-diagnostics.md",
@@ -869,20 +829,16 @@
       "sha256": "610af022a910282f511b7372b912168a4f3518cfccd20f525dc39abbc87911cf"
     },
     {
-      "path": "en/articles/agent-app-deployment-recovery.md",
-      "sha256": "c30584a4ff6b80555bb4e5eb8fdad7c390dd4eee2ef054ae10f0a7bd18c5e973"
-    },
-    {
       "path": "en/articles/agent-app-durable-job-queue.md",
       "sha256": "d7884baab7956357ba451cc4a12ecd1d7f38df3557bf8e90f475a8b2897baa6c"
     },
     {
       "path": "en/articles/agent-app-email-delivery.md",
-      "sha256": "ea774100b3355f98691ccb4fe12ec69081add2fe87ab9e9ccef45aed979c7a98"
+      "sha256": "66fc05a570191c51c5acde93cce36b0c9f397476779cbf52a76c6129c9a23880"
     },
     {
       "path": "en/articles/agent-app-fixed-preview-release.md",
-      "sha256": "fbccf867f528ef3b69736ef08e11866ee2ec9b133dc7688f9ce42de40c4c2d3a"
+      "sha256": "cefaf8c82f8421aaf2c779114fa5b78151108d8ac61c3d10a9c80798deb1434f"
     },
     {
       "path": "en/articles/agent-app-identity-provider-migration.md",
@@ -890,19 +846,11 @@
     },
     {
       "path": "en/articles/agent-app-image-generation.md",
-      "sha256": "35206b264ea75d78db6290fddec75d88bb8743dcff3b4995eb74a4ec12ca6e2c"
-    },
-    {
-      "path": "en/articles/agent-app-image-partial-recovery.md",
-      "sha256": "3a74a235f84ee37282515b4ff6bf48a0dc8faf30e7191ed4b7573e10ba0e70ee"
-    },
-    {
-      "path": "en/articles/agent-app-lark-identity-subscriptions.md",
-      "sha256": "008cbb2e0eca89227439dff229f1311ffce28ac8f7e06338107df29c1e43c383"
+      "sha256": "bf8b738f23cd28f55744f1314df17ddbb936820f38fc7bee082c05db5c0e7a20"
     },
     {
       "path": "en/articles/agent-app-lark-notifications.md",
-      "sha256": "d79501dd1b9ecedba51212ce8c193fc35211f8ab25cb2443663a1c6e06a7e108"
+      "sha256": "b246df4ce7b1de4cea50c5a655a9e0e2a541c884246c5307015950e55fc8a62e"
     },
     {
       "path": "en/articles/agent-app-password-recovery.md",
@@ -919,10 +867,6 @@
     {
       "path": "en/articles/agent-app-versioned-ai-writeback.md",
       "sha256": "a70b7d0eb1a374a994174e083ca4e650d164548024c6d16ed3bdd1008042256b"
-    },
-    {
-      "path": "en/articles/agent-app-wecom-notifications.md",
-      "sha256": "8d6f71a7b378bc7eb726d2fbf6d0c40cdd0a36dd53ec5df66dff407af5b3c2b3"
     },
     {
       "path": "en/articles/agent-article-code-evidence-contract.md",
@@ -1017,16 +961,12 @@
       "sha256": "01c0532268200d38288cb2e584ac7c344a5d5638ad74011098c6681cbde0c245"
     },
     {
-      "path": "en/articles/agent-dependency-evolution.md",
-      "sha256": "a39fc418a66af67ce079510cb84bcffb42e594f17af3ab91e457e53dbd0fdbe0"
-    },
-    {
       "path": "en/articles/agent-deterministic-fund-allocation.md",
       "sha256": "654d17ac9fc2d1590a5fcb746aff44c30517ee0fa6a951435e477b0f42de868f"
     },
     {
       "path": "en/articles/agent-differentiated-evolution-contracts.md",
-      "sha256": "4e40ef79352dce479741b32abc49df753d06c1f578e288ecd17408ca59ef8831"
+      "sha256": "ddb287cf2e0cf3db68c46a8b00407afb40774d18620f2bc465fbbfb9a76372d7"
     },
     {
       "path": "en/articles/agent-disconnect-is-not-crash-recovery-contract.md",
@@ -1074,7 +1014,7 @@
     },
     {
       "path": "en/articles/agent-from-four-to-six-layers.md",
-      "sha256": "7eea07f682e65f7701f048313381b1b52afac0c42ac91dbdd2c2c3a8cd9a74c1"
+      "sha256": "24facf3f2c57a80a9a7906171cbd8c774d6f1dfefd7d53ec8aa3889427ce9c7b"
     },
     {
       "path": "en/articles/agent-half-hour-research-engineering-practice.md",
@@ -1273,10 +1213,6 @@
       "sha256": "e8581556fed073a479d4155dfba5714b3be12c73b92016e88493f361863e1a4c"
     },
     {
-      "path": "en/articles/async-eval-without-idle-runners.md",
-      "sha256": "2dcae2019a43449e4c18937b140d343ff2615872e34aea0e233ca693ac7b1821"
-    },
-    {
       "path": "en/articles/bounded-bull-bear-peer-dialogue.md",
       "sha256": "f7d44cf131bfeb1c5614e2e5702744023d45803cb7aa1473c78b4da5744247bb"
     },
@@ -1310,7 +1246,7 @@
     },
     {
       "path": "en/articles/editing-recurring-task-identity.md",
-      "sha256": "b77f26a7a0c0ff9f5f3d2dec4dbf22949c71b650d6dd7f0abb1fe30e0282f9b7"
+      "sha256": "f48c861347f762f3f2d1a3dce32051db73f40c20ffef2d73fe91c70a66e42b60"
     },
     {
       "path": "en/articles/etf-agent-framework-comparison-panorama.md",
@@ -1323,10 +1259,6 @@
     {
       "path": "en/articles/etf-agent-vs-langgraph.md",
       "sha256": "49f67d5931eb1cab7d619300da8ab7441671295334a0eac5c2a6cd3a8cc0a36d"
-    },
-    {
-      "path": "en/articles/etf-assistant-engineering-origins.md",
-      "sha256": "55150b66c408a9f6c1b0c178e850382bca3d4f5a3ed0c5f648d989df7035225d"
     },
     {
       "path": "en/articles/financial-agent-from-talk-to-research.md",
@@ -1374,11 +1306,11 @@
     },
     {
       "path": "en/articles/fundlix-operations-panorama.md",
-      "sha256": "4dbb693ac6790f6d211ca5d22ab0603a82ef857a7a3d7988a54ed28831760bef"
+      "sha256": "966a46107ec7c45601155aa636fcf2e9c940d71114b077eb5b6a03c8f3a7f0d3"
     },
     {
       "path": "en/articles/github-actions-release-costs.md",
-      "sha256": "97f729d1669cf7efafead83583399444192086cc5663e0f98da2727ea9d8074b"
+      "sha256": "acea208547d7bcf4f8b155937816f13b8f81894fb169d91bf57516f8fc1df622"
     },
     {
       "path": "en/articles/github-issue-start-service-receipt.md",
@@ -1414,16 +1346,12 @@
       "sha256": "97b2ee93787241a6072a4f51b8225b71416a9ea46fce830d93bbcd9dcf0ff7c5"
     },
     {
-      "path": "en/articles/open-etf-agent-daily-mail-unknown.md",
-      "sha256": "9581a1838e40910db57b922f209b0e6b362b563474d742799556ddbb03ca0581"
-    },
-    {
       "path": "en/articles/open-etf-agent-daily-report-missing-source.md",
-      "sha256": "33919657193051869812da67183e594ce5e9313addc3984fcf10cde2262e3adf"
+      "sha256": "0058590867e9b2bcf7a1965f6038eaf910acb550bf6a2ec4412b4895e2330131"
     },
     {
       "path": "en/articles/open-etf-agent-evidence-and-history-workshop.md",
-      "sha256": "94dda8269f6b396a528c27490fe67d1ab257d6a20d87992901c5ee81bd6e4e24"
+      "sha256": "1f4c5735a12461c7fb42431a0aa2e5a552a9f40e9632e397b0a2e1842a192df2"
     },
     {
       "path": "en/articles/open-etf-agent-four-offline-cli-workshops.md",
@@ -1434,12 +1362,8 @@
       "sha256": "ea96d292389c574c2d82fcba7de6e8df772d86ed3d5591e52eb4292a43d22265"
     },
     {
-      "path": "en/articles/open-etf-agent-missing-answer-replay-workshop.md",
-      "sha256": "5a47d60c9871e8336224088e6c08134540fc864ff07120416ba04a7f8eb9c1e8"
-    },
-    {
       "path": "en/articles/open-etf-agent-prove-delivery.md",
-      "sha256": "f6c10314648dc838e07b35c2ae46ffece5441081626d516da1784e66e7c5c1de"
+      "sha256": "21e26106734e55d78f0e6914f539f7ec81dd14846a8de1266f1fec0beea008ef"
     },
     {
       "path": "en/articles/open-etf-agent-recompute-financial-chart-workshop.md",
@@ -1454,16 +1378,12 @@
       "sha256": "28f3a0b2a4a02f1bab51d15eb084f757548aa3a669c370d4e0a0152d7b85661a"
     },
     {
-      "path": "en/articles/open-etf-agent-research-workbench.md",
-      "sha256": "048fd1f3e52b67c714777692ecb2afa294247a457447d2388066f027c415c1b8"
-    },
-    {
       "path": "en/articles/open-etf-agent-staged-deployment.md",
       "sha256": "9a6f6fd68ba1916bab5017a7c9b9b07c9883cca064a2537b0774b5cf83bac029"
     },
     {
       "path": "en/articles/open-etf-agent-v01-first-readable-report.md",
-      "sha256": "32c65f327023595a90cb5925902eb97e3e83bcc889a187e825bca2442961255f"
+      "sha256": "1bdbaf3a1c135a714fe8b3f912878821e3130d5fff6d2c2141307bdcb6276f5a"
     },
     {
       "path": "en/articles/open-etf-agent-v010-system-design.md",
@@ -1471,7 +1391,7 @@
     },
     {
       "path": "en/articles/open-etf-agent-verify-and-reopen-research.md",
-      "sha256": "838e7cf0421ae94be8f243e687afd7844bc0efb95fee5c4d4be01eb57f017df6"
+      "sha256": "c50a713f5cd42259fc6dc2fcc5778f88f61007f289454d9798abfce0bae28bb5"
     },
     {
       "path": "en/articles/open-etf-agent-wind-fund-workshop.md",
@@ -1487,7 +1407,7 @@
     },
     {
       "path": "en/articles/private-to-open-agent-rebuild-retrospective.md",
-      "sha256": "81b8910e087b41e887e7c0691309f2de3f6a87ddd321f8158ce6040822de54f7"
+      "sha256": "bbfc3bbb3ed21d30f7205cdc01b3e4dd74ae78dcb8119ec462c308349b99fb0f"
     },
     {
       "path": "en/articles/prompt-context-rag-memory.md",
@@ -1503,7 +1423,7 @@
     },
     {
       "path": "en/articles/release-eval-second-candidate.md",
-      "sha256": "2c21b09634bea1310e1a8c0abcfc383af186bd616378cd3577dfa48e0cb35b97"
+      "sha256": "37bebd2d196674cbd57d884590d667c3517787ae64dcc7a44e479fccb40cbb4d"
     },
     {
       "path": "en/articles/runtime-model-protocol-boundary-agent-article-v2.md",
