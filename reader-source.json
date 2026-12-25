@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "0479f6ff73268504cb4e5167a837aa8e238dc058",
+  "commit": "45da7b3355026ed19d2b181493ad808d421fe22d",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -873,6 +873,10 @@
       "sha256": "d4eb887f7cdf706093189fb22058e55c1539b2cc67adeebffcff1ccce65e1902"
     },
     {
+      "path": "en/articles/agent-counterfactual-replay.md",
+      "sha256": "7ca169772129ddd049f9b18799005ae25e0d7fd2b7757c4f6327b262472a18bd"
+    },
+    {
       "path": "en/articles/agent-critical-thinking-harness-correction.md",
       "sha256": "780a0a7f42e6573a7213c79cf7ef35c6723df4c2ffe60c488d70d69dc6f291ee"
     },
@@ -1183,6 +1187,10 @@
     {
       "path": "en/articles/financial-business-agent-trusted-handoff.md",
       "sha256": "99c954bd8b7762dbff55a9acf95a45491995d5e105b2cc0767deaabedf007721"
+    },
+    {
+      "path": "en/articles/fund-account-returns.md",
+      "sha256": "cf770d91477fa05cec66cd84a5efccf350af65d5269046d8c3534a16d0fabdea"
     },
     {
       "path": "en/articles/fundlix-credential-lifecycle-panorama.md",
