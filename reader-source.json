@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "hpoenixf/fundlix-article",
-  "commit": "3e86960e57f07315518fa6ac23de606dfb10b69c",
+  "commit": "c8115bbb77f780309401a2de43edfdb1c2b5059d",
   "baseUrl": "https://hpoenixf.com/fundlix-article/",
   "files": [
     {
@@ -281,6 +281,10 @@
     {
       "path": "articles/agent-evaluation-effective-identity-reuse.md",
       "sha256": "a7b9373f3ffbadf78d3bf34b388d4d031ff2ddfaf1ce2cabc6216139f9aa1d11"
+    },
+    {
+      "path": "articles/agent-evaluation-environment-design.md",
+      "sha256": "796d3ed6d4e2ac6431d8ee566cb69843730bd1898ed73b5405875c0e201e3253"
     },
     {
       "path": "articles/agent-evaluation-set-for-iteration.md",
@@ -588,7 +592,7 @@
     },
     {
       "path": "articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "612747eacd989526f29cdc800a1b632d8323e7445fafc3109ba75c2cb7a2d6a9"
+      "sha256": "bd07402972a0ab163e42113d65bbb911dd8cbf1938a5ae434b713a8dbac5a137"
     },
     {
       "path": "articles/fundlix-eval-release-evidence-panorama.md",
@@ -596,7 +600,7 @@
     },
     {
       "path": "articles/fundlix-eval-score-is-not-verdict.md",
-      "sha256": "662d1cbff69c016dbb6a90b7bae18f2cdec4091bf449c416c17283cd162abf5e"
+      "sha256": "5a6eb7f94e7ee6da6c297b88d5af498f1ef85f9c44ecf79de887206aad0a5442"
     },
     {
       "path": "articles/fundlix-operations-panorama.md",
@@ -1037,6 +1041,10 @@
       "sha256": "c5a2dbb1a93135f3cebd0bb23e4fe0ff19caaf5b86bfa6ef8b7f817724d6a6e1"
     },
     {
+      "path": "en/articles/agent-evaluation-environment-design.md",
+      "sha256": "16f3d05774ea56e462da8a80180a7a33e4a8c08d2d959ab04224353d558b20e9"
+    },
+    {
       "path": "en/articles/agent-evaluation-set-for-iteration.md",
       "sha256": "ab930723cb1641629dac62ef15f0cc43d6ce0689fdf13d1c29f2fe7caf48c7e4"
     },
@@ -1338,7 +1346,7 @@
     },
     {
       "path": "en/articles/fundlix-data-source-to-report-panorama.md",
-      "sha256": "bf52998f6526ac404f438460ee227558717f8be32754237af824558cabf7ae60"
+      "sha256": "f9ab3245c8703bf5db0d918bbe110639fa488aac874aa34540313545b6a97237"
     },
     {
       "path": "en/articles/fundlix-eval-release-evidence-panorama.md",
@@ -1346,7 +1354,7 @@
     },
     {
       "path": "en/articles/fundlix-eval-score-is-not-verdict.md",
-      "sha256": "e99103b579194fdd382147b6cabd943908d51c1e9144a44135bce941ac29dea4"
+      "sha256": "05a75bbd83c8d8efd28d207e77b0ce91d43fbba7e29da87075d313e1c8b39714"
     },
     {
       "path": "en/articles/fundlix-operations-panorama.md",
