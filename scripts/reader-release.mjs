@@ -15,14 +15,14 @@ const homepageFiles = [
   { path: 'index.md', htmlPath: 'index.html', url: baseUrl },
   { path: 'en/index.md', htmlPath: 'en/index.html', url: baseUrl + 'en/' },
 ]
-const topicPages = [
-  { path: 'open-etf-agent.md', htmlPath: 'open-etf-agent.html', url: baseUrl + 'open-etf-agent' },
-  {
-    path: 'en/open-etf-agent.md',
-    htmlPath: 'en/open-etf-agent.html',
-    url: baseUrl + 'en/open-etf-agent',
-  },
-]
+// The reader topic contract is canonical; compatibility pointers are not
+// publishable topic receipts. Keep both locale descriptors derived from one route.
+const topicRoute = 'fundlix'
+const topicPages = ['', 'en/'].map((locale) => ({
+  path: locale + topicRoute + '.md',
+  htmlPath: locale + topicRoute + '.html',
+  url: baseUrl + locale + topicRoute,
+}))
 function activeElements(html, tagName) {
   const result = []
   function visit(node) {
@@ -60,7 +60,7 @@ export function checkTopicHtml(html, path) {
 export function checkTopicEntry(html, path) {
   const anchors = activeElements(html, 'a')
   for (const target of [
-    '/fundlix-article/' + (path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent',
+    new URL(topicPages[path.startsWith('en/') ? 1 : 0].url).pathname,
     '/fundlix-article/about',
   ]) {
     assert.ok(

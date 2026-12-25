@@ -31,12 +31,12 @@ const homepages = [
   { path: 'en/index.md', htmlPath: 'en/index.html', url: baseUrl + 'en/' },
 ]
 const homepageHtml = (page) =>
-  `<html><head><link rel="canonical" href="${page.url}"></head><body>Home for ${page.path}<a href="/fundlix-article/${page.path.startsWith('en/') ? 'en/' : ''}open-etf-agent">Topic</a><a href="/fundlix-article/about">About</a></body></html>`
-const topics = ['open-etf-agent.md', 'en/open-etf-agent.md']
+  `<html><head><link rel="canonical" href="${page.url}"></head><body>Home for ${page.path}<a href="/fundlix-article/${page.path.startsWith('en/') ? 'en/' : ''}fundlix">Topic</a><a href="/fundlix-article/about">About</a></body></html>`
+const topics = ['fundlix.md', 'en/fundlix.md']
 const topicHtml = (path) =>
   html(path).replace(
     '</head>',
-    `<link rel="alternate" hreflang="zh-CN" href="${baseUrl}open-etf-agent"><link rel="alternate" hreflang="en" href="${baseUrl}en/open-etf-agent"></head>`
+    `<link rel="alternate" hreflang="zh-CN" href="${baseUrl}fundlix"><link rel="alternate" hreflang="en" href="${baseUrl}en/fundlix"></head>`
   )
 const receipt = () => ({
   schemaVersion: 1,
@@ -256,7 +256,7 @@ test('topic canonical and bilingual alternates fail closed', () => {
     )
   }
   assert.throws(
-    () => checkTopicEntry('<a href="/open-etf-agent">bad base</a>', 'index.md'),
+    () => checkTopicEntry('<a href="/fundlix">bad base</a>', 'index.md'),
     /topic entry/
   )
 })
@@ -282,7 +282,7 @@ test('missing topic or stale public topic cannot hide behind current article rec
   )
 })
 test('matching homepage receipt still requires actual topic entrance', async () => {
-  const body = (page) => homepageHtml(page).replace('/fundlix-article/en/open-etf-agent', '/wrong')
+  const body = (page) => homepageHtml(page).replace('/fundlix-article/en/fundlix', '/wrong')
   const r = receipt()
   r.homepages.forEach(
     (p) => (p.htmlSha256 = digest(body(homepages.find((h) => h.path === p.path))))
@@ -338,7 +338,7 @@ test('homepage discovery requires its own language topic and the About tab', () 
       () => checkTopicEntry(good.replace('/fundlix-article/about', '/about'), page.path),
       /topic entry/
     )
-    const own = '/fundlix-article/' + (page.path.startsWith('en/') ? 'en/' : '') + 'open-etf-agent'
+    const own = '/fundlix-article/' + (page.path.startsWith('en/') ? 'en/' : '') + 'fundlix'
     assert.throws(
       () => checkTopicEntry(good.replace(own, '/fundlix-article/wrong'), page.path),
       /topic entry/
@@ -651,4 +651,27 @@ test('prepare and source verification bind historical membership and canonical t
   } finally {
     await rm(root, { recursive: true, force: true })
   }
+})
+
+test('compatibility pointers never substitute for the canonical bilingual topic', async () => {
+  for (const page of homepages) {
+    const own = '/fundlix-article/' + (page.path.startsWith('en/') ? 'en/' : '')
+    const canonical = homepageHtml(page)
+    const legacyOnly = canonical.replace(own + 'fundlix', own + 'open-etf-agent')
+    assert.throws(() => checkTopicEntry(legacyOnly, page.path), /topic entry/)
+    checkTopicEntry(canonical + '<a href="' + own + 'open-etf-agent">Old link</a>', page.path)
+  }
+  for (const path of topics) {
+    assert.throws(
+      () => checkTopicHtml(topicHtml(path).replaceAll('/fundlix"', '/open-etf-agent"'), path),
+      /canonical|hreflang/
+    )
+  }
+  const oldReceipt = receipt()
+  oldReceipt.topics = oldReceipt.topics.map((topic) => ({
+    ...topic,
+    path: topic.path.replace('fundlix', 'open-etf-agent'),
+    htmlPath: topic.htmlPath.replace('fundlix', 'open-etf-agent'),
+  }))
+  await assert.rejects(verifyPublic(release, { fetcher: fetcher(oldReceipt) }), /Missing topic/)
 })

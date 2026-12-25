@@ -101,8 +101,8 @@ jobs:
           test -s out/fundlix-article/visuals/panorama-evaluation/four-axes.svg
           grep -q 'assets/four-axes\.' out/fundlix-article/en/articles/honest-agent-evaluation.html
           test -s out/fundlix-article/visuals/en/panorama-evaluation/four-axes.svg
-          grep -q 'github.com/hpoenixf/open-etf-agent' out/fundlix-article/index.html
-          grep -q 'github.com/hpoenixf/open-etf-agent' out/fundlix-article/en/index.html
+          grep -Fq 'href="https://github.com/hpoenixf/fundlix"' out/fundlix-article/index.html
+          grep -Fq 'href="https://github.com/hpoenixf/fundlix"' out/fundlix-article/en/index.html
           test -s out/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research.html
           test -s out/fundlix-article/visuals/owner-architecture/index.html
           grep -q 'https://hpoenixf.com/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research' out/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research.html
