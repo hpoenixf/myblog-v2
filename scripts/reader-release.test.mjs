@@ -255,10 +255,7 @@ test('topic canonical and bilingual alternates fail closed', () => {
       /canonical/
     )
   }
-  assert.throws(
-    () => checkTopicEntry('<a href="/fundlix">bad base</a>', 'index.md'),
-    /topic entry/
-  )
+  assert.throws(() => checkTopicEntry('<a href="/fundlix">bad base</a>', 'index.md'), /topic entry/)
 })
 test('missing topic or stale public topic cannot hide behind current article receipts', async () => {
   const missing = receipt()
