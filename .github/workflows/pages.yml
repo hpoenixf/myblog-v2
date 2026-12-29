@@ -43,10 +43,7 @@ jobs:
       - name: Check personal blog selection
         run: node scripts/blog-curation.mjs .
       - name: Test reader release contract
-        run: node --test scripts/reader-release.test.mjs scripts/check-tag-export.test.mjs scripts/blog-curation.test.mjs scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs scripts/fundlix-docs-release.test.mjs
-      - name: Resolve immutable reader release
-        id: reader
-        run: echo "commit=$(node scripts/reader-release.mjs pin)" >> "$GITHUB_OUTPUT"
+        run: node --test scripts/reader-cutover.test.mjs scripts/check-tag-export.test.mjs scripts/blog-curation.test.mjs scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs scripts/fundlix-docs-release.test.mjs
       - run: pnpm build
         env:
           EXPORT: 1
@@ -56,62 +53,8 @@ jobs:
         run: node scripts/check-tag-export.mjs out
       - name: Verify RSS and sitemap URL normalization
         run: node scripts/check-rss-output.mjs out
-      # hpoenixf.com is served by this Pages deployment, not by the article repo.
-      # Include the independent VitePress site as a real subdirectory before upload.
-      - name: Checkout Fundlix reader
-        uses: actions/checkout@v4
-        with:
-          repository: hpoenixf/fundlix-article
-          ref: ${{ steps.reader.outputs.commit }}
-          path: reader-src
-          persist-credentials: false
-          fetch-depth: 0  # required by VitePress lastUpdated and git-dated RSS
-      - name: Verify checked-out reader source
-        run: node scripts/reader-release.mjs source reader-src
-      - name: Install measured CJK diagram fonts
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends fonts-noto-cjk fontconfig
-          fc-match -f '%{family}\n' 'Noto Sans CJK SC:lang=zh-cn'
-      - name: Build and mount Fundlix reader
-        run: |
-          cd reader-src
-          node --test scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs
-          PUPPETEER_SKIP_DOWNLOAD=1 npm install --no-audit --no-fund
-          npm run check:catalog
-          npm run docs:build
-          mkdir -p .vitepress/dist/visuals
-          cp -R visuals/. .vitepress/dist/visuals/
-          cd ..
-          mkdir -p out/fundlix-article
-          cp -R reader-src/.vitepress/dist/. out/fundlix-article/
-          test -s out/fundlix-article/index.html
-          test -s out/fundlix-article/en/index.html
-          # The reviewed homepage must be SSR-rendered in both languages, not just present as client code.
-          grep -q 'recent-articles' out/fundlix-article/index.html
-          grep -q 'recent-articles' out/fundlix-article/en/index.html
-          test -s out/fundlix-article/about.html
-          grep -q 'wechat-public-account.jpg' out/fundlix-article/about.html
-          test -s out/fundlix-article/sitemap.xml
-          test -s out/fundlix-article/feed.xml
-          test -s out/fundlix-article/en/feed.xml
-          test -s out/fundlix-article/generated/mermaid/manifest.json
-          find out/fundlix-article/generated/mermaid -maxdepth 1 -name '*.svg' | grep -q .
-          grep -q 'assets/four-axes\.' out/fundlix-article/articles/honest-agent-evaluation.html
-          test -s out/fundlix-article/visuals/panorama-evaluation/four-axes.svg
-          grep -q 'assets/four-axes\.' out/fundlix-article/en/articles/honest-agent-evaluation.html
-          test -s out/fundlix-article/visuals/en/panorama-evaluation/four-axes.svg
-          grep -Fq 'href="https://github.com/hpoenixf/fundlix"' out/fundlix-article/index.html
-          grep -Fq 'href="https://github.com/hpoenixf/fundlix"' out/fundlix-article/en/index.html
-          test -s out/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research.html
-          test -s out/fundlix-article/visuals/owner-architecture/index.html
-          grep -q 'https://hpoenixf.com/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research' out/fundlix-article/articles/022-agent-entry-from-intent-to-direct-research.html
-      - name: Stamp canonical reader release
-        run: node scripts/reader-release.mjs stamp reader-src out/fundlix-article
-      - name: Preserve old reader URLs, feeds and downloads
-        run: |
-          node --test reader-src/scripts/build-legacy-redirects.test.mjs
-          node scripts/mount-reader-alias.mjs
+      - name: Mount frozen article compatibility redirects
+        run: node scripts/reader-cutover.mjs mount reader-compat out
       - name: Resolve immutable Fundlix docs source
         id: fundlixdocs
         run: echo "commit=$(node scripts/fundlix-docs-release.mjs pin)" >> "$GITHUB_OUTPUT"
@@ -150,9 +93,8 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - id: deployment
         uses: actions/deploy-pages@v4
-      - name: Verify exact article bodies on the canonical domain
-        timeout-minutes: 18
-        run: node scripts/reader-release.mjs verify 900000
+      - name: Verify compatibility redirect and asset smoke
+        run: node scripts/reader-cutover.mjs verify reader-compat
 
       - name: Verify canonical Fundlix product docs
         timeout-minutes: 8

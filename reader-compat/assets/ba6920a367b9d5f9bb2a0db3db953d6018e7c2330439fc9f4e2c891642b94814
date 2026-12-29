@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "description": "Owner 专文只标记其确有独立主题的文章。无专文统一显示敬请期待；相关文章可选、不可冒充专文。文章阅读次序与名称仍以 book.mjs 为准。",
+  "articles": {
+    "agent-client-interaction-and-reading": "客户端：从进度到可信研究交互",
+    "agent-client-interaction-panorama": "Agent 客户端交互全景：从提出问题，到读懂结果、继续研究",
+    "011-model-understands-code-authorizes": "模型会理解，代码才授权：Run 授权的生命周期",
+    "019-agent-answer-publication": "Publication：为什么需要独立发布系统",
+    "020-agent-extension-host-smartphone": "Extension Host：从功能机到智能机",
+    "021-agent-web-research-from-search-to-deep-reading": "Web：从搜索到连续阅读",
+    "022-agent-entry-from-intent-to-direct-research": "Entry：为什么入口越来越简单",
+    "024-agent-pdf-from-text-to-evidence": "PDF：从文本到证据",
+    "026-agent-memory-forget-durable-effects": "Memory：从保存、召回到安全遗忘",
+    "027-rag-revocation-publish-replay": "RAG：文档撤权与历史回放",
+    "agent-knowledge-retrieval-end-to-end": "RAG 全链路：从文档入库到可引用回答",
+    "rag-retrieval-evaluation-evidence": "RAG 召回率很好看，为什么仍不能证明 Agent 找对了金融证据？",
+    "030-fintech-from-research-to-investment-advice": "从投资研究到投顾与交易的边界",
+    "031-fintech-data-time-and-reproducible-numbers": "金融数字的时点、口径与复算",
+    "adaptive-research-python-workbench": "Adaptive Research 与 Python",
+    "agent-asynchronous-research-time-bound-delivery": "异步研究：离开页面后怎样按时交付",
+    "agent-autonomous-scheduled-research": "定时研究：会话结束后继续",
+    "agent-html-evolution-challenges": "HTML 保存了，为什么还是交付失败",
+    "agent-main-run-context-compaction": "Main 压缩：摘要不改写原始事实",
+    "agent-model-capability-presentation-tool-surface": "Tool Surface：Agent 有工具，模型为什么看不到",
+    "agent-model-runtime-mcp-skill-boundaries": "Model / Runtime / MCP / Skill 的分工",
+    "agent-multi-ecosystem-hook-execution": "多生态 Hook：Claude、Pi 与 Codex",
+    "agent-progressive-answer-coherence": "渐进式回答如何保持连贯",
+    "agent-provider-architecture-and-admission": "Provider：统一接口之后，为什么还需要共享准入",
+    "agent-python-compute-workbench-evolution": "Python：从工具到计算工作台",
+    "agent-runtime-constraint-governance-v2": "Run 预算与约束治理",
+    "agent-subagent-context-specialization": "Subagent 全景：独立上下文、专业协作与真实成果交接",
+    "agent-tool-lifecycle-and-model-input": "工具调用到模型输入的观测链",
+    "agent-research-evidence-store-lifecycle": "一次模型调用留下了什么：研究证据的采集、留存与回读",
+    "agent-numeric-kernel-exact-units-rounding": "精确数字并不等于正确投资：数值核的单位、舍入与残差",
+    "agent-veto-authority-and-run-termination": "Run 终结权、阶段预算与安全恢复",
+    "agent-weekly-thesis-history-continuous-research": "一份周报过去后，Agent 还记得为什么这样判断吗？",
+    "ai-citations-do-not-prove-reliability": "Agent 引用系统设计：从来源签发、版本绑定到独立复核",
+    "financial-agent-python-result-consumption": "Python 算过了，投研报告为什么还会错",
+    "financial-agent-trustworthy-evidence-chain": "金融 Agent 的可信证据链",
+    "mcp-host-from-discovery-to-consumption": "从接上 MCP 到真正用上工具：Agent 的接入链路怎样构建",
+    "mcp-market-responsibility-retrospective": "金融数据 MCP 为什么变成决策系统",
+    "portfolio-mcp-readonly-investment-data": "把个人持仓接入 Agent：从可核对的组合账本到只读研究",
+    "tool-results-outside-model-context": "结果外置与完整性：模型到底读到了多少",
+    "unavailable-is-correct": "数据过期后的受控刷新",
+    "agent-content-trust-prompt-injection": "内容信任：Prompt Injection 不只是恶意文本",
+    "agent-durable-human-interaction-response-adoption": "Agent 问完用户之后：持久人机交互",
+    "agent-temporal-semantics-market-calendar": "Agent 说“今天”时，到底是哪一天",
+    "agent-personal-credits-shadow-accounting": "Agent 的请求数、Token 与 Credits 记账",
+    "agent-control-events-durable-owner-adoption": "Agent 收到控制指令后，为什么不能立刻执行",
+    "agent-provider-admission-capacity-lease": "模型返回 HTTP 200，为什么下一次还要排队",
+    "agent-custom-expert-from-prompt-to-recovery": "自定义专家，不应该只是一个 Prompt 输入框",
+    "agent-failure-is-a-boundary-problem": "别把每个失败都算给模型",
+    "agent-conversation-history-compaction-source-boundaries": "跨 Run 会话压缩：旧助手摘要不能替代用户原文",
+    "agent-feedback-facts-not-automatic-learning": "用户点了踩，Agent 就该学习吗？",
+    "025-agent-langfuse-from-trace-to-trustworthy-observability": "Agent 可观测全景：从一次模型请求到可回查的研究事实",
+    "agent-subagent-contribution-evidence": "多专家 Agent：怎么证明专家的结论真的被主 Agent 用到了？",
+    "agent-stream-tool-call-null-continuation": "一个 null 如何让 Agent 工具调用失败：流式协议兼容性实战",
+    "agent-long-horizon-research-panorama": "超长研究全景：让 Agent 跨越上下文、中断与时间继续交付",
+    "agent-action-reminder-coordination": "行动提醒：从生成建议到真正送达模型",
+    "agent-research-assets-identity-version-lifecycle": "一份研究报告，为什么需要先变成「资产」？",
+    "agent-skill-from-markdown-to-callable-research": "Skill 与普通 Prompt 有什么不同？从按需加载到脚本执行",
+    "agent-conversation-admission-task-continuation": "对话接纳：接着聊不等于接着执行",
+    "agent-deterministic-fund-allocation": "确定性基金计算：从持仓事实到金额建议",
+    "agent-account-identity-private-scope": "账户身份：如何隔离每个人的研究",
+    "agent-research-decisions-evidence-synthesis": "研究决策：什么时候停止搜索并回答",
+    "agent-artifact-version-access-sharing": "研究产物：从固定版本到定向分享",
+    "agent-atomic-portfolio-report-production": "一份组合报告，为什么不能边算边写？",
+    "agent-personalized-daily-research-cache": "每天一份个性化研究：生成、去重与回读",
+    "agent-checkpoint-ownership-and-recovery": "Checkpoint 系统设计：Agent 保存什么，又凭什么继续？",
+    "agent-cleanup-result-ownership": "失败已经确定，为什么还返回不了？清理与结果结算的责任边界",
+    "agent-deep-research-resource-and-delivery": "Deep Research：从资源升级到研究交付，我们怎么实现，又测出了什么？",
+    "open-etf-agent-research-project-workshop": "把自己的资料交给 Agent：从第一份报告到可恢复的研究项目"
+  },
+  "owners": {
+    "A01": {
+      "related": [
+        "011-model-understands-code-authorizes"
+      ],
+      "primary": "agent-account-identity-private-scope"
+    },
+    "A02": {
+      "primary": "agent-conversation-admission-task-continuation",
+      "related": [
+        "agent-veto-authority-and-run-termination",
+        "agent-progressive-answer-coherence",
+        "agent-client-interaction-panorama",
+        "agent-durable-human-interaction-response-adoption",
+        "agent-long-horizon-research-panorama",
+        "open-etf-agent-research-project-workshop"
+      ]
+    },
+    "A03": {
+      "primary": "agent-research-decisions-evidence-synthesis",
+      "related": [
+        "022-agent-entry-from-intent-to-direct-research",
+        "financial-agent-python-result-consumption",
+        "adaptive-research-python-workbench",
+        "agent-deep-research-resource-and-delivery"
+      ]
+    },
+    "A04": {
+      "primary": "011-model-understands-code-authorizes"
+    },
+    "A05": {
+      "related": [
+        "agent-runtime-constraint-governance-v2",
+        "agent-personal-credits-shadow-accounting",
+        "agent-deep-research-resource-and-delivery"
+      ]
+    },
+    "A06": {
+      "related": [
+        "agent-veto-authority-and-run-termination",
+        "agent-provider-architecture-and-admission",
+        "agent-long-horizon-research-panorama",
+        "agent-checkpoint-ownership-and-recovery",
+        "agent-cleanup-result-ownership"
+      ]
+    },
+    "A07": {
+      "related": [
+        "agent-subagent-context-specialization",
+        "agent-provider-architecture-and-admission",
+        "agent-durable-human-interaction-response-adoption",
+        "agent-custom-expert-from-prompt-to-recovery",
+        "agent-subagent-contribution-evidence"
+      ]
+    },
+    "A09": {
+      "primary": "agent-autonomous-scheduled-research"
+    },
+    "A10": {
+      "primary": "agent-provider-architecture-and-admission",
+      "related": [
+        "agent-tool-lifecycle-and-model-input",
+        "agent-personal-credits-shadow-accounting",
+        "agent-stream-tool-call-null-continuation"
+      ]
+    },
+    "A11": {
+      "related": [
+        "agent-tool-lifecycle-and-model-input",
+        "mcp-host-from-discovery-to-consumption",
+        "agent-stream-tool-call-null-continuation"
+      ]
+    },
+    "A12": {
+      "primary": "agent-skill-from-markdown-to-callable-research",
+      "related": [
+        "agent-model-runtime-mcp-skill-boundaries",
+        "020-agent-extension-host-smartphone"
+      ]
+    },
+    "A13": {
+      "primary": "020-agent-extension-host-smartphone",
+      "related": [
+        "agent-multi-ecosystem-hook-execution"
+      ]
+    },
+    "A14": {
+      "related": [
+        "tool-results-outside-model-context",
+        "agent-main-run-context-compaction",
+        "agent-temporal-semantics-market-calendar"
+      ]
+    },
+    "A15": {
+      "related": [
+        "agent-subagent-context-specialization"
+      ],
+      "primary": "agent-action-reminder-coordination"
+    },
+    "A16": {
+      "primary": "tool-results-outside-model-context",
+      "related": [
+        "ai-citations-do-not-prove-reliability",
+        "financial-agent-trustworthy-evidence-chain",
+        "financial-agent-python-result-consumption",
+        "agent-weekly-thesis-history-continuous-research"
+      ]
+    },
+    "A17": {
+      "related": [
+        "024-agent-pdf-from-text-to-evidence"
+      ],
+      "primary": "agent-research-assets-identity-version-lifecycle"
+    },
+    "A18": {
+      "primary": "021-agent-web-research-from-search-to-deep-reading",
+      "related": [
+        "agent-temporal-semantics-market-calendar"
+      ]
+    },
+    "A19": {
+      "primary": "024-agent-pdf-from-text-to-evidence"
+    },
+    "A20": {
+      "primary": "agent-knowledge-retrieval-end-to-end",
+      "related": [
+        "027-rag-revocation-publish-replay",
+        "rag-retrieval-evaluation-evidence"
+      ]
+    },
+    "A21": {
+      "primary": "agent-python-compute-workbench-evolution",
+      "related": [
+        "adaptive-research-python-workbench",
+        "financial-agent-python-result-consumption"
+      ]
+    },
+    "A22": {
+      "primary": "agent-artifact-version-access-sharing",
+      "related": [
+        "agent-python-compute-workbench-evolution",
+        "agent-weekly-thesis-history-continuous-research",
+        "agent-html-evolution-challenges"
+      ]
+    },
+    "A23": {
+      "primary": "019-agent-answer-publication",
+      "related": [
+        "agent-html-evolution-challenges",
+        "agent-personal-credits-shadow-accounting",
+        "agent-deep-research-resource-and-delivery"
+      ]
+    },
+    "A24": {
+      "related": [
+        "agent-asynchronous-research-time-bound-delivery",
+        "agent-progressive-answer-coherence",
+        "agent-client-interaction-panorama",
+        "agent-durable-human-interaction-response-adoption",
+        "agent-long-horizon-research-panorama"
+      ]
+    },
+    "A25": {
+      "primary": "agent-client-interaction-and-reading",
+      "related": [
+        "agent-client-interaction-panorama",
+        "agent-progressive-answer-coherence",
+        "agent-asynchronous-research-time-bound-delivery",
+        "agent-durable-human-interaction-response-adoption",
+        "agent-custom-expert-from-prompt-to-recovery"
+      ]
+    },
+    "A26": {
+      "primary": "026-agent-memory-forget-durable-effects"
+    },
+    "A27": {
+      "primary": "agent-personalized-daily-research-cache",
+      "related": []
+    },
+    "A28": {
+      "related": [
+        "tool-results-outside-model-context",
+        "agent-long-horizon-research-panorama",
+        "agent-checkpoint-ownership-and-recovery"
+      ],
+      "primary": "agent-main-run-context-compaction"
+    },
+    "A29": {
+      "primary": "agent-multi-ecosystem-hook-execution",
+      "related": [
+        "020-agent-extension-host-smartphone"
+      ]
+    },
+    "A31": {
+      "related": [
+        "agent-model-runtime-mcp-skill-boundaries",
+        "mcp-market-responsibility-retrospective"
+      ],
+      "primary": "mcp-host-from-discovery-to-consumption"
+    },
+    "A33": {
+      "primary": "agent-numeric-kernel-exact-units-rounding",
+      "related": [
+        "031-fintech-data-time-and-reproducible-numbers"
+      ]
+    },
+    "A34": {
+      "primary": "agent-model-capability-presentation-tool-surface",
+      "related": [
+        "mcp-host-from-discovery-to-consumption",
+        "agent-model-runtime-mcp-skill-boundaries"
+      ]
+    },
+    "B01": {
+      "related": [
+        "mcp-market-responsibility-retrospective",
+        "unavailable-is-correct",
+        "agent-temporal-semantics-market-calendar"
+      ]
+    },
+    "B02": {
+      "related": [
+        "mcp-market-responsibility-retrospective"
+      ],
+      "primary": "portfolio-mcp-readonly-investment-data"
+    },
+    "B03": {
+      "related": [
+        "031-fintech-data-time-and-reproducible-numbers"
+      ],
+      "primary": "agent-deterministic-fund-allocation"
+    },
+    "B04": {
+      "related": [
+        "030-fintech-from-research-to-investment-advice"
+      ]
+    },
+    "B05": {
+      "related": [
+        "portfolio-mcp-readonly-investment-data"
+      ],
+      "primary": "agent-atomic-portfolio-report-production"
+    },
+    "E04": {
+      "primary": "agent-research-evidence-store-lifecycle",
+      "related": [
+        "agent-tool-lifecycle-and-model-input",
+        "agent-personal-credits-shadow-accounting",
+        "025-agent-langfuse-from-trace-to-trustworthy-observability"
+      ]
+    },
+    "A35": {
+      "primary": "agent-content-trust-prompt-injection",
+      "related": [
+        "011-model-understands-code-authorizes",
+        "agent-model-capability-presentation-tool-surface"
+      ]
+    },
+    "A36": {
+      "primary": "agent-temporal-semantics-market-calendar",
+      "related": [
+        "031-fintech-data-time-and-reproducible-numbers"
+      ]
+    },
+    "A37": {
+      "primary": "agent-durable-human-interaction-response-adoption",
+      "related": [
+        "agent-client-interaction-panorama",
+        "agent-asynchronous-research-time-bound-delivery"
+      ]
+    },
+    "A08": {
+      "primary": "agent-control-events-durable-owner-adoption",
+      "related": [
+        "agent-autonomous-scheduled-research",
+        "agent-durable-human-interaction-response-adoption"
+      ]
+    },
+    "A30": {
+      "primary": "agent-provider-admission-capacity-lease",
+      "related": [
+        "agent-provider-architecture-and-admission",
+        "agent-runtime-constraint-governance-v2"
+      ]
+    },
+    "A32": {
+      "related": [
+        "agent-provider-architecture-and-admission",
+        "agent-provider-admission-capacity-lease"
+      ]
+    },
+    "A38": {
+      "primary": "agent-personal-credits-shadow-accounting",
+      "related": [
+        "agent-provider-architecture-and-admission"
+      ]
+    },
+    "A39": {
+      "primary": "agent-custom-expert-from-prompt-to-recovery",
+      "related": [
+        "agent-subagent-context-specialization"
+      ]
+    },
+    "A40": {
+      "primary": "agent-feedback-facts-not-automatic-learning",
+      "related": [
+        "agent-failure-is-a-boundary-problem"
+      ]
+    },
+    "A41": {
+      "primary": "agent-conversation-history-compaction-source-boundaries",
+      "related": [
+        "agent-main-run-context-compaction"
+      ]
+    }
+  }
+}

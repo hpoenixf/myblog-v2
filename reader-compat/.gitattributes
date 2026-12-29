@@ -1,0 +1,2 @@
+# Frozen public files must preserve the byte-for-byte historic asset identity.
+assets/* -text -diff
