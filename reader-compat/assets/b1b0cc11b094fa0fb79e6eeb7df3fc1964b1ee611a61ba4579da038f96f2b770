@@ -1,0 +1,1117 @@
+{
+  "generator": "mermaid-cli-11.17.0-neutral-cjk-v2",
+  "diagramCount": 222,
+  "occurrences": 222,
+  "diagrams": {
+    "5b72b9d962962bad018755ab": {
+      "pages": [
+        "articles/011-model-understands-code-authorizes.md:67"
+      ]
+    },
+    "ce57310aff2fc1f936be0224": {
+      "pages": [
+        "articles/019-agent-answer-publication.md:86"
+      ]
+    },
+    "b604ceb96662644235464940": {
+      "pages": [
+        "articles/020-agent-extension-host-smartphone.md:49"
+      ]
+    },
+    "966247753a5e97d712558187": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:36"
+      ]
+    },
+    "a928b5fc7d727a74a74d1134": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:64"
+      ]
+    },
+    "e778a0a03112e4796d53a7c2": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:85"
+      ]
+    },
+    "1aa02f75d6a2dd5c5d5d2966": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:134"
+      ]
+    },
+    "1e7031ed04475c3bc758a408": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:165"
+      ]
+    },
+    "8ddc58ac0853c196aead0441": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:212"
+      ]
+    },
+    "9f9dd7214a301f3de5489ce2": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:258"
+      ]
+    },
+    "5289ee76ce43a522eb5d62b2": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:292"
+      ]
+    },
+    "a9f3229321f17a764d054939": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:340"
+      ]
+    },
+    "f6684a68ace1a5df2ee5192e": {
+      "pages": [
+        "articles/021-agent-web-research-from-search-to-deep-reading.md:381"
+      ]
+    },
+    "08b0650231d0fb497fa18af5": {
+      "pages": [
+        "articles/022-agent-entry-from-intent-to-direct-research.md:131"
+      ]
+    },
+    "1a63adecefcf4adb47adb4d8": {
+      "pages": [
+        "articles/022-agent-entry-from-intent-to-direct-research.md:174"
+      ]
+    },
+    "a5095310b7c476fed011e139": {
+      "pages": [
+        "articles/022-agent-entry-from-intent-to-direct-research.md:254"
+      ]
+    },
+    "9eecd0042c0b4a8d40966635": {
+      "pages": [
+        "articles/022-agent-entry-from-intent-to-direct-research.md:388"
+      ]
+    },
+    "3d9a3493c28d0b8d5135795c": {
+      "pages": [
+        "articles/022-agent-entry-from-intent-to-direct-research.md:559"
+      ]
+    },
+    "2f4b823b6961f7fe5e3be0e3": {
+      "pages": [
+        "articles/022-agent-entry-from-intent-to-direct-research.md:580"
+      ]
+    },
+    "c2342895ca61cc4329afc63e": {
+      "pages": [
+        "articles/024-agent-pdf-from-text-to-evidence.md:107"
+      ]
+    },
+    "7424ca41595962b28a75461a": {
+      "pages": [
+        "articles/026-agent-memory-forget-durable-effects.md:31"
+      ]
+    },
+    "c2732e78ecf567c6e693f073": {
+      "pages": [
+        "articles/027-agent-context-document-history.md:56"
+      ]
+    },
+    "c6c1cb33690eaf43152d728e": {
+      "pages": [
+        "articles/027-agent-context-document-history.md:168"
+      ]
+    },
+    "475638ecee40226ad2c71b46": {
+      "pages": [
+        "articles/030-fintech-from-research-to-investment-advice.md:48"
+      ]
+    },
+    "5b8aa9bf04f8fd7781094ed1": {
+      "pages": [
+        "articles/031-fintech-data-time-and-reproducible-numbers.md:53"
+      ]
+    },
+    "b7d5a76f6f39bc3de46faeb5": {
+      "pages": [
+        "articles/031-fintech-data-time-and-reproducible-numbers.md:146"
+      ]
+    },
+    "881e3b3d1105ea1fcf53c5b8": {
+      "pages": [
+        "articles/adaptive-research-python-workbench.md:56"
+      ]
+    },
+    "2ff21ac942f3e8880a0bdd9b": {
+      "pages": [
+        "articles/adaptive-research-python-workbench.md:170"
+      ]
+    },
+    "d4f6604ae20a6d8a95d2f148": {
+      "pages": [
+        "articles/agent-account-identity-private-scope.md:68"
+      ]
+    },
+    "94b4a7e19d38041b204d4612": {
+      "pages": [
+        "articles/agent-account-identity-private-scope.md:131"
+      ]
+    },
+    "569853ae88c013f8b287b562": {
+      "pages": [
+        "articles/agent-article-code-evidence-contract.md:112"
+      ]
+    },
+    "25f0b2259996149606f1631e": {
+      "pages": [
+        "articles/agent-artifact-version-access-sharing.md:70"
+      ]
+    },
+    "9dd1c40ef7a9632873938636": {
+      "pages": [
+        "articles/agent-artifact-version-access-sharing.md:124"
+      ]
+    },
+    "0677c1e3945fb7858185b106": {
+      "pages": [
+        "articles/agent-asynchronous-research-time-bound-delivery.md:82"
+      ]
+    },
+    "86a1e2ea3327de81e97f9419": {
+      "pages": [
+        "articles/agent-atomic-portfolio-report-production.md:96"
+      ]
+    },
+    "b6b644db03f9a2d007d805b9": {
+      "pages": [
+        "articles/agent-autonomous-scheduled-research.md:105"
+      ]
+    },
+    "ba0fd38c3667f60a55a5f7b9": {
+      "pages": [
+        "articles/agent-client-interaction-and-reading.md:308"
+      ]
+    },
+    "8b5371f0a2abc3bcbd0630d4": {
+      "pages": [
+        "articles/agent-content-trust-prompt-injection.md:55"
+      ]
+    },
+    "fc8cfa6f17dd64ba45776eec": {
+      "pages": [
+        "articles/agent-control-events-durable-owner-adoption.md:64"
+      ]
+    },
+    "844ec3f379376ef8662d21b9": {
+      "pages": [
+        "articles/agent-conversation-history-compaction-source-boundaries.md:99"
+      ]
+    },
+    "feb077afe9342e9c27ac1664": {
+      "pages": [
+        "articles/agent-custom-expert-from-prompt-to-recovery.md:78"
+      ]
+    },
+    "084a93fefbf00abaf0b74129": {
+      "pages": [
+        "articles/agent-differentiated-evolution-contracts.md:104"
+      ]
+    },
+    "5cba5f77882abb280ecc26d5": {
+      "pages": [
+        "articles/agent-durable-human-interaction-response-adoption.md:50"
+      ]
+    },
+    "80634dce1334ac41c101f467": {
+      "pages": [
+        "articles/agent-evaluation-environment-design.md:92"
+      ]
+    },
+    "daf469d4b90c2884fe519026": {
+      "pages": [
+        "articles/agent-failure-is-a-boundary-problem.md:58"
+      ]
+    },
+    "6af6f5b5548c80c1fa5555a3": {
+      "pages": [
+        "articles/agent-feedback-facts-not-automatic-learning.md:56"
+      ]
+    },
+    "51015786ce592301d16be7fe": {
+      "pages": [
+        "articles/agent-html-evolution-challenges.md:36"
+      ]
+    },
+    "c1ad91239a40758ce1113e62": {
+      "pages": [
+        "articles/agent-html-evolution-challenges.md:88"
+      ]
+    },
+    "efd1922cbbf4f84b918a78ea": {
+      "pages": [
+        "articles/agent-html-evolution-challenges.md:103"
+      ]
+    },
+    "de2fea8f3b8119f1ff8c27a9": {
+      "pages": [
+        "articles/agent-html-evolution-challenges.md:120"
+      ]
+    },
+    "0695560ab84512bb4c974285": {
+      "pages": [
+        "articles/agent-main-run-context-compaction.md:72"
+      ]
+    },
+    "efecfc91c87b9203cfc1521d": {
+      "pages": [
+        "articles/agent-model-runtime-mcp-skill-boundaries.md:68"
+      ]
+    },
+    "c7f6bf5828583c03d7612427": {
+      "pages": [
+        "articles/agent-multi-ecosystem-hook-execution.md:59"
+      ]
+    },
+    "281081dfff5481190af7d5ff": {
+      "pages": [
+        "articles/agent-numeric-kernel-exact-units-rounding.md:29"
+      ]
+    },
+    "87f7850407327e473bb223ab": {
+      "pages": [
+        "articles/agent-numeric-kernel-exact-units-rounding.md:95"
+      ]
+    },
+    "d336f7e836ce711efd60a6db": {
+      "pages": [
+        "articles/agent-personal-credits-shadow-accounting.md:37"
+      ]
+    },
+    "5a3303596782db34530b3629": {
+      "pages": [
+        "articles/agent-personalized-daily-research-cache.md:59"
+      ]
+    },
+    "db9d998af2f2823daee3c501": {
+      "pages": [
+        "articles/agent-personalized-daily-research-cache.md:116"
+      ]
+    },
+    "c1639c7a0d04750b19c91581": {
+      "pages": [
+        "articles/agent-progressive-answer-coherence.md:319"
+      ]
+    },
+    "b83bdf90481045210367fa8d": {
+      "pages": [
+        "articles/agent-provider-admission-capacity-lease.md:58"
+      ]
+    },
+    "648dd4c59fec3680e47a1572": {
+      "pages": [
+        "articles/agent-provider-architecture-and-admission.md:195"
+      ]
+    },
+    "1d948a80fe4ba1afbcd27d12": {
+      "pages": [
+        "articles/agent-provider-architecture-and-admission.md:235"
+      ]
+    },
+    "cef3a34525b3786647b59bf6": {
+      "pages": [
+        "articles/agent-python-compute-workbench-evolution.md:58"
+      ]
+    },
+    "a95dfbc9264a80afbc7aca1e": {
+      "pages": [
+        "articles/agent-python-compute-workbench-evolution.md:158"
+      ]
+    },
+    "3e87a6738ca660e041a4d6d0": {
+      "pages": [
+        "articles/agent-research-assets-identity-version-lifecycle.md:36"
+      ]
+    },
+    "f7cb9995e2369b7e0a3b74f2": {
+      "pages": [
+        "articles/agent-research-assets-identity-version-lifecycle.md:59"
+      ]
+    },
+    "a9dd871d34b631551452d383": {
+      "pages": [
+        "articles/agent-research-decisions-evidence-synthesis.md:65"
+      ]
+    },
+    "b219f4cb9eb58d8fe848dab0": {
+      "pages": [
+        "articles/agent-research-evidence-store-lifecycle.md:38"
+      ]
+    },
+    "ed4140b3bda44c5d72160b39": {
+      "pages": [
+        "articles/agent-research-evidence-store-lifecycle.md:89"
+      ]
+    },
+    "ffe6c5173f9680bdb715327b": {
+      "pages": [
+        "articles/agent-runtime-constraint-governance-v2.md:174"
+      ]
+    },
+    "11baacf76fde54703f3c62d9": {
+      "pages": [
+        "articles/agent-stream-tool-call-null-continuation.md:80"
+      ]
+    },
+    "38bb43f772c4a85eaca6ccd4": {
+      "pages": [
+        "articles/agent-subagent-contribution-evidence.md:102"
+      ]
+    },
+    "c009c4790252b88ad67710d3": {
+      "pages": [
+        "articles/agent-temporal-semantics-market-calendar.md:64"
+      ]
+    },
+    "2d8e6385ee554f1ff01bc26f": {
+      "pages": [
+        "articles/agent-ten-modules.md:165"
+      ]
+    },
+    "befad15980ec66e79a8096b0": {
+      "pages": [
+        "articles/agent-tool-lifecycle-and-model-input.md:33"
+      ]
+    },
+    "bb381d6903a2804b7c7f3308": {
+      "pages": [
+        "articles/agent-tool-lifecycle-and-model-input.md:171"
+      ]
+    },
+    "87054b35f182588fa37067d8": {
+      "pages": [
+        "articles/agent-veto-authority-and-run-termination.md:92"
+      ]
+    },
+    "4da0630a978b6721917bc259": {
+      "pages": [
+        "articles/agent-veto-authority-and-run-termination.md:136"
+      ]
+    },
+    "c7b26815a24b8bbc51f50c2d": {
+      "pages": [
+        "articles/agent-weekly-thesis-history-continuous-research.md:157"
+      ]
+    },
+    "cb18b8f8cd0701ffc5ece32b": {
+      "pages": [
+        "articles/bounded-bull-bear-peer-dialogue.md:88"
+      ]
+    },
+    "0e789d4339d274d992358bf9": {
+      "pages": [
+        "articles/bounded-bull-bear-peer-dialogue.md:144"
+      ]
+    },
+    "d977e08e6709acd42009ccb3": {
+      "pages": [
+        "articles/development-harness-vs-agent-harness.md:144"
+      ]
+    },
+    "9ca956b1fefa421154247ebb": {
+      "pages": [
+        "articles/financial-agent-python-result-consumption.md:54"
+      ]
+    },
+    "47b2939e9e72e36ab39fdd52": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:96"
+      ]
+    },
+    "c77fcbf5cb3e0df9767ed9c1": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:150"
+      ]
+    },
+    "790732e38af34e8e0816f41c": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:230"
+      ]
+    },
+    "41a4bf6d252936937b083788": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:270"
+      ]
+    },
+    "e766781bfd899e15f4cf9b9c": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:377"
+      ]
+    },
+    "a5ead6149df8600ae5d55026": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:409"
+      ]
+    },
+    "83c0049137e2cd0b58be324b": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:439"
+      ]
+    },
+    "880a2dcd16a1a6ca7297e096": {
+      "pages": [
+        "articles/financial-agent-trustworthy-evidence-chain.md:489"
+      ]
+    },
+    "b72561cd6b5422a87f540edb": {
+      "pages": [
+        "articles/financial-business-agent-trusted-handoff.md:45"
+      ]
+    },
+    "2370579caa9299b098656289": {
+      "pages": [
+        "articles/financial-business-agent-trusted-handoff.md:74"
+      ]
+    },
+    "c2810aac2eef44a19490deea": {
+      "pages": [
+        "articles/financial-business-agent-trusted-handoff.md:95"
+      ]
+    },
+    "c5e3b7015ada0ff0c8e4c002": {
+      "pages": [
+        "articles/financial-business-agent-trusted-handoff.md:115"
+      ]
+    },
+    "c7a2fbce2e8bc2692763c4cb": {
+      "pages": [
+        "articles/financial-business-agent-trusted-handoff.md:151"
+      ]
+    },
+    "bb48a43efd56d55bd7d8e7b0": {
+      "pages": [
+        "articles/financial-business-agent-trusted-handoff.md:172"
+      ]
+    },
+    "04bc9d6fe3757570a85fc9d3": {
+      "pages": [
+        "articles/fundlix-household-ledger-cashflow.md:26"
+      ]
+    },
+    "9e097e8438a3125f4f484fa2": {
+      "pages": [
+        "articles/fundlix-life-wealth-planning-constraints.md:46"
+      ]
+    },
+    "365f3ddceffa951a5d2038e4": {
+      "pages": [
+        "articles/investment-perspectives-and-thesis-falsification.md:148"
+      ]
+    },
+    "c34f651d3949f6b86a67c459": {
+      "pages": [
+        "articles/local-improvement-is-not-system-progress.md:101"
+      ]
+    },
+    "9cdbb182281643c6ab5b5ce2": {
+      "pages": [
+        "articles/mcp-host-from-discovery-to-consumption.md:123"
+      ]
+    },
+    "afb1be5c8b48fd2bd57712a9": {
+      "pages": [
+        "articles/mcp-market-responsibility-retrospective.md:99"
+      ]
+    },
+    "8261dd967a62c4f7b7ac31c7": {
+      "pages": [
+        "articles/open-etf-agent-v01-first-readable-report.md:216"
+      ]
+    },
+    "90ca80f8b0be9adbd6f940a0": {
+      "pages": [
+        "articles/open-etf-agent-v010-system-design.md:87"
+      ]
+    },
+    "dddc7c7035b38250b5b1464d": {
+      "pages": [
+        "articles/open-etf-agent-v010-system-design.md:218"
+      ]
+    },
+    "446e4df5a5af6ef008d3f21d": {
+      "pages": [
+        "articles/portfolio-mcp-readonly-investment-data.md:45"
+      ]
+    },
+    "00e01f0bf5a95dc17dcdeb97": {
+      "pages": [
+        "articles/runtime-model-protocol-boundary-agent-article-v2.md:58"
+      ]
+    },
+    "266efbc9ce746c90532fe450": {
+      "pages": [
+        "articles/tool-results-outside-model-context.md:66"
+      ]
+    },
+    "039e06ca4d8e6be21e25e238": {
+      "pages": [
+        "articles/unavailable-is-correct.md:61"
+      ]
+    },
+    "8c2dc06f8fa77d11c4353939": {
+      "pages": [
+        "articles/unavailable-is-correct.md:71"
+      ]
+    },
+    "c89fa292897caa30899e976e": {
+      "pages": [
+        "en/articles/011-model-understands-code-authorizes.md:69"
+      ]
+    },
+    "8376e93ccd04f19d8773fd33": {
+      "pages": [
+        "en/articles/019-agent-answer-publication.md:86"
+      ]
+    },
+    "b1d674fa19086cc75369672b": {
+      "pages": [
+        "en/articles/020-agent-extension-host-smartphone.md:51"
+      ]
+    },
+    "8d9b8b3112a33c83ed88119d": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:36"
+      ]
+    },
+    "1a6ea4e5b7b27b7a980a2a6e": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:64"
+      ]
+    },
+    "ba60c19ce6b8c8fdd04d5439": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:85"
+      ]
+    },
+    "96ea4dcf91921f6972049bd5": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:134"
+      ]
+    },
+    "937ee2b0fb16888920eee247": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:165"
+      ]
+    },
+    "61bc77eba94070bef8a7cac0": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:212"
+      ]
+    },
+    "4476d9f21974dadbd4936481": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:258"
+      ]
+    },
+    "e7d43d3dc3a02ac73e685a60": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:292"
+      ]
+    },
+    "1677badd6e6ba1ea16a9d773": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:340"
+      ]
+    },
+    "841e0d90cf55a6fb1acd10a3": {
+      "pages": [
+        "en/articles/021-agent-web-research-from-search-to-deep-reading.md:381"
+      ]
+    },
+    "1bceaea4ccf52e08b3188915": {
+      "pages": [
+        "en/articles/022-agent-entry-from-intent-to-direct-research.md:131"
+      ]
+    },
+    "ec79b371d6914f7815361413": {
+      "pages": [
+        "en/articles/022-agent-entry-from-intent-to-direct-research.md:174"
+      ]
+    },
+    "cd4f704eb9bda7ed557e41c5": {
+      "pages": [
+        "en/articles/022-agent-entry-from-intent-to-direct-research.md:254"
+      ]
+    },
+    "2c74b3373396d4c759a39d20": {
+      "pages": [
+        "en/articles/022-agent-entry-from-intent-to-direct-research.md:390"
+      ]
+    },
+    "bc0393a24b6067d322adef96": {
+      "pages": [
+        "en/articles/022-agent-entry-from-intent-to-direct-research.md:561"
+      ]
+    },
+    "8178c68f806bc167431a6aa8": {
+      "pages": [
+        "en/articles/022-agent-entry-from-intent-to-direct-research.md:582"
+      ]
+    },
+    "06841e144129a06f13d6b8f7": {
+      "pages": [
+        "en/articles/024-agent-pdf-from-text-to-evidence.md:117"
+      ]
+    },
+    "ec1303d4cc6c1cef4b19a7da": {
+      "pages": [
+        "en/articles/026-agent-memory-forget-durable-effects.md:33"
+      ]
+    },
+    "4726400e38e318afe8ce09b2": {
+      "pages": [
+        "en/articles/027-agent-context-document-history.md:56"
+      ]
+    },
+    "6ad5030feeb3feda8749e03e": {
+      "pages": [
+        "en/articles/027-agent-context-document-history.md:168"
+      ]
+    },
+    "600bb60b8d079f492d83991d": {
+      "pages": [
+        "en/articles/030-fintech-from-research-to-investment-advice.md:50"
+      ]
+    },
+    "45ffc9bf83732e5d669d45e0": {
+      "pages": [
+        "en/articles/031-fintech-data-time-and-reproducible-numbers.md:61"
+      ]
+    },
+    "3d1840e7df4fe704052118ef": {
+      "pages": [
+        "en/articles/031-fintech-data-time-and-reproducible-numbers.md:179"
+      ]
+    },
+    "2b4b67fff3779ca20f2cb313": {
+      "pages": [
+        "en/articles/adaptive-research-python-workbench.md:52"
+      ]
+    },
+    "f50169e4e7f510a277c424c8": {
+      "pages": [
+        "en/articles/adaptive-research-python-workbench.md:144"
+      ]
+    },
+    "7c5633fea4a9339008ecdfcf": {
+      "pages": [
+        "en/articles/agent-account-identity-private-scope.md:67"
+      ]
+    },
+    "a915f29f5b5399843ba17033": {
+      "pages": [
+        "en/articles/agent-account-identity-private-scope.md:130"
+      ]
+    },
+    "0dbf01ae10c1499424ce79a2": {
+      "pages": [
+        "en/articles/agent-article-code-evidence-contract.md:112"
+      ]
+    },
+    "be73b19476fcddba9ef01fe5": {
+      "pages": [
+        "en/articles/agent-artifact-version-access-sharing.md:69"
+      ]
+    },
+    "3e5fe16c69e870c081e02ec6": {
+      "pages": [
+        "en/articles/agent-artifact-version-access-sharing.md:123"
+      ]
+    },
+    "d625f8b72be66937ddbcebf0": {
+      "pages": [
+        "en/articles/agent-asynchronous-research-time-bound-delivery.md:82"
+      ]
+    },
+    "1a00524468af30e33ce527a1": {
+      "pages": [
+        "en/articles/agent-atomic-portfolio-report-production.md:96"
+      ]
+    },
+    "b30086cbe3c25728acd4c6b9": {
+      "pages": [
+        "en/articles/agent-autonomous-scheduled-research.md:107"
+      ]
+    },
+    "6ef51bbe24bb1e6edf6f3c46": {
+      "pages": [
+        "en/articles/agent-client-interaction-and-reading.md:308"
+      ]
+    },
+    "0451807174f91a8f709d9dfc": {
+      "pages": [
+        "en/articles/agent-content-trust-prompt-injection.md:55"
+      ]
+    },
+    "62e263c92f5351d50b4f1e8a": {
+      "pages": [
+        "en/articles/agent-control-events-durable-owner-adoption.md:64"
+      ]
+    },
+    "0a660dcea92bd3214a2f69e1": {
+      "pages": [
+        "en/articles/agent-conversation-history-compaction-source-boundaries.md:99"
+      ]
+    },
+    "41d7a1fced843e7208a93d4b": {
+      "pages": [
+        "en/articles/agent-custom-expert-from-prompt-to-recovery.md:78"
+      ]
+    },
+    "fcd5396373ce033e001107ed": {
+      "pages": [
+        "en/articles/agent-differentiated-evolution-contracts.md:104"
+      ]
+    },
+    "72bdbf1a074376852e447693": {
+      "pages": [
+        "en/articles/agent-durable-human-interaction-response-adoption.md:50"
+      ]
+    },
+    "1bea43228e563642bad5b646": {
+      "pages": [
+        "en/articles/agent-evaluation-environment-design.md:92"
+      ]
+    },
+    "6bf8537ba2826e4c09aa3dd2": {
+      "pages": [
+        "en/articles/agent-failure-is-a-boundary-problem.md:50"
+      ]
+    },
+    "20a6e86bc109aa20f88c6ffc": {
+      "pages": [
+        "en/articles/agent-feedback-facts-not-automatic-learning.md:56"
+      ]
+    },
+    "cf3a4e36ca0f7baa02f2dc59": {
+      "pages": [
+        "en/articles/agent-html-evolution-challenges.md:38"
+      ]
+    },
+    "e200bfefd3549a6e0fd0dceb": {
+      "pages": [
+        "en/articles/agent-html-evolution-challenges.md:96"
+      ]
+    },
+    "8ff2a45412d9e7a8841537a0": {
+      "pages": [
+        "en/articles/agent-html-evolution-challenges.md:113"
+      ]
+    },
+    "bfd272ea346e840a94a1f4e4": {
+      "pages": [
+        "en/articles/agent-html-evolution-challenges.md:132"
+      ]
+    },
+    "68ff6e2bfe0c01fdaac95ec0": {
+      "pages": [
+        "en/articles/agent-main-run-context-compaction.md:73"
+      ]
+    },
+    "d725a11bc2a648dbaf315cc4": {
+      "pages": [
+        "en/articles/agent-model-runtime-mcp-skill-boundaries.md:66"
+      ]
+    },
+    "c8086cda51dc7da3500152cb": {
+      "pages": [
+        "en/articles/agent-multi-ecosystem-hook-execution.md:68"
+      ]
+    },
+    "bb0237e29620690b07a298b5": {
+      "pages": [
+        "en/articles/agent-numeric-kernel-exact-units-rounding.md:31"
+      ]
+    },
+    "7d48f3a5b04bd96567ebfb71": {
+      "pages": [
+        "en/articles/agent-numeric-kernel-exact-units-rounding.md:99"
+      ]
+    },
+    "5635c9be8fab980ce2f6a797": {
+      "pages": [
+        "en/articles/agent-personal-credits-shadow-accounting.md:37"
+      ]
+    },
+    "474c6ea23579a77316eeb8fa": {
+      "pages": [
+        "en/articles/agent-personalized-daily-research-cache.md:58"
+      ]
+    },
+    "fe20aef3e315ff4a73740c73": {
+      "pages": [
+        "en/articles/agent-personalized-daily-research-cache.md:115"
+      ]
+    },
+    "20c75375f38080454af3c4fb": {
+      "pages": [
+        "en/articles/agent-progressive-answer-coherence.md:237"
+      ]
+    },
+    "d24e8365c1fa7841aa166f1e": {
+      "pages": [
+        "en/articles/agent-provider-admission-capacity-lease.md:56"
+      ]
+    },
+    "e4c49c8bf6e8a4a745488f8e": {
+      "pages": [
+        "en/articles/agent-provider-architecture-and-admission.md:195"
+      ]
+    },
+    "1cc59a0661e4824bced70a74": {
+      "pages": [
+        "en/articles/agent-provider-architecture-and-admission.md:235"
+      ]
+    },
+    "42a6bdaf2c755035af3f7cce": {
+      "pages": [
+        "en/articles/agent-python-compute-workbench-evolution.md:50"
+      ]
+    },
+    "ab737df63d813698bc63c4cb": {
+      "pages": [
+        "en/articles/agent-python-compute-workbench-evolution.md:156"
+      ]
+    },
+    "34b3b127047141250813e3e7": {
+      "pages": [
+        "en/articles/agent-research-assets-identity-version-lifecycle.md:36"
+      ]
+    },
+    "7c4f61af21727f207a6eb836": {
+      "pages": [
+        "en/articles/agent-research-assets-identity-version-lifecycle.md:59"
+      ]
+    },
+    "cc37523159df7e840ed6f8ac": {
+      "pages": [
+        "en/articles/agent-research-decisions-evidence-synthesis.md:64"
+      ]
+    },
+    "317e402d28e7328456fa704e": {
+      "pages": [
+        "en/articles/agent-research-evidence-store-lifecycle.md:38"
+      ]
+    },
+    "6923508809e3b7232e2105eb": {
+      "pages": [
+        "en/articles/agent-research-evidence-store-lifecycle.md:89"
+      ]
+    },
+    "22f841febb2f8976275990a5": {
+      "pages": [
+        "en/articles/agent-runtime-constraint-governance-v2.md:177"
+      ]
+    },
+    "521029c39b04f0851dcc4100": {
+      "pages": [
+        "en/articles/agent-stream-tool-call-null-continuation.md:80"
+      ]
+    },
+    "402a37292e580bae4a5fa950": {
+      "pages": [
+        "en/articles/agent-subagent-contribution-evidence.md:102"
+      ]
+    },
+    "0dc82a11fd0c7bac637a364d": {
+      "pages": [
+        "en/articles/agent-temporal-semantics-market-calendar.md:64"
+      ]
+    },
+    "c17ae83bb01596994b49a3f4": {
+      "pages": [
+        "en/articles/agent-ten-modules.md:165"
+      ]
+    },
+    "e672a2015847c9c8283d1bf3": {
+      "pages": [
+        "en/articles/agent-tool-lifecycle-and-model-input.md:35"
+      ]
+    },
+    "3d1b5a753d04648e8a147614": {
+      "pages": [
+        "en/articles/agent-tool-lifecycle-and-model-input.md:175"
+      ]
+    },
+    "17114d01f9ecf05226d8aae7": {
+      "pages": [
+        "en/articles/agent-veto-authority-and-run-termination.md:92"
+      ]
+    },
+    "d3bd11bfce39ed32f766cd4c": {
+      "pages": [
+        "en/articles/agent-veto-authority-and-run-termination.md:136"
+      ]
+    },
+    "cf55f896a68fd94792e1f258": {
+      "pages": [
+        "en/articles/agent-weekly-thesis-history-continuous-research.md:157"
+      ]
+    },
+    "b8d64ed9124ef71cb5b3e9f5": {
+      "pages": [
+        "en/articles/bounded-bull-bear-peer-dialogue.md:88"
+      ]
+    },
+    "3c327c5390072372bac89082": {
+      "pages": [
+        "en/articles/bounded-bull-bear-peer-dialogue.md:144"
+      ]
+    },
+    "1430c538a1c45febae52b9b2": {
+      "pages": [
+        "en/articles/development-harness-vs-agent-harness.md:144"
+      ]
+    },
+    "3929d42386a4d448cdcd9b5a": {
+      "pages": [
+        "en/articles/financial-agent-python-result-consumption.md:56"
+      ]
+    },
+    "dca0de25675dc8a79ffc2a79": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:92"
+      ]
+    },
+    "75bf013781ec66574ff793b2": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:141"
+      ]
+    },
+    "35de4dd09e7f28a3705146fe": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:224"
+      ]
+    },
+    "345f21c1cead2d9ab603dc7d": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:264"
+      ]
+    },
+    "95da83022c1ecae661b7df58": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:372"
+      ]
+    },
+    "1cb1823b937cf22428bb2f2a": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:404"
+      ]
+    },
+    "32922516ce2247ecd5b86f07": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:434"
+      ]
+    },
+    "d16e4e860f64c357d9621488": {
+      "pages": [
+        "en/articles/financial-agent-trustworthy-evidence-chain.md:485"
+      ]
+    },
+    "f5cc6e92c55b5dc796c027b5": {
+      "pages": [
+        "en/articles/financial-business-agent-trusted-handoff.md:45"
+      ]
+    },
+    "4090419249bdebfe33688f26": {
+      "pages": [
+        "en/articles/financial-business-agent-trusted-handoff.md:74"
+      ]
+    },
+    "edbc9b3a31b6346178f2aa44": {
+      "pages": [
+        "en/articles/financial-business-agent-trusted-handoff.md:95"
+      ]
+    },
+    "4ed6fca9cd6310a1107539ca": {
+      "pages": [
+        "en/articles/financial-business-agent-trusted-handoff.md:115"
+      ]
+    },
+    "0e2f89b8a375d3b701f751db": {
+      "pages": [
+        "en/articles/financial-business-agent-trusted-handoff.md:151"
+      ]
+    },
+    "46aa33021fb4fa66058b41fd": {
+      "pages": [
+        "en/articles/financial-business-agent-trusted-handoff.md:172"
+      ]
+    },
+    "cbc04b68bd4c88d1cbe80532": {
+      "pages": [
+        "en/articles/fundlix-household-ledger-cashflow.md:26"
+      ]
+    },
+    "9fb70458307242ba01b486cd": {
+      "pages": [
+        "en/articles/fundlix-life-wealth-planning-constraints.md:46"
+      ]
+    },
+    "52893a6dc12909a2d0d2a01b": {
+      "pages": [
+        "en/articles/investment-perspectives-and-thesis-falsification.md:148"
+      ]
+    },
+    "ae04bb3df6f0d02f2414e697": {
+      "pages": [
+        "en/articles/local-improvement-is-not-system-progress.md:101"
+      ]
+    },
+    "784f54ce7ff4d211ccf5442e": {
+      "pages": [
+        "en/articles/mcp-host-from-discovery-to-consumption.md:183"
+      ]
+    },
+    "13451fcf510f83b4e08dc945": {
+      "pages": [
+        "en/articles/mcp-market-responsibility-retrospective.md:131"
+      ]
+    },
+    "bc03651b5c487dc6e053dbea": {
+      "pages": [
+        "en/articles/open-etf-agent-v01-first-readable-report.md:216"
+      ]
+    },
+    "59d6f0a390f6e041c3094c1f": {
+      "pages": [
+        "en/articles/open-etf-agent-v010-system-design.md:87"
+      ]
+    },
+    "ffe5a815df2e7a4c7b0cae02": {
+      "pages": [
+        "en/articles/open-etf-agent-v010-system-design.md:218"
+      ]
+    },
+    "a13d62784df204196cc42ee2": {
+      "pages": [
+        "en/articles/portfolio-mcp-readonly-investment-data.md:45"
+      ]
+    },
+    "dc7d8effe3f1b4f20c87280d": {
+      "pages": [
+        "en/articles/runtime-model-protocol-boundary-agent-article-v2.md:60"
+      ]
+    },
+    "7c4b62a21553a07363ff5642": {
+      "pages": [
+        "en/articles/tool-results-outside-model-context.md:68"
+      ]
+    },
+    "ebb8a8d502ead9bd16807e5a": {
+      "pages": [
+        "en/articles/unavailable-is-correct.md:63"
+      ]
+    },
+    "27fa6c50dfa8b7a114803e34": {
+      "pages": [
+        "en/articles/unavailable-is-correct.md:73"
+      ]
+    }
+  }
+}

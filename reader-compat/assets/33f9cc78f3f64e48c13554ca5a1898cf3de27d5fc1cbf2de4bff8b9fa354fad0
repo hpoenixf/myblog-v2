@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" role="img" aria-labelledby="evalTitle evalDesc" lang="en">
+<title id="evalTitle">ONE EVALUATION EVIDENCE CHAIN</title><desc id="evalDesc">A frozen dataset drives the actual Agent; original run facts and telemetry stay distinct and feed deterministic and optional semantic checks.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" stroke="#a96b2b" stroke-width="1.5" fill="none"/></marker></defs>
+<rect width="640" height="760" rx="25" fill="#f7f8f3"/><rect x="1" y="1" width="638" height="758" rx="24" stroke="#cbd9d1" fill="none"/>
+<g font-family="Inter,Arial,sans-serif">
+<text x="30" y="37" font-size="15" font-weight="700" fill="#9b6528" letter-spacing="1.5">EVALUATION / ENGINEERING</text>
+<text x="30" y="82" font-size="25" font-weight="750" fill="#173b32">ONE EVALUATION EVIDENCE CHAIN</text>
+<g fill="#fff" stroke="#c8dad0" stroke-width="2">
+<rect x="30" y="115" width="580" height="90" rx="15"/><rect x="30" y="235" width="580" height="90" rx="15"/>
+<rect x="30" y="366" width="279" height="104" rx="15"/><rect x="331" y="366" width="279" height="104" rx="15"/>
+<rect x="30" y="501" width="279" height="100" rx="15"/><rect x="331" y="501" width="279" height="100" rx="15"/>
+<rect x="30" y="628" width="580" height="83" rx="15" fill="#e7f0e9"/>
+</g>
+<g stroke="#2a7055" stroke-width="5"><path d="M41 131v58"/><path d="M41 251v58"/><path d="M41 382v72"/><path d="M342 382v72"/><path d="M41 517v68"/><path d="M342 517v68"/></g>
+<g fill="#173b32" font-size="21" font-weight="700">
+<text x="57" y="157">01  Frozen Cases and Identity</text><text x="57" y="277">02  Run the Actual Agent</text>
+<text x="54" y="407">03  Original Run Facts</text><text x="355" y="407" font-size="18">04  Runtime Observability</text>
+<text x="54" y="544">05  Deterministic Checks</text><text x="355" y="544" font-size="18">06  Semantic / Optional Scores</text>
+<text x="57" y="670">Evidence and Report</text>
+</g>
+<g fill="#49665c" font-size="16.5">
+<text x="57" y="188">Case / Prompt / Rubric fingerprints</text><text x="57" y="308">Node.js/TypeScript · AI SDK · MCP</text>
+<text x="54" y="450" font-size="15">Run / Tools / PostgreSQL</text><text x="355" y="450" font-size="15">OTel / Langfuse · sampled</text>
+<text x="54" y="582" font-size="15">Vitest · permission · storage · delivery</text><text x="355" y="582" font-size="15">LLM Judge · DeepEval · Ragas</text>
+<text x="57" y="698">Status / comparison / denominator / gaps</text>
+</g>
+<g stroke="#a96b2b" fill="none" stroke-width="2.4" marker-end="url(#arrow)">
+<path d="M320 207v23"/><path d="M320 327v18H169v16"/><path d="M320 345h151v16"/>
+<path d="M169 474v23"/><path d="M471 474v23"/>
+<path d="M169 606v12H320v5"/><path d="M471 606v12H320"/>
+</g>
+<text x="30" y="741" font-size="13" fill="#776b57">Optional graders are not always run; traces are not original execution facts</text>
+</g>
+</svg>

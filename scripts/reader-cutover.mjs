@@ -61,17 +61,29 @@ const canonical = (html) =>
   /<link\b[^>]*\brel=["']canonical["'][^>]*\bhref=["']([^"']+)["'][^>]*>/i.exec(html)?.[1]
 const keptResource = (p) =>
   /\.(?:pdf|svg|png|jpe?g|gif|webp|avif|ico)$/i.test(p) ||
-  /^(downloads|visuals|diagrams|generated\/mermaid)\/.+\.(?:json|csv|txt|md)$/i.test(p)
+  /^(downloads|visuals|diagrams|generated\/mermaid)\/.+\.(?:json|csv|txt|md)$/i.test(p) ||
+  /^downloads\/.+\.mjs$/i.test(p)
 
-async function matchingBrandPath(oldRoot, brandRoot, path) {
-  if (await exists(join(brandRoot, path))) return path
-  const html = await readFile(join(oldRoot, path), 'utf8'),
-    observed = canonical(html)
+async function matchingBrandPath(oldRoot, brandRoot, path, isFullEdition) {
+  const observed = canonical(await readFile(join(oldRoot, path), 'utf8'))
+  let canonicalPath
   if (observed?.startsWith(old)) {
     const p = observed.slice(old.length)
-    const next = safe(p.endsWith('/') ? p + 'index.html' : p.endsWith('.html') ? p : p + '.html')
-    if (await exists(join(brandRoot, next))) return next
+    canonicalPath = safe(
+      !p || p.endsWith('/') ? p + 'index.html' : p.endsWith('.html') ? p : p + '.html'
+    )
   }
+  // A retired stub should skip the brand's second compatibility stub. Keep
+  // actual historical full editions (recorded in the old reader receipt).
+  if (
+    !isFullEdition &&
+    canonicalPath &&
+    canonicalPath !== path &&
+    (await exists(join(brandRoot, canonicalPath)))
+  )
+    return canonicalPath
+  if (await exists(join(brandRoot, path))) return path
+  if (canonicalPath && (await exists(join(brandRoot, canonicalPath)))) return canonicalPath
   throw Error('No brand target for a real old page: ' + path)
 }
 
@@ -86,7 +98,11 @@ export async function prepare(oldRoot, brandRoot, snapshot, expectedCommit) {
   const oldReceipt = JSON.parse(await readFile(join(oldRoot, 'reader-release.json'), 'utf8'))
   assert.match(oldReceipt.sourceCommit, hex)
   assert.ok(oldReceipt.files.length > 0, 'Missing old publisher evidence')
-  for (const f of oldReceipt.files) {
+  for (const f of [
+    ...oldReceipt.files,
+    ...(oldReceipt.homepages ?? []),
+    ...(oldReceipt.topics ?? []),
+  ]) {
     assert.equal(
       digest(await readFile(join(oldRoot, safe(f.htmlPath)))),
       f.htmlSha256,
@@ -104,7 +120,11 @@ export async function prepare(oldRoot, brandRoot, snapshot, expectedCommit) {
   assert.match(brandReceipt.sourceTree, hex)
   assert.equal(brandPub.article.sourceTree, brandReceipt.sourceTree)
   assert.equal(brandPub.article.receiptSha256, digest(brandReceiptBytes))
-  for (const f of brandReceipt.files) {
+  for (const f of [
+    ...brandReceipt.files,
+    ...(brandReceipt.homepages ?? []),
+    ...(brandReceipt.topics ?? []),
+  ]) {
     assert.equal(
       digest(await readFile(join(brandRoot, safe(f.htmlPath)))),
       f.htmlSha256,
@@ -114,7 +134,12 @@ export async function prepare(oldRoot, brandRoot, snapshot, expectedCommit) {
   const oldFiles = await files(oldRoot)
   const redirects = []
   for (const path of oldFiles.filter((p) => p.endsWith('.html') && p !== '404.html')) {
-    const dest = await matchingBrandPath(oldRoot, brandRoot, path)
+    const dest = await matchingBrandPath(
+      oldRoot,
+      brandRoot,
+      path,
+      oldReceipt.files.some((x) => x.htmlPath === path)
+    )
     const target = targetUrl(route(dest))
     // Keep historical/deep route identity for the click; index only the canonical
     // identity of that brand page when it explicitly declares one.
@@ -127,10 +152,11 @@ export async function prepare(oldRoot, brandRoot, snapshot, expectedCommit) {
   const assets = []
   for (const path of oldFiles.filter(keptResource)) {
     const bytes = await readFile(join(oldRoot, path)),
-      dest = join(snapshot, 'assets', path)
+      sha256 = digest(bytes),
+      dest = join(snapshot, 'assets', sha256)
     await mkdir(dirname(dest), { recursive: true })
-    await writeFile(dest, bytes, { flag: 'wx' })
-    assets.push({ path, sha256: digest(bytes) })
+    if (!(await exists(dest))) await writeFile(dest, bytes, { flag: 'wx' })
+    assets.push({ path, sha256 })
   }
   const manifest = {
     schemaVersion: 1,
@@ -174,7 +200,8 @@ export async function mount(snapshot, out) {
     for (const a of m.assets) {
       const p = safe(a.path)
       assert.ok(keptResource(p))
-      const src = join(snapshot, 'assets', p)
+      assert.match(a.sha256, /^[a-f0-9]{64}$/)
+      const src = join(snapshot, 'assets', a.sha256)
       assert.equal(digest(await readFile(src)), a.sha256, 'Frozen resource changed: ' + p)
       await mkdir(dirname(join(root, p)), { recursive: true })
       await cp(src, join(root, p), { force: false, errorOnExist: true })
@@ -198,12 +225,75 @@ export async function mount(snapshot, out) {
     )
   }
 }
+// Normal blog CI only reads a small representative set. The one-time migration
+// may use --all after publication for complete historical-route readback.
+export async function verifyLegacy(
+  snapshot,
+  { fetcher = fetch, all = false, maxWait = 90000 } = {}
+) {
+  const manifest = JSON.parse(await readFile(join(snapshot, 'manifest.json'), 'utf8'))
+  const samplePaths = [
+    'index.html',
+    'en/index.html',
+    'articles/agent-in-15-minutes.html',
+    'en/articles/agent-in-15-minutes.html',
+  ]
+  const rows = all
+    ? manifest.redirects
+    : manifest.redirects.filter((r) => samplePaths.includes(r.path))
+  if (!all) assert.equal(rows.length, samplePaths.length, 'Missing legacy smoke routes')
+  const resources = all
+    ? manifest.assets
+    : [
+        manifest.assets.find((a) => a.path.endsWith('.pdf')),
+        manifest.assets.find((a) => a.path.endsWith('.svg')),
+      ].filter(Boolean)
+  async function get(url) {
+    const res = await fetcher(url, {
+      redirect: 'error',
+      headers: { 'cache-control': 'no-cache' },
+      signal: AbortSignal.timeout(15000),
+    })
+    assert.equal(res.status, 200, 'Legacy readback failed: ' + url)
+    return Buffer.from(await res.arrayBuffer())
+  }
+  const deadline = Date.now() + maxWait
+  for (;;) {
+    try {
+      for (const base of oldBases) {
+        const origin = 'https://hpoenixf.com/' + base + '/'
+        for (const r of rows) {
+          const url = origin + route(safe(r.path)).split('/').map(encodeURIComponent).join('/')
+          assert.equal(
+            digest(await get(url)),
+            digest(Buffer.from(redirectPage(r.target, r.canonical))),
+            'Stale legacy redirect: ' + url
+          )
+        }
+        for (const a of resources) {
+          const url = origin + safe(a.path).split('/').map(encodeURIComponent).join('/')
+          assert.equal(digest(await get(url)), a.sha256, 'Stale legacy asset: ' + url)
+        }
+      }
+      return { routes: rows.length * oldBases.length, assets: resources.length * oldBases.length }
+    } catch (error) {
+      if (Date.now() >= deadline) throw error
+      console.log('Waiting for legacy static Pages: ' + error.message)
+      await new Promise((done) =>
+        setTimeout(done, Math.min(5000, Math.max(0, deadline - Date.now())))
+      )
+    }
+  }
+}
+
 if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
   const [mode, ...args] = process.argv.slice(2)
   if (mode === 'prepare' && args.length === 4) await prepare(...args)
   else if (mode === 'mount' && args.length === 2) await mount(...args)
+  else if (mode === 'verify' && (args.length === 1 || args[1] === '--all'))
+    console.log(await verifyLegacy(args[0], { all: args[1] === '--all' }))
   else
     throw Error(
-      'Usage: reader-cutover.mjs prepare <old-live-artifact-root> <brand-artifact-article-root> <snapshot> <reviewed-brand-article-sha> | mount <snapshot> <blog-out>'
+      'Usage: reader-cutover.mjs prepare <old-live-artifact-root> <brand-artifact-article-root> <snapshot> <reviewed-brand-article-sha> | mount <snapshot> <blog-out> | verify <snapshot> [--all]'
     )
 }

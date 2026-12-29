@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { createHash } from 'node:crypto'
-import { mkdir, mkdtemp, writeFile, readFile } from 'node:fs/promises'
+import { mkdir, mkdtemp, writeFile, readFile, readdir, rm } from 'node:fs/promises'
 import { join, dirname } from 'node:path'
 import vm from 'node:vm'
-import { prepare, mount, redirectPage } from './reader-cutover.mjs'
+import { prepare, mount, redirectPage, verifyLegacy } from './reader-cutover.mjs'
 const sha = (b) => createHash('sha256').update(b).digest('hex')
 const canonical = 'https://fundlix.net/article/articles/new-topic'
 const oldCommit = 'a'.repeat(40),
@@ -12,9 +12,10 @@ const oldCommit = 'a'.repeat(40),
   brandTree = 'd'.repeat(40)
 const html = (url, body) =>
   '<html><head><link rel="canonical" href="' + url + '"></head><body>' + body + '</body></html>'
-async function fixture() {
+async function fixture(t) {
   // A synthetic fixture, not a live-domain or deploy assertion.
   const base = await mkdtemp(join(process.cwd(), 'reader-cutover-fixture-'))
+  t.after(() => rm(base, { recursive: true, force: true }))
   const oldRoot = join(base, 'old'),
     brandRoot = join(base, 'brand/article'),
     snapshot = join(base, 'compat'),
@@ -59,6 +60,8 @@ async function fixture() {
   await put(oldRoot, 'downloads/handbook.pdf', 'frozen pdf')
   await put(oldRoot, 'visuals/chart.svg', 'frozen SVG')
   await put(oldRoot, 'assets/figure.ABC.png', 'old hashed image')
+  await put(oldRoot, 'visuals/reference.png', 'old hashed image')
+  await put(oldRoot, 'downloads/workshop.mjs', 'export const sample = 1')
   await put(oldRoot, 'assets/app.js', 'do not copy compiled app')
   await put(oldRoot, 'feed.xml', 'obsolete article feed')
   await put(oldRoot, 'sitemap.xml', 'obsolete article sitemap')
@@ -102,12 +105,30 @@ async function fixture() {
   await put(out, 'fundlix/index.html', 'original product remains')
   return { base, oldRoot, brandRoot, snapshot, out }
 }
-test('old direct, merged, bilingual and visual paths redirect straight to the verified brand; frozen resources only', async () => {
-  const f = await fixture()
+test('old direct, merged, bilingual and visual paths redirect straight to the verified brand; frozen resources only', async (t) => {
+  const f = await fixture(t)
   const m = await prepare(f.oldRoot, f.brandRoot, f.snapshot, brandCommit)
   assert.equal(m.redirects.length, 3)
-  assert.equal(m.assets.length, 3)
+  assert.equal(m.assets.length, 5)
+  assert.equal((await readdir(join(f.snapshot, 'assets'))).length, 4)
   await mount(f.snapshot, f.out)
+  const verified = await verifyLegacy(f.snapshot, {
+    all: true,
+    maxWait: 0,
+    fetcher: async (url) => {
+      const path = decodeURIComponent(new URL(url).pathname).slice(1)
+      const actual =
+        path.startsWith('fundlix-article/visuals/') ||
+        path.startsWith('eff-agent-article/visuals/') ||
+        /\.[a-z]+$/i.test(path)
+          ? path
+          : path + '.html'
+      const bytes = await readFile(join(f.out, actual))
+      return { status: 200, arrayBuffer: async () => bytes }
+    },
+  })
+  assert.deepEqual(verified, { routes: 6, assets: 10 })
+
   for (const prefix of ['fundlix-article', 'eff-agent-article']) {
     const root = join(f.out, prefix)
     for (const [from, to] of [
@@ -136,6 +157,11 @@ test('old direct, merged, bilingual and visual paths redirect straight to the ve
     assert.equal(await readFile(join(root, 'downloads/handbook.pdf'), 'utf8'), 'frozen pdf')
     assert.equal(await readFile(join(root, 'visuals/chart.svg'), 'utf8'), 'frozen SVG')
     assert.equal(await readFile(join(root, 'assets/figure.ABC.png'), 'utf8'), 'old hashed image')
+    assert.equal(await readFile(join(root, 'visuals/reference.png'), 'utf8'), 'old hashed image')
+    assert.equal(
+      await readFile(join(root, 'downloads/workshop.mjs'), 'utf8'),
+      'export const sample = 1'
+    )
     await assert.rejects(readFile(join(root, 'assets/app.js')))
     assert.ok(
       (await readFile(join(root, 'feed.xml'), 'utf8')).includes(
@@ -156,8 +182,8 @@ test('old direct, merged, bilingual and visual paths redirect straight to the ve
     'original product remains'
   )
 })
-test('gate missing target or mismatched source/receipt before writing compatibility snapshot', async () => {
-  const f = await fixture()
+test('gate missing target or mismatched source/receipt before writing compatibility snapshot', async (t) => {
+  const f = await fixture(t)
   await assert.rejects(prepare(f.oldRoot, f.brandRoot, f.snapshot, 'c'.repeat(40)))
   await writeFile(join(f.oldRoot, 'articles/unmapped.html'), '<html>unmapped old route</html>')
   await assert.rejects(prepare(f.oldRoot, f.brandRoot, f.snapshot, brandCommit), /No brand target/)
