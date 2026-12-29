@@ -37,10 +37,11 @@ publisher binding (commit + tree). Keep the personal blog and its independent
    The compatibility snapshot includes old public image/PDF/diagram assets and
    public worksheet files, not old article HTML or runtime Javascript bundles;
    it is frozen, not another article source lock.
+
 4. Activate only after externally verifying the brand is live: commit the
    compatibility snapshot, replace the old blogger workflow's reader pin,
    checkout/build/stamp/alias block with `node scripts/reader-cutover.mjs mount
-   reader-compat out` and its unit test. Remove the old reader sitemap entry
+reader-compat out` and its unit test. Remove the old reader sitemap entry
    from the blog's robots and replace old-domain links in blog navigation and
    migration canonicals as relevant without changing ordinary blog content.
    Remove `reader-source.json` as an active publisher input; keep Git history.
