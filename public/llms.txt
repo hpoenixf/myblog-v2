@@ -10,8 +10,8 @@
 
 ## Fundlix
 
-- [产品与试用 · 简体中文](https://hpoenixf.com/fundlix/zh-CN/): 产品能力、本机试用、愿景与路线。
-- [Product and trial · English](https://hpoenixf.com/fundlix/): current capabilities, local trial, and planning.
+- [产品与试用 · 简体中文](https://fundlix.net/zh-CN/): 产品能力、本机试用、愿景与路线。
+- [Product and trial · English](https://fundlix.net/): current capabilities, local trial, and planning.
 
 ## Engineering Notes
 

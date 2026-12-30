@@ -43,7 +43,7 @@ jobs:
       - name: Check personal blog selection
         run: node scripts/blog-curation.mjs .
       - name: Test reader release contract
-        run: node --test scripts/reader-cutover.test.mjs scripts/check-tag-export.test.mjs scripts/blog-curation.test.mjs scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs scripts/fundlix-docs-release.test.mjs
+        run: node --test scripts/reader-cutover.test.mjs scripts/check-tag-export.test.mjs scripts/blog-curation.test.mjs scripts/site-analytics.test.mjs scripts/site-analytics-integration.test.mjs
       - run: pnpm build
         env:
           EXPORT: 1
@@ -55,20 +55,8 @@ jobs:
         run: node scripts/check-rss-output.mjs out
       - name: Mount frozen article compatibility redirects
         run: node scripts/reader-cutover.mjs mount reader-compat out
-      - name: Resolve immutable Fundlix docs source
-        id: fundlixdocs
-        run: echo "commit=$(node scripts/fundlix-docs-release.mjs pin)" >> "$GITHUB_OUTPUT"
-      - name: Checkout Fundlix product docs
-        uses: actions/checkout@v4
-        with:
-          repository: hpoenixf/fundlix
-          ref: ${{ steps.fundlixdocs.outputs.commit }}
-          path: fundlix-src
-          persist-credentials: false
-          sparse-checkout: /docs-site/
-          sparse-checkout-cone-mode: false
-      - name: Verify and mount Fundlix product docs
-        run: node scripts/fundlix-docs-release.mjs mount fundlix-src out
+      - name: Generate legacy Fundlix product redirects
+        run: node scripts/product-redirects.mjs out
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
@@ -95,7 +83,3 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: Verify compatibility redirect and asset smoke
         run: node scripts/reader-cutover.mjs verify reader-compat
-
-      - name: Verify canonical Fundlix product docs
-        timeout-minutes: 8
-        run: node scripts/fundlix-docs-release.mjs verify 420000
