@@ -209,11 +209,7 @@ export async function mount(snapshot, out) {
     await mkdir(join(root, 'en'), { recursive: true })
     await writeFile(join(root, 'feed.xml'), migrationFeed(), { flag: 'wx' })
     await writeFile(join(root, 'en/feed.xml'), migrationFeed(true), { flag: 'wx' })
-    await writeFile(
-      join(root, 'sitemap.xml'),
-      '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>\n',
-      { flag: 'wx' }
-    )
+    // Retire obsolete reader sitemaps. An empty urlset fails sitemap validation.
     await writeFile(
       join(root, 'reader-release.json'),
       JSON.stringify({

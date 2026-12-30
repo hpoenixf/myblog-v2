@@ -173,7 +173,7 @@ test('old direct, merged, bilingual and visual paths redirect straight to the ve
         'https://fundlix.net/article/en/feed.xml'
       )
     )
-    assert.doesNotMatch(await readFile(join(root, 'sitemap.xml'), 'utf8'), /<loc>/)
+    await assert.rejects(readFile(join(root, 'sitemap.xml')), { code: 'ENOENT' })
     assert.equal(JSON.parse(await readFile(join(root, 'reader-release.json'))).status, 'moved')
   }
   assert.equal(await readFile(join(f.out, 'blog.html'), 'utf8'), 'ordinary blog remains')

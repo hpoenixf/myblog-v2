@@ -1,5 +1,5 @@
 const product = 'https://fundlix.net/zh-CN/'
-const articles = 'https://hpoenixf.com/fundlix-article/articles/'
+const articles = 'https://fundlix.net/article/articles/'
 
 const projectsData = [
   {

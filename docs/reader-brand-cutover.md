@@ -64,8 +64,8 @@ a generic homepage.
 Old directly linked assets keep their historic bytes. Old compiled JS/CSS
 bundles need not be maintained; their old HTML is no longer used. The old RSS
 endpoints give a new subscription destination (not a server-side feed redirect);
-the old sitemap lists no article URLs and the blog should no longer advertise
-it. The old reader receipt explicitly says moved and points at the brand
+the retired reader sitemaps are omitted from the export. Remove their old
+Search Console submissions and keep the main blog sitemap. The old reader receipt explicitly says moved and points at the brand
 receipt; it never claims the old source is still the current publication.
 
 Before completing cutover verify both legacy roots in a real browser (query,
