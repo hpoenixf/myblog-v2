@@ -39,7 +39,7 @@ export default function Home({ posts }) {
                 开源项目与我的愿景 →
               </Link>
               <a
-                href="https://hpoenixf.com/fundlix/zh-CN/"
+                href="https://fundlix.net/zh-CN/"
                 className="text-emerald-800 underline-offset-4 hover:underline dark:text-emerald-300"
               >
                 Fundlix 产品与试用 ↗

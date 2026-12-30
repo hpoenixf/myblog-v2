@@ -17,7 +17,7 @@
 
 已有模块的旧 `/blog/` 地址保留明确迁移页，并指向真实对应正文；它们退出个人博客首页、列表、搜索、标签计数、RSS、sitemap 和前后篇推荐。静态迁移页不是 HTTP 301。旧个人、前端与读书文章保留原文及原有访问方式。
 
-[博客选集规则](docs/blog-editorial-policy.md)约束后续同步；[迁移清单](blog-reader-migrations.json)只控制个人博客，不控制完整阅读站。博客托管的 `/fundlix-article/` 全文与独立发布锁保持完整，不随个人博客选集删减。
+[博客选集规则](docs/blog-editorial-policy.md)约束后续同步；[迁移清单](blog-reader-migrations.json)只控制个人博客，不控制完整阅读站。Fundlix 产品页由 [fundlix.net](https://fundlix.net/) 独立发布。博客构建时为旧 `/fundlix/` 路径生成 16 个中英文静态跳转页。
 
 ## 本仓库
 
