@@ -1,0 +1,16 @@
+---
+title: 'Agent 架构设计的三大难题：不确定性、资源有限性与复杂性'
+date: '2027-01-02'
+tags: ['ETF Agent']
+draft: false
+summary: '模型行为为何难以预测，资源限制又如何改变可交付的结果？'
+canonicalUrl: 'https://fundlix.net/article/articles/agent-architecture-uncertainty-and-complexity'
+---
+
+这篇是架构系列的核心论证。模型生成存在不确定性，但账户权限和已经发生的操作仍要由独立事实约束；时间、Token 和调用次数会影响能走多远；复杂度则取决于规则的变化会牵连多少模块。
+
+读完可以带走一套设计判断：在最后仍能纠偏的时刻，负责决定的一方是否掌握足够信息、拥有适当权限，以及局部失败是否误伤独立任务。
+
+[阅读全文、配图与相关实验](https://fundlix.net/article/articles/agent-architecture-uncertainty-and-complexity) · [English edition](https://fundlix.net/article/en/articles/agent-architecture-uncertainty-and-complexity)
+
+[阅读完整架构系列](https://fundlix.net/article/panorama)
